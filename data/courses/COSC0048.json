@@ -1,0 +1,96 @@
+{
+  "course_id": "COSC0048",
+  "course_name": "软件工程",
+  "grade": "grade-3",
+  "aliases": [
+    "COSC0048",
+    "COSC0048-软件工程",
+    "软件工程"
+  ],
+  "lookup_keys": [
+    "cosc0048",
+    "cosc0048软件工程",
+    "软件工程"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [
+      {
+        "title": "课程说明 README.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/COSC0048-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/README.md",
+        "summary": "课程说明、资源目录或考试/实验说明资料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [
+      {
+        "title": "Lab1",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0048-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Lab1",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab2",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0048-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Lab2",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab3",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0048-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Lab3",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab4",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0048-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Lab4",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab5",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0048-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Lab5",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab6",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0048-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Lab6",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 1,
+    "syllabus": 0,
+    "folder_collection": 6,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-3/COSC0048.md",
+    "source_path": "courses/grade-3/COSC0048.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "# COSC0048 软件工程\n\n## 原课程代码\n\nCOSC0036\n\n以下部分摘自教务系统的课程简介。\n\n```\n软件工程是十分重要的技术，因此有必要教育学生基本的软件开发方法，从而使学生们能够开发复杂的软件系统。软件工程涉及的领域较为复杂，本课程主要聚焦于开发过程中的基本知识和与软件可靠性相关的内容。本课程授课对象是计算机学院大三年级本科生。 通过完成大型软件系统开发的作业，推动学生了解软件开发活动中的需求分析、系统建模、软件设计、高质量代码开发和软件维护关键环节，掌握常用的软件开发工具，具备一定的计算思维；同时帮助学生了解小组协作的重要意义，推动学生积极参与团队协作，进行有效沟通，提高项目管理能力，是学生参加工作前重要的基本训练。\n\n平时成绩包括系统需求分析文档撰写、软件设计文档撰写和系统代码开发与演示，占总评成绩的40%；期末考试采用闭卷考试的考核形式（100分），分为判断题（5分）、填空题（15分）、选择题（20分）、简答题（20分）、设计题（35分）和问答题（5分），占总成绩的60%，期末考试时间为100分钟。\n\n作者：Ian Sommerville \n名称：软件工程（原书第9版，中文版） 出版社：机械工业出版社 出版时间：2011\n```\n\n---\n\n[@tinsir888, 2022Spring](https://github.com/tinsir888):\n\n- 授课教师：徐思涵\n- 计科专业选修课，大作业结课，没有期末考试（教务系统需要更新一下）\n- 总评成绩组成：\n  - 考勤：5%\n  - 随堂测试（雨课堂上的题目）：10%\n  - 个人作业：10%\n  - 结对编程：20%\n  - 团队作业：55%\n- 内容主要为软件工程中的理论知识，如：\n  - 需求分析\n  - 软件系统建模\n  - 敏捷开发\n  - 软件体系结构设计\n  - 软件测试……\n- 老师很年轻，讲课条理清晰，人 nice。\n- 平时作业\n  1. 个人作业：调研\n  2. 个人作业：用软件工程的方法（需要单元测试、代码规范等）完成一个比较简单的算法问题\n  3. 结对编程：两人一组，给定题目。\n- 期末大作业（团队作业）：4 人左右一组\n  - 需求分析、用例模型\n  - 完成综合项目开发（各种手册说明书、文档；源码；可执行文件；测试报告）\n  \n个人评价：4.2/5"
+      }
+    ],
+    "reviewer_names": [
+      "tinsir888, 2022Spring",
+      "@tinsir888, 2022Spring"
+    ],
+    "teacher_names": [
+      "徐思涵"
+    ],
+    "review_markdown": "# COSC0048 软件工程\n\n## 原课程代码\n\nCOSC0036\n\n以下部分摘自教务系统的课程简介。\n\n```\n软件工程是十分重要的技术，因此有必要教育学生基本的软件开发方法，从而使学生们能够开发复杂的软件系统。软件工程涉及的领域较为复杂，本课程主要聚焦于开发过程中的基本知识和与软件可靠性相关的内容。本课程授课对象是计算机学院大三年级本科生。 通过完成大型软件系统开发的作业，推动学生了解软件开发活动中的需求分析、系统建模、软件设计、高质量代码开发和软件维护关键环节，掌握常用的软件开发工具，具备一定的计算思维；同时帮助学生了解小组协作的重要意义，推动学生积极参与团队协作，进行有效沟通，提高项目管理能力，是学生参加工作前重要的基本训练。\n\n平时成绩包括系统需求分析文档撰写、软件设计文档撰写和系统代码开发与演示，占总评成绩的40%；期末考试采用闭卷考试的考核形式（100分），分为判断题（5分）、填空题（15分）、选择题（20分）、简答题（20分）、设计题（35分）和问答题（5分），占总成绩的60%，期末考试时间为100分钟。\n\n作者：Ian Sommerville \n名称：软件工程（原书第9版，中文版） 出版社：机械工业出版社 出版时间：2011\n```\n\n---\n\n[@tinsir888, 2022Spring](https://github.com/tinsir888):\n\n- 授课教师：徐思涵\n- 计科专业选修课，大作业结课，没有期末考试（教务系统需要更新一下）\n- 总评成绩组成：\n  - 考勤：5%\n  - 随堂测试（雨课堂上的题目）：10%\n  - 个人作业：10%\n  - 结对编程：20%\n  - 团队作业：55%\n- 内容主要为软件工程中的理论知识，如：\n  - 需求分析\n  - 软件系统建模\n  - 敏捷开发\n  - 软件体系结构设计\n  - 软件测试……\n- 老师很年轻，讲课条理清晰，人 nice。\n- 平时作业\n  1. 个人作业：调研\n  2. 个人作业：用软件工程的方法（需要单元测试、代码规范等）完成一个比较简单的算法问题\n  3. 结对编程：两人一组，给定题目。\n- 期末大作业（团队作业）：4 人左右一组\n  - 需求分析、用例模型\n  - 完成综合项目开发（各种手册说明书、文档；源码；可执行文件；测试报告）\n  \n个人评价：4.2/5"
+  }
+}

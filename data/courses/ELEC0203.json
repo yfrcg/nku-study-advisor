@@ -1,0 +1,248 @@
+{
+  "course_id": "ELEC0203",
+  "course_name": "大学物理学(一)",
+  "grade": "grade-1",
+  "aliases": [
+    "ELEC0203",
+    "ELEC0203-大学物理学(一)",
+    "大学物理学(一)",
+    "大学物理学（一）"
+  ],
+  "lookup_keys": [
+    "elec0203",
+    "elec0203大学物理学一",
+    "大学物理学一"
+  ],
+  "resource_groups": {
+    "exam_paper": [
+      {
+        "title": "04级II-2期中试卷.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/04%E7%BA%A7II-2%E6%9C%9F%E4%B8%AD%E8%AF%95%E5%8D%B7.doc",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "1648471045860_18大物.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/1648471045860_18%E5%A4%A7%E7%89%A9.doc",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "18大物.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/18%E5%A4%A7%E7%89%A9.doc",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2016大一下大物考试原题..docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/2016%E5%A4%A7%E4%B8%80%E4%B8%8B%E5%A4%A7%E7%89%A9%E8%80%83%E8%AF%95%E5%8E%9F%E9%A2%98..docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2018.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/2018.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2019.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/2019.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2020.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/2020.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "大物2017.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/%E5%A4%A7%E7%89%A9/%E5%A4%A7%E7%89%A92017.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "大物2018 1.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/%E5%A4%A7%E7%89%A9/%E5%A4%A7%E7%89%A92018%201.doc",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "大物2018 2.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/%E5%A4%A7%E7%89%A9/%E5%A4%A7%E7%89%A92018%202.doc",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "大物2019.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/%E5%A4%A7%E7%89%A9/%E5%A4%A7%E7%89%A92019.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "大物试卷整理.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/%E5%A4%A7%E7%89%A9%E8%AF%95%E5%8D%B7%E6%95%B4%E7%90%86.doc",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "exam_with_answers": [
+      {
+        "title": "00级电磁B卷答案.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/00%E7%BA%A7%E7%94%B5%E7%A3%81B%E5%8D%B7%E7%AD%94%E6%A1%88.doc",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "01级计电磁A卷答案.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/01%E7%BA%A7%E8%AE%A1%E7%94%B5%E7%A3%81A%E5%8D%B7%E7%AD%94%E6%A1%88.doc",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "05级II-2期中试卷A答案.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/05%E7%BA%A7II-2%E6%9C%9F%E4%B8%AD%E8%AF%95%E5%8D%B7A%E7%AD%94%E6%A1%88.doc",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "07级II-2期中试卷答案.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/07%E7%BA%A7II-2%E6%9C%9F%E4%B8%AD%E8%AF%95%E5%8D%B7%E7%AD%94%E6%A1%88.doc",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "1648471045828_00级电磁B卷答案.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/1648471045828_00%E7%BA%A7%E7%94%B5%E7%A3%81B%E5%8D%B7%E7%AD%94%E6%A1%88.doc",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "1648471045899_07级II-2期中试卷答案.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/1648471045899_07%E7%BA%A7II-2%E6%9C%9F%E4%B8%AD%E8%AF%95%E5%8D%B7%E7%AD%94%E6%A1%88.doc",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "1648471045911_05级II-2期中试卷A答案.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/1648471045911_05%E7%BA%A7II-2%E6%9C%9F%E4%B8%AD%E8%AF%95%E5%8D%B7A%E7%AD%94%E6%A1%88.doc",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "1648471045921_05级II-2期中试卷A答案.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/1648471045921_05%E7%BA%A7II-2%E6%9C%9F%E4%B8%AD%E8%AF%95%E5%8D%B7A%E7%AD%94%E6%A1%88.doc",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2019-2020答案.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/2019-2020%E7%AD%94%E6%A1%88.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2019A卷答案（最终版）.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/2019A%E5%8D%B7%E7%AD%94%E6%A1%88%EF%BC%88%E6%9C%80%E7%BB%88%E7%89%88%EF%BC%89.doc",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2020A卷答案-final.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/2020A%E5%8D%B7%E7%AD%94%E6%A1%88-final.docx",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "大物2016（有答案）.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/%E5%A4%A7%E7%89%A9/%E5%A4%A7%E7%89%A92016%EF%BC%88%E6%9C%89%E7%AD%94%E6%A1%88%EF%BC%89.docx",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "大物2018 1答案.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/%E5%A4%A7%E7%89%A9/%E5%A4%A7%E7%89%A92018%201%E7%AD%94%E6%A1%88.doc",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "大物2018 1答案.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/%E5%A4%A7%E7%89%A9/%E5%A4%A7%E7%89%A92018%201%E7%AD%94%E6%A1%88.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "大物2018 2答案.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/%E5%A4%A7%E7%89%A9/%E5%A4%A7%E7%89%A92018%202%E7%AD%94%E6%A1%88.doc",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "大物2019答案.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/%E5%A4%A7%E7%89%A9/%E5%A4%A7%E7%89%A92019%E7%AD%94%E6%A1%88.docx",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "大物2019答案.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/%E5%A4%A7%E7%89%A9/%E5%A4%A7%E7%89%A92019%E7%AD%94%E6%A1%88.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "答案.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E8%AF%95%E5%8D%B7/%E7%AD%94%E6%A1%88.doc",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "note": [
+      {
+        "title": "总结.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0203-%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89/%E6%80%BB%E7%BB%93.pdf",
+        "summary": "仓库中的笔记、重点或复习资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 12,
+    "exam_with_answers": 18,
+    "note": 1,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-1/ELEC0203.md",
+    "source_path": "courses/grade-1/ELEC0203.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### 李老师\n- yhy-2000: \"李老师是高中班主任型授课。讲课比较清晰，会帮助同学复习上一节课的知识，课堂会经常提问，目的在于让每一个同学都能掌握知识。给分客观。\"\n\n### 范老师\n- TephrocactusHC: \"范老师很不错，讲的清楚，作业量适中，不点名，比较推荐。一个学期会有大概5次课上解题，做对了会加一点平时分，做错了就当点名。范飞会捞人，很好。所有大物老师一般都会分享PPT，这一点很利于复习。\"\n\n### 黄茜老师\n- ShirrLi: \"很喜欢黄老师的大物课！作业设置很合理（无论是题量还是难度），老师讲课水平也很不错。有平时分，也很容易拿到满分。\""
+      }
+    ],
+    "reviewer_names": [
+      "李老师",
+      "范老师",
+      "黄茜老师",
+      "yhy-2000",
+      "TephrocactusHC",
+      "ShirrLi"
+    ],
+    "teacher_names": [
+      "李老师",
+      "范老师",
+      "黄茜老师"
+    ],
+    "review_markdown": "## 上课体验\n### 李老师\n- yhy-2000: \"李老师是高中班主任型授课。讲课比较清晰，会帮助同学复习上一节课的知识，课堂会经常提问，目的在于让每一个同学都能掌握知识。给分客观。\"\n\n### 范老师\n- TephrocactusHC: \"范老师很不错，讲的清楚，作业量适中，不点名，比较推荐。一个学期会有大概5次课上解题，做对了会加一点平时分，做错了就当点名。范飞会捞人，很好。所有大物老师一般都会分享PPT，这一点很利于复习。\"\n\n### 黄茜老师\n- ShirrLi: \"很喜欢黄老师的大物课！作业设置很合理（无论是题量还是难度），老师讲课水平也很不错。有平时分，也很容易拿到满分。\""
+  }
+}

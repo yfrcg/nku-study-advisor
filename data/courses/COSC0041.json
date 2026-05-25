@@ -1,0 +1,129 @@
+{
+  "course_id": "COSC0041",
+  "course_name": "数字逻辑",
+  "grade": "",
+  "aliases": [
+    "COSC0041-数字逻辑",
+    "数字逻辑"
+  ],
+  "lookup_keys": [
+    "cosc0041",
+    "cosc0041数字逻辑",
+    "数字逻辑"
+  ],
+  "resource_groups": {
+    "exam_paper": [
+      {
+        "title": "2024-2025学年考题.txt",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0041-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/2024-2025%E5%AD%A6%E5%B9%B4%E8%80%83%E9%A2%98.txt",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "23年考题.txt",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0041-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/23%E5%B9%B4%E8%80%83%E9%A2%98.txt",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "exam_with_answers": [],
+    "note": [
+      {
+        "title": "课程说明 README.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/COSC0041-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/README.md",
+        "summary": "课程说明、资源目录或考试/实验说明资料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [
+      {
+        "title": "0-智慧消防物联网虚拟仿真实验",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0041-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/0-%E6%99%BA%E6%85%A7%E6%B6%88%E9%98%B2%E7%89%A9%E8%81%94%E7%BD%91%E8%99%9A%E6%8B%9F%E4%BB%BF%E7%9C%9F%E5%AE%9E%E9%AA%8C",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "1-门电路及其参数测量",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0041-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/1-%E9%97%A8%E7%94%B5%E8%B7%AF%E5%8F%8A%E5%85%B6%E5%8F%82%E6%95%B0%E6%B5%8B%E9%87%8F",
+        "summary": "目录内包含课程相关代码、报告或补充资料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "2-数据选择器及其应用",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0041-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/2-%E6%95%B0%E6%8D%AE%E9%80%89%E6%8B%A9%E5%99%A8%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8",
+        "summary": "目录内包含课程相关代码、报告或补充资料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "3-编码译码电路",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0041-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/3-%E7%BC%96%E7%A0%81%E8%AF%91%E7%A0%81%E7%94%B5%E8%B7%AF",
+        "summary": "目录内包含课程相关代码、报告或补充资料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "4-组合逻辑电路设计",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0041-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/4-%E7%BB%84%E5%90%88%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF%E8%AE%BE%E8%AE%A1",
+        "summary": "目录内包含课程相关代码、报告或补充资料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "5-双稳态触发器",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0041-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/5-%E5%8F%8C%E7%A8%B3%E6%80%81%E8%A7%A6%E5%8F%91%E5%99%A8",
+        "summary": "目录内包含课程相关代码、报告或补充资料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "6-集成计数器的使用",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0041-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/6-%E9%9B%86%E6%88%90%E8%AE%A1%E6%95%B0%E5%99%A8%E7%9A%84%E4%BD%BF%E7%94%A8",
+        "summary": "目录内包含课程相关代码、报告或补充资料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "7-数字音乐电路",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0041-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/7-%E6%95%B0%E5%AD%97%E9%9F%B3%E4%B9%90%E7%94%B5%E8%B7%AF",
+        "summary": "目录内包含课程相关代码、报告或补充资料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "8-移位寄存和串行累加",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0041-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/8-%E7%A7%BB%E4%BD%8D%E5%AF%84%E5%AD%98%E5%92%8C%E4%B8%B2%E8%A1%8C%E7%B4%AF%E5%8A%A0",
+        "summary": "目录内包含课程相关代码、报告或补充资料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "external_reference": [],
+    "other": [
+      {
+        "title": "往年题型.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0041-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/%E5%BE%80%E5%B9%B4%E9%A2%98%E5%9E%8B.docx",
+        "summary": "仓库中的补充资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "数电模拟.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0041-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/%E6%95%B0%E7%94%B5%E6%A8%A1%E6%8B%9F.docx",
+        "summary": "仓库中的补充资料。",
+        "origin": "nku_final_exam"
+      }
+    ]
+  },
+  "resource_counts": {
+    "exam_paper": 2,
+    "exam_with_answers": 0,
+    "note": 1,
+    "syllabus": 0,
+    "folder_collection": 9,
+    "external_reference": 0,
+    "other": 2
+  },
+  "reviews": {
+    "has_reviews": false,
+    "source_url": "",
+    "source_path": "",
+    "review_sections": [],
+    "reviewer_names": [],
+    "teacher_names": [],
+    "review_markdown": ""
+  }
+}

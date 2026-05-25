@@ -1,0 +1,213 @@
+{
+  "course_id": "CSSE0026",
+  "course_name": "汇编与逆向技术基础",
+  "grade": "grade-2",
+  "aliases": [
+    "CSSE0026",
+    "CSSE0026-汇编与逆向技术基础",
+    "CSSE0026-汇编语言与逆向技术",
+    "汇编与逆向技术基础",
+    "汇编语言与逆向技术"
+  ],
+  "lookup_keys": [
+    "csse0026",
+    "csse0026汇编与逆向技术基础",
+    "csse0026汇编语言与逆向技术",
+    "汇编与逆向技术基础",
+    "汇编语言与逆向技术"
+  ],
+  "resource_groups": {
+    "exam_paper": [
+      {
+        "title": "汇编22级回忆版.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/%E6%B1%87%E7%BC%9622%E7%BA%A7%E5%9B%9E%E5%BF%86%E7%89%88.md",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "汇编24级回忆版.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/%E6%B1%87%E7%BC%9624%E7%BA%A7%E5%9B%9E%E5%BF%86%E7%89%88.md",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "exam_with_answers": [],
+    "note": [
+      {
+        "title": "汇编语言与逆向技术笔记.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0.pdf",
+        "summary": "仓库中的笔记、重点或复习资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "知识点.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/%E7%9F%A5%E8%AF%86%E7%82%B9.docx",
+        "summary": "仓库中的笔记、重点或复习资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "课程说明 README.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/README.md",
+        "summary": "课程说明、资源目录或考试/实验说明资料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": [
+      {
+        "title": "Lab10_2211044_陆皓喆.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/Lab10_2211044_%E9%99%86%E7%9A%93%E5%96%86.docx",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab10_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/Lab10_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab5_2211044_陆皓喆.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/Lab5_2211044_%E9%99%86%E7%9A%93%E5%96%86.docx",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab5_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/Lab5_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab6_2211044_陆皓喆.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/Lab6_2211044_%E9%99%86%E7%9A%93%E5%96%86.docx",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab6_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/Lab6_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab7_2211044_陆皓喆.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/Lab7_2211044_%E9%99%86%E7%9A%93%E5%96%86.docx",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab7_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/Lab7_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab8_2211044_陆皓喆.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/Lab8_2211044_%E9%99%86%E7%9A%93%E5%96%86.docx",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab8_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/Lab8_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab9_2211044_陆皓喆.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/Lab9_2211044_%E9%99%86%E7%9A%93%E5%96%86.docx",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab9_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/Lab9_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "lab1_2211044_陆皓喆.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/lab1_2211044_%E9%99%86%E7%9A%93%E5%96%86.docx",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "lab1_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/lab1_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "lab2_2211044_陆皓喆.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/lab2_2211044_%E9%99%86%E7%9A%93%E5%96%86.docx",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "lab2_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/lab2_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "lab3_2211044_陆皓喆.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/lab3_2211044_%E9%99%86%E7%9A%93%E5%96%86.docx",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "lab3_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/lab3_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "lab4_2211044_陆皓喆.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/lab4_2211044_%E9%99%86%E7%9A%93%E5%96%86.docx",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "lab4_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/lab4_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "汇编小题.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0026-%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/%E6%B1%87%E7%BC%96%E5%B0%8F%E9%A2%98.docx",
+        "summary": "仓库中的补充资料。",
+        "origin": "nku_final_exam"
+      }
+    ]
+  },
+  "resource_counts": {
+    "exam_paper": 2,
+    "exam_with_answers": 0,
+    "note": 3,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 21
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-2/CSSE0026.md",
+    "source_path": "courses/grade-2/CSSE0026.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "# CSSE0026 汇编与逆向技术基础\n\n[@tinsir888](https://github.com/tinsir888),2021Fall:\n\n- 本课程的内容大致分为两个部分，汇编语言（以 x86 汇编为主，ARM 汇编为辅）和逆向基础。知识难度为入门级别。\n- 王老师的 PPT 非常清晰，上课跟着学没啥问题。\n- 本课程课后任务\n  - 无书面作业\n  - 七次实验，五次手写简单的汇编程序，两次逆向实验。\n  - 两次雨课堂测试。每次大概五道选择，很简单。\n- 期末考试难度比较简单，但需要记忆一些知识点。\n\n个人评价（仅供参考）：4.3/5"
+      }
+    ],
+    "reviewer_names": [
+      "tinsir888",
+      "@tinsir888"
+    ],
+    "teacher_names": [],
+    "review_markdown": "# CSSE0026 汇编与逆向技术基础\n\n[@tinsir888](https://github.com/tinsir888),2021Fall:\n\n- 本课程的内容大致分为两个部分，汇编语言（以 x86 汇编为主，ARM 汇编为辅）和逆向基础。知识难度为入门级别。\n- 王老师的 PPT 非常清晰，上课跟着学没啥问题。\n- 本课程课后任务\n  - 无书面作业\n  - 七次实验，五次手写简单的汇编程序，两次逆向实验。\n  - 两次雨课堂测试。每次大概五道选择，很简单。\n- 期末考试难度比较简单，但需要记忆一些知识点。\n\n个人评价（仅供参考）：4.3/5"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "course_id": "CSSE0019",
+  "course_name": "算法和协议中的安全机制及应用",
+  "grade": "grade-4",
+  "aliases": [
+    "CSSE0019",
+    "CSSE0019-算法和协议中的安全机制及应用",
+    "算法和协议中的安全机制及应用"
+  ],
+  "lookup_keys": [
+    "csse0019",
+    "csse0019算法和协议中的安全机制及应用",
+    "算法和协议中的安全机制及应用"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-4/CSSE0019.md",
+    "source_path": "courses/grade-4/CSSE0019.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "# CSSE0019 算法和协议中的安全机制及应用\n\n本课程页面暂无内容，期待大家的共同建设\\~🔥\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+      }
+    ],
+    "reviewer_names": [],
+    "teacher_names": [],
+    "review_markdown": "# CSSE0019 算法和协议中的安全机制及应用\n\n本课程页面暂无内容，期待大家的共同建设\\~🔥\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+  }
+}

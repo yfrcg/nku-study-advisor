@@ -1,0 +1,97 @@
+{
+  "course_id": "CSSE0034",
+  "course_name": "网络安全技术",
+  "grade": "",
+  "aliases": [
+    "CSSE0034-网络安全技术",
+    "网络安全技术"
+  ],
+  "lookup_keys": [
+    "csse0034",
+    "csse0034网络安全技术",
+    "网络安全技术"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [
+      {
+        "title": "课程说明 README.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0034-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF/README.md",
+        "summary": "课程说明、资源目录或考试/实验说明资料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [
+      {
+        "title": "Big_HomeWork",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0034-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF/Big_HomeWork",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "HomeWork1",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0034-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF/HomeWork1",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "HomeWork2",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0034-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF/HomeWork2",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "HomeWork3",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0034-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF/HomeWork3",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "HomeWork4",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0034-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF/HomeWork4",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab1",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0034-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF/Lab1",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab2",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0034-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF/Lab2",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab3",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0034-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF/Lab3",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 1,
+    "syllabus": 0,
+    "folder_collection": 8,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": false,
+    "source_url": "",
+    "source_path": "",
+    "review_sections": [],
+    "reviewer_names": [],
+    "teacher_names": [],
+    "review_markdown": ""
+  }
+}

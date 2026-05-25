@@ -1,0 +1,2747 @@
+{
+  "COSC0065": {
+    "course_id": "COSC0065",
+    "course_name": "COSC0065",
+    "grade": "grade-1",
+    "aliases": [
+      "COSC0065",
+      "COSC0065-COSC0065"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0065.json"
+  },
+  "COSC0067": {
+    "course_id": "COSC0067",
+    "course_name": "COSC0067",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0067",
+      "COSC0067-COSC0067"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0067.json"
+  },
+  "COSC0068": {
+    "course_id": "COSC0068",
+    "course_name": "COSC0068",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0068",
+      "COSC0068-COSC0068"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0068.json"
+  },
+  "CSSE0023": {
+    "course_id": "CSSE0023",
+    "course_name": "CSSE0023",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0023",
+      "CSSE0023-CSSE0023"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0023.json"
+  },
+  "CSSE0025": {
+    "course_id": "CSSE0025",
+    "course_name": "CSSE0025",
+    "grade": "grade-2",
+    "aliases": [
+      "CSSE0025",
+      "CSSE0025-CSSE0025"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0025.json"
+  },
+  "COSC0057": {
+    "course_id": "COSC0057",
+    "course_name": "Go语言与应用",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0057",
+      "COSC0057-Go语言与应用",
+      "Go语言与应用"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0057.json"
+  },
+  "COSC0022": {
+    "course_id": "COSC0022",
+    "course_name": "Java语言与应用",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0022",
+      "COSC0022-Java语言与应用",
+      "Java语言与应用"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "刘老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0022.json"
+  },
+  "COSC0056": {
+    "course_id": "COSC0056",
+    "course_name": "Python语言程序设计",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0056",
+      "COSC0056-Python语言程序设计",
+      "Python语言程序设计"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "陈老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 2,
+      "syllabus": 0,
+      "folder_collection": 1,
+      "external_reference": 0,
+      "other": 2
+    },
+    "file_path": "data/courses/COSC0056.json"
+  },
+  "COSC0066": {
+    "course_id": "COSC0066",
+    "course_name": "Python语言程序设计（高阶课程）",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0066",
+      "COSC0066-Python语言程序设计（高阶课程）",
+      "Python语言程序设计（高阶课程）"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0066.json"
+  },
+  "UPRC0001": {
+    "course_id": "UPRC0001",
+    "course_name": "UPRC0001",
+    "grade": "grade-1",
+    "aliases": [
+      "UPRC0001",
+      "UPRC0001-UPRC0001"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/UPRC0001.json"
+  },
+  "COMP0150": {
+    "course_id": "COMP0150",
+    "course_name": "Verilog程序设计",
+    "grade": "grade-2",
+    "aliases": [
+      "COMP0150",
+      "COMP0150-Verilog程序设计",
+      "Verilog程序设计"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COMP0150.json"
+  },
+  "SOFT0186": {
+    "course_id": "SOFT0186",
+    "course_name": "专业认知导引",
+    "grade": "grade-1",
+    "aliases": [
+      "SOFT0186",
+      "SOFT0186-专业认知导引",
+      "专业认知导引"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/SOFT0186.json"
+  },
+  "IPTD0013": {
+    "course_id": "IPTD0013",
+    "course_name": "中国近代史纲要",
+    "grade": "grade-2",
+    "aliases": [
+      "IPTD0013",
+      "IPTD0013-中国近代史纲要",
+      "中国近代史纲要",
+      "中国近现代史纲要"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 1,
+      "note": 3,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 7
+    },
+    "file_path": "data/courses/IPTD0013.json"
+  },
+  "IPTD0018": {
+    "course_id": "IPTD0018",
+    "course_name": "习近平新时代中国特色社会主义思想概论",
+    "grade": "grade-3",
+    "aliases": [
+      "IPTD0018",
+      "IPTD0018-习近平新时代中国特色社会主义思想概论",
+      "习近平新时代中国特色社会主义思想概论"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "练宸希老师",
+      "赵佳佳"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 3,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/IPTD0018.json"
+  },
+  "IPTD0026": {
+    "course_id": "IPTD0026",
+    "course_name": "习近平新时代中国特色社会主义思想概论",
+    "grade": "",
+    "aliases": [
+      "习近平新时代中国特色社会主义思想概论"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 2
+    },
+    "file_path": "data/courses/IPTD0026.json"
+  },
+  "COSC0024": {
+    "course_id": "COSC0024",
+    "course_name": "互联网数据库开发",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0024",
+      "COSC0024-互联网数据库开发",
+      "互联网数据库开发"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "乜鹏"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0024.json"
+  },
+  "COSC0072": {
+    "course_id": "COSC0072",
+    "course_name": "人工智能实践课-初级",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0072",
+      "COSC0072-人工智能实践课-初级",
+      "人工智能实践课-初级"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0072.json"
+  },
+  "COSC0015": {
+    "course_id": "COSC0015",
+    "course_name": "人工智能导论",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0015",
+      "COSC0015-人工智能导论",
+      "人工智能导论"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "程明明",
+      "刘夏雷",
+      "郭春乐"
+    ],
+    "resource_counts": {
+      "exam_paper": 4,
+      "exam_with_answers": 0,
+      "note": 4,
+      "syllabus": 0,
+      "folder_collection": 7,
+      "external_reference": 0,
+      "other": 1
+    },
+    "file_path": "data/courses/COSC0015.json"
+  },
+  "CSSE0050": {
+    "course_id": "CSSE0050",
+    "course_name": "代数与编码",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0050",
+      "CSSE0050-代数与编码",
+      "代数与编码"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 2,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0050.json"
+  },
+  "CSSE0044": {
+    "course_id": "CSSE0044",
+    "course_name": "信息安全前沿技术",
+    "grade": "",
+    "aliases": [
+      "CSSE0044-信息安全前沿技术",
+      "信息安全前沿技术"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 7
+    },
+    "file_path": "data/courses/CSSE0044.json"
+  },
+  "CSSE0006": {
+    "course_id": "CSSE0006",
+    "course_name": "信息安全数学基础",
+    "grade": "grade-2",
+    "aliases": [
+      "CSSE0006",
+      "CSSE0006-信息安全数学基础",
+      "信息安全数学基础"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 1
+    },
+    "file_path": "data/courses/CSSE0006.json"
+  },
+  "CSSE0031": {
+    "course_id": "CSSE0031",
+    "course_name": "信息安全数学基础",
+    "grade": "",
+    "aliases": [
+      "CSSE0031-信息安全数学基础",
+      "信息安全数学基础"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 6,
+      "exam_with_answers": 1,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 7,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0031.json"
+  },
+  "CSSE0011": {
+    "course_id": "CSSE0011",
+    "course_name": "信息安全概论",
+    "grade": "grade-1",
+    "aliases": [
+      "CSSE0011",
+      "CSSE0011-信息安全概论",
+      "信息安全概论"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0011.json"
+  },
+  "CSSE0045": {
+    "course_id": "CSSE0045",
+    "course_name": "信息安全综合实验",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0045",
+      "CSSE0045-信息安全综合实验",
+      "信息安全综合实验"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0045.json"
+  },
+  "COMP0074": {
+    "course_id": "COMP0074",
+    "course_name": "信息对抗技术",
+    "grade": "grade-3",
+    "aliases": [
+      "COMP0074",
+      "COMP0074-信息对抗技术",
+      "信息对抗技术"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "李教授"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COMP0074.json"
+  },
+  "COSC0032": {
+    "course_id": "COSC0032",
+    "course_name": "信息检索系统原理",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0032",
+      "COSC0032-信息检索系统原理",
+      "信息检索系统原理"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "温延龙"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0032.json"
+  },
+  "CSSE0048": {
+    "course_id": "CSSE0048",
+    "course_name": "信息论",
+    "grade": "grade-2",
+    "aliases": [
+      "CSSE0048",
+      "CSSE0048-信息论",
+      "信息论"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "宁博"
+    ],
+    "resource_counts": {
+      "exam_paper": 4,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0048.json"
+  },
+  "COMP0073": {
+    "course_id": "COMP0073",
+    "course_name": "信息隐藏技术",
+    "grade": "grade-3",
+    "aliases": [
+      "COMP0073",
+      "COMP0073-信息隐藏技术",
+      "信息隐藏技术"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COMP0073.json"
+  },
+  "CSSE0035": {
+    "course_id": "CSSE0035",
+    "course_name": "信息隐藏技术",
+    "grade": "",
+    "aliases": [
+      "CSSE0035-信息隐藏技术",
+      "信息隐藏技术"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 1,
+      "exam_with_answers": 3,
+      "note": 3,
+      "syllabus": 0,
+      "folder_collection": 10,
+      "external_reference": 0,
+      "other": 3
+    },
+    "file_path": "data/courses/CSSE0035.json"
+  },
+  "IPTD0012": {
+    "course_id": "IPTD0012",
+    "course_name": "公能实践",
+    "grade": "grade-1",
+    "aliases": [
+      "IPTD0012",
+      "IPTD0012-公能实践",
+      "公能实践"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/IPTD0012.json"
+  },
+  "MITD0005": {
+    "course_id": "MITD0005",
+    "course_name": "军事技能训练",
+    "grade": "grade-1",
+    "aliases": [
+      "MITD0005",
+      "MITD0005-军事技能训练",
+      "军事技能训练"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/MITD0005.json"
+  },
+  "MITD0003": {
+    "course_id": "MITD0003",
+    "course_name": "军事理论",
+    "grade": "grade-1",
+    "aliases": [
+      "MITD0003",
+      "MITD0003-军事理论",
+      "军事理论"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/MITD0003.json"
+  },
+  "MITD0004": {
+    "course_id": "MITD0004",
+    "course_name": "军训",
+    "grade": "grade-1",
+    "aliases": [
+      "MITD0004",
+      "MITD0004-军训",
+      "军训"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/MITD0004.json"
+  },
+  "COSC0011": {
+    "course_id": "COSC0011",
+    "course_name": "创新研究与训练",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0011",
+      "COSC0011-创新研究与训练",
+      "创新研究与训练"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0011.json"
+  },
+  "CSSE0042": {
+    "course_id": "CSSE0042",
+    "course_name": "区块链基础及应用",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0042",
+      "CSSE0042-区块链基础及应用",
+      "区块链基础及应用"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "苏明老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 3,
+      "exam_with_answers": 0,
+      "note": 2,
+      "syllabus": 0,
+      "folder_collection": 8,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0042.json"
+  },
+  "COSC0027": {
+    "course_id": "COSC0027",
+    "course_name": "可视化技术基础",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0027",
+      "COSC0027-可视化技术基础",
+      "可视化技术基础"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "吴英"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0027.json"
+  },
+  "CSSE0054": {
+    "course_id": "CSSE0054",
+    "course_name": "可证明安全",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0054",
+      "CSSE0054-可证明安全",
+      "可证明安全"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0054.json"
+  },
+  "HIST0242": {
+    "course_id": "HIST0242",
+    "course_name": "史学通论",
+    "grade": "grade-2",
+    "aliases": [
+      "HIST0242",
+      "HIST0242-史学通论",
+      "史学通论"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/HIST0242.json"
+  },
+  "PHIL0141": {
+    "course_id": "PHIL0141",
+    "course_name": "哲学导论",
+    "grade": "grade-2",
+    "aliases": [
+      "PHIL0141",
+      "PHIL0141-哲学导论",
+      "哲学导论"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/PHIL0141.json"
+  },
+  "IPTD0022": {
+    "course_id": "IPTD0022",
+    "course_name": "四史专题",
+    "grade": "grade-2",
+    "aliases": [
+      "IPTD0022",
+      "IPTD0022-四史专题",
+      "四史专题"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/IPTD0022.json"
+  },
+  "CPTD0007": {
+    "course_id": "CPTD0007",
+    "course_name": "大学基础物理实验",
+    "grade": "grade-1",
+    "aliases": [
+      "CPTD0007",
+      "CPTD0007-大学基础物理实验",
+      "大学基础物理实验"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 24
+    },
+    "file_path": "data/courses/CPTD0007.json"
+  },
+  "ELEC0203": {
+    "course_id": "ELEC0203",
+    "course_name": "大学物理学(一)",
+    "grade": "grade-1",
+    "aliases": [
+      "ELEC0203",
+      "ELEC0203-大学物理学(一)",
+      "大学物理学(一)",
+      "大学物理学（一）"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "李老师",
+      "范老师",
+      "黄茜老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 12,
+      "exam_with_answers": 18,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/ELEC0203.json"
+  },
+  "MITD0001": {
+    "course_id": "MITD0001",
+    "course_name": "大学生活导航",
+    "grade": "grade-1",
+    "aliases": [
+      "MITD0001",
+      "MITD0001-大学生活导航",
+      "大学生活导航"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/MITD0001.json"
+  },
+  "LITE0244": {
+    "course_id": "LITE0244",
+    "course_name": "大学语文",
+    "grade": "grade-2",
+    "aliases": [
+      "LITE0244",
+      "LITE0244-大学语文",
+      "大学语文"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "姚孟泽老师",
+      "李素军"
+    ],
+    "resource_counts": {
+      "exam_paper": 2,
+      "exam_with_answers": 0,
+      "note": 13,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 2
+    },
+    "file_path": "data/courses/LITE0244.json"
+  },
+  "COSC0033": {
+    "course_id": "COSC0033",
+    "course_name": "大数据计算及应用",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0033",
+      "COSC0033-大数据计算及应用",
+      "大数据计算及应用"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "杨征路"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0033.json"
+  },
+  "CSSE0014": {
+    "course_id": "CSSE0014",
+    "course_name": "安全协议模型与设计",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0014",
+      "CSSE0014-安全协议模型与设计",
+      "安全协议模型与设计"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0014.json"
+  },
+  "COSC0030": {
+    "course_id": "COSC0030",
+    "course_name": "实习实训",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0030",
+      "COSC0030-实习实训",
+      "实习实训"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 2,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0030.json"
+  },
+  "CSSE0029": {
+    "course_id": "CSSE0029",
+    "course_name": "密码前沿技术",
+    "grade": "grade-2",
+    "aliases": [
+      "CSSE0029",
+      "CSSE0029-密码前沿技术",
+      "密码前沿技术"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0029.json"
+  },
+  "CSSE0030": {
+    "course_id": "CSSE0030",
+    "course_name": "密码协议",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0030",
+      "CSSE0030-密码协议",
+      "密码协议"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0030.json"
+  },
+  "CSSE0016": {
+    "course_id": "CSSE0016",
+    "course_name": "密码学",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0016",
+      "CSSE0016-密码学",
+      "密码学"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "古力",
+      "苏明",
+      "李老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 5,
+      "exam_with_answers": 0,
+      "note": 2,
+      "syllabus": 0,
+      "folder_collection": 8,
+      "external_reference": 0,
+      "other": 1
+    },
+    "file_path": "data/courses/CSSE0016.json"
+  },
+  "CSSE0047": {
+    "course_id": "CSSE0047",
+    "course_name": "密码学基础",
+    "grade": "grade-2",
+    "aliases": [
+      "CSSE0047",
+      "CSSE0047-密码学基础",
+      "密码学基础"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "苏明"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0047.json"
+  },
+  "CSSE0052": {
+    "course_id": "CSSE0052",
+    "course_name": "密码学综合实验",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0052",
+      "CSSE0052-密码学综合实验",
+      "密码学综合实验"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0052.json"
+  },
+  "CSSE0005": {
+    "course_id": "CSSE0005",
+    "course_name": "嵌入式系统",
+    "grade": "grade-2",
+    "aliases": [
+      "CSSE0005",
+      "CSSE0005-嵌入式系统",
+      "嵌入式系统"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "李老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 2,
+      "exam_with_answers": 0,
+      "note": 8,
+      "syllabus": 0,
+      "folder_collection": 3,
+      "external_reference": 0,
+      "other": 1
+    },
+    "file_path": "data/courses/CSSE0005.json"
+  },
+  "COSC0025": {
+    "course_id": "COSC0025",
+    "course_name": "并行程序设计",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0025",
+      "COSC0025-并行程序设计",
+      "并行程序设计"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "王刚老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0025.json"
+  },
+  "IPTD0024": {
+    "course_id": "IPTD0024",
+    "course_name": "思想道德与法治",
+    "grade": "",
+    "aliases": [
+      "思想道德与法治"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 5,
+      "note": 2,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/IPTD0024.json"
+  },
+  "IPTD0015": {
+    "course_id": "IPTD0015",
+    "course_name": "思想道德修养与法律基础",
+    "grade": "grade-1",
+    "aliases": [
+      "IPTD0015",
+      "IPTD0015-思想道德修养与法律基础",
+      "思想道德修养与法律基础"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/IPTD0015.json"
+  },
+  "CSSE0028": {
+    "course_id": "CSSE0028",
+    "course_name": "恶意代码分析与防治技术",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0028",
+      "CSSE0028-恶意代码分析与防治技术",
+      "恶意代码分析与防治技术"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "王志"
+    ],
+    "resource_counts": {
+      "exam_paper": 3,
+      "exam_with_answers": 0,
+      "note": 6,
+      "syllabus": 0,
+      "folder_collection": 13,
+      "external_reference": 0,
+      "other": 1
+    },
+    "file_path": "data/courses/CSSE0028.json"
+  },
+  "CSSE0021": {
+    "course_id": "CSSE0021",
+    "course_name": "情报分析",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0021",
+      "CSSE0021-情报分析",
+      "情报分析"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0021.json"
+  },
+  "CSSE0003": {
+    "course_id": "CSSE0003",
+    "course_name": "感知技术与应用",
+    "grade": "grade-2",
+    "aliases": [
+      "CSSE0003",
+      "CSSE0003-感知技术与应用",
+      "感知技术与应用"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "张玉"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0003.json"
+  },
+  "COSC0009": {
+    "course_id": "COSC0009",
+    "course_name": "操作系统",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0009",
+      "COSC0009-操作系统",
+      "操作系统"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "gxl老师",
+      "蒲凌君老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 2,
+      "exam_with_answers": 14,
+      "note": 3,
+      "syllabus": 0,
+      "folder_collection": 7,
+      "external_reference": 10,
+      "other": 2
+    },
+    "file_path": "data/courses/COSC0009.json"
+  },
+  "COSC0038": {
+    "course_id": "COSC0038",
+    "course_name": "数字信号处理",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0038",
+      "COSC0038-数字信号处理",
+      "数字信号处理"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "李老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0038.json"
+  },
+  "CSSE0017": {
+    "course_id": "CSSE0017",
+    "course_name": "数字图像处理",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0017",
+      "CSSE0017-数字图像处理",
+      "数字图像处理"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0017.json"
+  },
+  "COSC0006": {
+    "course_id": "COSC0006",
+    "course_name": "数字逻辑",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0006",
+      "COSC0006-数字逻辑",
+      "数字逻辑"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "杨老师",
+      "程老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 2,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 1
+    },
+    "file_path": "data/courses/COSC0006.json"
+  },
+  "COSC0041": {
+    "course_id": "COSC0041",
+    "course_name": "数字逻辑",
+    "grade": "",
+    "aliases": [
+      "COSC0041-数字逻辑",
+      "数字逻辑"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 2,
+      "exam_with_answers": 0,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 9,
+      "external_reference": 0,
+      "other": 2
+    },
+    "file_path": "data/courses/COSC0041.json"
+  },
+  "COSC0060": {
+    "course_id": "COSC0060",
+    "course_name": "数据可视化",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0060",
+      "COSC0060-数据可视化",
+      "数据可视化"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "王叙萌老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0060.json"
+  },
+  "CSSE0053": {
+    "course_id": "CSSE0053",
+    "course_name": "数据安全",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0053",
+      "CSSE0053-数据安全",
+      "数据安全"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 7,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0053.json"
+  },
+  "COSC0013": {
+    "course_id": "COSC0013",
+    "course_name": "数据库系统",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0013",
+      "COSC0013-数据库系统",
+      "数据库系统"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "袁晓洁老师",
+      "宋春瑶老师",
+      "温延龙老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 22,
+      "exam_with_answers": 7,
+      "note": 7,
+      "syllabus": 0,
+      "folder_collection": 2,
+      "external_reference": 0,
+      "other": 4
+    },
+    "file_path": "data/courses/COSC0013.json"
+  },
+  "COSC0007": {
+    "course_id": "COSC0007",
+    "course_name": "数据结构",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0007",
+      "COSC0007-数据结构",
+      "数据结构"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "辛老师",
+      "王老师",
+      "王伟老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 35,
+      "exam_with_answers": 18,
+      "note": 5,
+      "syllabus": 0,
+      "folder_collection": 1,
+      "external_reference": 8,
+      "other": 2
+    },
+    "file_path": "data/courses/COSC0007.json"
+  },
+  "CSSE0010": {
+    "course_id": "CSSE0010",
+    "course_name": "智能计算系统",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0010",
+      "CSSE0010-智能计算系统",
+      "智能计算系统"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "李涛",
+      "谢学说"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0010.json"
+  },
+  "COSC0028": {
+    "course_id": "COSC0028",
+    "course_name": "机器学习及应用",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0028",
+      "COSC0028-机器学习及应用",
+      "机器学习及应用"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "卫老师",
+      "刘老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0028.json"
+  },
+  "COSC0012": {
+    "course_id": "COSC0012",
+    "course_name": "概率论与数理统计",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0012",
+      "COSC0012-概率论与数理统计",
+      "概率论与数理统计"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "蔡祥睿",
+      "董晓东",
+      "蔡庆琼"
+    ],
+    "resource_counts": {
+      "exam_paper": 31,
+      "exam_with_answers": 18,
+      "note": 5,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 14,
+      "other": 7
+    },
+    "file_path": "data/courses/COSC0012.json"
+  },
+  "COSC0020": {
+    "course_id": "COSC0020",
+    "course_name": "毕业论文",
+    "grade": "grade-4",
+    "aliases": [
+      "COSC0020",
+      "COSC0020-毕业论文",
+      "毕业论文"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0020.json"
+  },
+  "IPTD0014": {
+    "course_id": "IPTD0014",
+    "course_name": "毛泽东思想和中国特色社会主义理论体系概论",
+    "grade": "grade-2",
+    "aliases": [
+      "IPTD0014",
+      "IPTD0014-毛泽东思想和中国特色社会主义理论体系概论",
+      "毛泽东思想和中国特色社会主义理论体系概论"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "赵佳佳",
+      "孙海东",
+      "李洁",
+      "任志江"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 7,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/IPTD0014.json"
+  },
+  "IPTD0023": {
+    "course_id": "IPTD0023",
+    "course_name": "毛泽东思想和中国特色社会主义理论体系概论",
+    "grade": "",
+    "aliases": [
+      "毛泽东思想和中国特色社会主义理论体系概论"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 3,
+      "exam_with_answers": 0,
+      "note": 7,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/IPTD0023.json"
+  },
+  "CSSE0002": {
+    "course_id": "CSSE0002",
+    "course_name": "汇编与逆向技术基础",
+    "grade": "grade-1",
+    "aliases": [
+      "CSSE0002",
+      "CSSE0002-汇编与逆向技术基础",
+      "汇编与逆向技术基础"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0002.json"
+  },
+  "CSSE0026": {
+    "course_id": "CSSE0026",
+    "course_name": "汇编与逆向技术基础",
+    "grade": "grade-2",
+    "aliases": [
+      "CSSE0026",
+      "CSSE0026-汇编与逆向技术基础",
+      "CSSE0026-汇编语言与逆向技术",
+      "汇编与逆向技术基础",
+      "汇编语言与逆向技术"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 2,
+      "exam_with_answers": 0,
+      "note": 3,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 21
+    },
+    "file_path": "data/courses/CSSE0026.json"
+  },
+  "汇编语言与逆向技术": {
+    "course_id": "汇编语言与逆向技术",
+    "course_name": "汇编语言与逆向技术",
+    "grade": "",
+    "aliases": [
+      "汇编语言与逆向技术"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 2,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 1
+    },
+    "file_path": "data/courses/汇编语言与逆向技术.json"
+  },
+  "LAWS0120": {
+    "course_id": "LAWS0120",
+    "course_name": "法学概论",
+    "grade": "grade-2",
+    "aliases": [
+      "LAWS0120",
+      "LAWS0120-法学概论",
+      "法学概论"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/LAWS0120.json"
+  },
+  "COSC0054": {
+    "course_id": "COSC0054",
+    "course_name": "深度学习及应用",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0054",
+      "COSC0054-深度学习及应用",
+      "深度学习及应用"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "侯淇彬"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 5,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0054.json"
+  },
+  "CSSE0007": {
+    "course_id": "CSSE0007",
+    "course_name": "物联网安全",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0007",
+      "CSSE0007-物联网安全",
+      "物联网安全"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0007.json"
+  },
+  "CSSE0008": {
+    "course_id": "CSSE0008",
+    "course_name": "物联网通信技术",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0008",
+      "CSSE0008-物联网通信技术",
+      "物联网通信技术"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0008.json"
+  },
+  "CSSE0049": {
+    "course_id": "CSSE0049",
+    "course_name": "现代密码学",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0049",
+      "CSSE0049-现代密码学",
+      "现代密码学"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0049.json"
+  },
+  "ELEC0204": {
+    "course_id": "ELEC0204",
+    "course_name": "电路基础",
+    "grade": "grade-1",
+    "aliases": [
+      "ELEC0204",
+      "ELEC0204-电路基础",
+      "电路基础"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "尚老师",
+      "杜月老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 4,
+      "exam_with_answers": 3,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 9
+    },
+    "file_path": "data/courses/ELEC0204.json"
+  },
+  "COSC0014": {
+    "course_id": "COSC0014",
+    "course_name": "离散数学",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0014",
+      "COSC0014-离散数学",
+      "离散数学"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "任明明",
+      "邵秀丽"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0014.json"
+  },
+  "COSC0037": {
+    "course_id": "COSC0037",
+    "course_name": "移动平台应用开发",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0037",
+      "COSC0037-移动平台应用开发",
+      "移动平台应用开发"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0037.json"
+  },
+  "CSSE0019": {
+    "course_id": "CSSE0019",
+    "course_name": "算法和协议中的安全机制及应用",
+    "grade": "grade-4",
+    "aliases": [
+      "CSSE0019",
+      "CSSE0019-算法和协议中的安全机制及应用",
+      "算法和协议中的安全机制及应用"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0019.json"
+  },
+  "COSC0016": {
+    "course_id": "COSC0016",
+    "course_name": "算法导论",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0016",
+      "COSC0016-算法导论",
+      "算法导论"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "苏老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0016.json"
+  },
+  "COSC0003": {
+    "course_id": "COSC0003",
+    "course_name": "线性代数",
+    "grade": "grade-1",
+    "aliases": [
+      "COSC0003",
+      "COSC0003-线性代数",
+      "线性代数"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "任明明"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0003.json"
+  },
+  "ARIN0014": {
+    "course_id": "ARIN0014",
+    "course_name": "线性代数",
+    "grade": "",
+    "aliases": [
+      "线性代数"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 8,
+      "exam_with_answers": 2,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 6,
+      "other": 0
+    },
+    "file_path": "data/courses/ARIN0014.json"
+  },
+  "ECON0340": {
+    "course_id": "ECON0340",
+    "course_name": "经济学原理",
+    "grade": "grade-2",
+    "aliases": [
+      "ECON0340",
+      "ECON0340-经济学原理",
+      "经济学原理"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/ECON0340.json"
+  },
+  "COSC0017": {
+    "course_id": "COSC0017",
+    "course_name": "编译系统原理",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0017",
+      "COSC0017-编译系统原理",
+      "编译系统原理"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "王刚老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 9,
+      "note": 13,
+      "syllabus": 0,
+      "folder_collection": 7,
+      "external_reference": 0,
+      "other": 11
+    },
+    "file_path": "data/courses/COSC0017.json"
+  },
+  "CSSE0009": {
+    "course_id": "CSSE0009",
+    "course_name": "网络安全技术",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0009",
+      "CSSE0009-网络安全技术",
+      "网络安全技术"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "张玉"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0009.json"
+  },
+  "CSSE0034": {
+    "course_id": "CSSE0034",
+    "course_name": "网络安全技术",
+    "grade": "",
+    "aliases": [
+      "CSSE0034-网络安全技术",
+      "网络安全技术"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 8,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0034.json"
+  },
+  "CSSE0038": {
+    "course_id": "CSSE0038",
+    "course_name": "网络技术与应用",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0038",
+      "CSSE0038-网络技术与应用",
+      "网络技术与应用"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "张建忠老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0038.json"
+  },
+  "CSSE0018": {
+    "course_id": "CSSE0018",
+    "course_name": "网络社会治理",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0018",
+      "CSSE0018-网络社会治理",
+      "网络社会治理"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0018.json"
+  },
+  "CSSE0057": {
+    "course_id": "CSSE0057",
+    "course_name": "网络空间安全国际前沿",
+    "grade": "",
+    "aliases": [
+      "CSSE0057-网络空间安全国际前沿",
+      "网络空间安全国际前沿"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 1,
+      "external_reference": 0,
+      "other": 3
+    },
+    "file_path": "data/courses/CSSE0057.json"
+  },
+  "COSC0001": {
+    "course_id": "COSC0001",
+    "course_name": "自然语言处理",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0001",
+      "COSC0001-自然语言处理",
+      "自然语言处理"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "秦勇教授",
+      "张莹教授"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0001.json"
+  },
+  "COSC0026": {
+    "course_id": "COSC0026",
+    "course_name": "计算方法",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0026",
+      "COSC0026-计算方法",
+      "计算方法"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0026.json"
+  },
+  "COSC0018": {
+    "course_id": "COSC0018",
+    "course_name": "计算机体系结构",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0018",
+      "COSC0018-计算机体系结构",
+      "计算机体系结构"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0018.json"
+  },
+  "COSC0035": {
+    "course_id": "COSC0035",
+    "course_name": "计算机图形学",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0035",
+      "COSC0035-计算机图形学",
+      "计算机图形学"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0035.json"
+  },
+  "COSC0034": {
+    "course_id": "COSC0034",
+    "course_name": "计算机接口技术",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0034",
+      "COSC0034-计算机接口技术",
+      "计算机接口技术"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0034.json"
+  },
+  "COSC0021": {
+    "course_id": "COSC0021",
+    "course_name": "计算机概论",
+    "grade": "grade-1",
+    "aliases": [
+      "COSC0021",
+      "COSC0021-计算机概论",
+      "计算机概论"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "李忠伟"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0021.json"
+  },
+  "CSSE0015": {
+    "course_id": "CSSE0015",
+    "course_name": "计算机病毒及其防治技术",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0015",
+      "CSSE0015-计算机病毒及其防治技术",
+      "计算机病毒及其防治技术"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0015.json"
+  },
+  "COSC0059": {
+    "course_id": "COSC0059",
+    "course_name": "计算机科学前沿技术",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0059",
+      "COSC0059-计算机科学前沿技术",
+      "计算机科学前沿技术"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0059.json"
+  },
+  "COSC0075": {
+    "course_id": "COSC0075",
+    "course_name": "计算机系统前沿",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0075",
+      "COSC0075-计算机系统前沿",
+      "计算机系统前沿"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0075.json"
+  },
+  "COSC0019": {
+    "course_id": "COSC0019",
+    "course_name": "计算机系统设计",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0019",
+      "COSC0019-计算机系统设计",
+      "计算机系统设计"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "卢冶"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0019.json"
+  },
+  "COSC0043": {
+    "course_id": "COSC0043",
+    "course_name": "计算机组成原理",
+    "grade": "grade-2",
+    "aliases": [
+      "COSC0043",
+      "COSC0043-计算机组成原理",
+      "计算机组成原理"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "张金老师",
+      "李涛老师",
+      "董前琨老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 5,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0043.json"
+  },
+  "CSSE0046": {
+    "course_id": "CSSE0046",
+    "course_name": "计算机组成原理",
+    "grade": "",
+    "aliases": [
+      "CSSE0046-计算机组成原理",
+      "计算机组成原理"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 10,
+      "exam_with_answers": 0,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 8,
+      "external_reference": 0,
+      "other": 2
+    },
+    "file_path": "data/courses/CSSE0046.json"
+  },
+  "COSC0010": {
+    "course_id": "COSC0010",
+    "course_name": "计算机网络",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0010",
+      "COSC0010-计算机网络",
+      "计算机网络"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "张建忠老师",
+      "徐敬东老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 2,
+      "exam_with_answers": 1,
+      "note": 4,
+      "syllabus": 0,
+      "folder_collection": 8,
+      "external_reference": 0,
+      "other": 2
+    },
+    "file_path": "data/courses/COSC0010.json"
+  },
+  "COSC0029": {
+    "course_id": "COSC0029",
+    "course_name": "计算机视觉基础",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0029",
+      "COSC0029-计算机视觉基础",
+      "计算机视觉基础"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "程明明"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0029.json"
+  },
+  "CSSE0051": {
+    "course_id": "CSSE0051",
+    "course_name": "计算理论",
+    "grade": "grade-3",
+    "aliases": [
+      "CSSE0051",
+      "CSSE0051-计算理论",
+      "计算理论"
+    ],
+    "has_reviews": true,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/CSSE0051.json"
+  },
+  "COSC0061": {
+    "course_id": "COSC0061",
+    "course_name": "语音信息处理技术",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0061",
+      "COSC0061-语音信息处理技术",
+      "语音信息处理技术"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "秦勇老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0061.json"
+  },
+  "CSSE0027": {
+    "course_id": "CSSE0027",
+    "course_name": "软件安全",
+    "grade": "grade-2",
+    "aliases": [
+      "CSSE0027",
+      "CSSE0027-软件安全",
+      "软件安全"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "刘哲理",
+      "张老师",
+      "范老师",
+      "李老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 4,
+      "exam_with_answers": 1,
+      "note": 4,
+      "syllabus": 0,
+      "folder_collection": 14,
+      "external_reference": 0,
+      "other": 1
+    },
+    "file_path": "data/courses/CSSE0027.json"
+  },
+  "COSC0048": {
+    "course_id": "COSC0048",
+    "course_name": "软件工程",
+    "grade": "grade-3",
+    "aliases": [
+      "COSC0048",
+      "COSC0048-软件工程",
+      "软件工程"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "徐思涵"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 6,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0048.json"
+  },
+  "IPTD0025": {
+    "course_id": "IPTD0025",
+    "course_name": "马克思主义基本原理",
+    "grade": "",
+    "aliases": [
+      "马克思主义基本原理"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 1,
+      "exam_with_answers": 20,
+      "note": 7,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 10,
+      "other": 4
+    },
+    "file_path": "data/courses/IPTD0025.json"
+  },
+  "IPTD0017": {
+    "course_id": "IPTD0017",
+    "course_name": "马克思主义基本原理概论",
+    "grade": "grade-1",
+    "aliases": [
+      "IPTD0017",
+      "IPTD0017-马克思主义基本原理概论",
+      "马克思主义基本原理概论"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "刘明明老师"
+    ],
+    "resource_counts": {
+      "exam_paper": 0,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/IPTD0017.json"
+  },
+  "AMTD0033": {
+    "course_id": "AMTD0033",
+    "course_name": "高等数学(A类)I/II",
+    "grade": "grade-1",
+    "aliases": [
+      "AMTD0033",
+      "AMTD0033-高等数学(A类)I/II",
+      "高等数学(A类)I/II",
+      "高等数学（A类）I"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "祝文壮"
+    ],
+    "resource_counts": {
+      "exam_paper": 16,
+      "exam_with_answers": 12,
+      "note": 1,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 13,
+      "other": 0
+    },
+    "file_path": "data/courses/AMTD0033.json"
+  },
+  "AMTD0034": {
+    "course_id": "AMTD0034",
+    "course_name": "高等数学（A类）II",
+    "grade": "",
+    "aliases": [
+      "高等数学（A类）II"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 16,
+      "exam_with_answers": 15,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 15,
+      "other": 0
+    },
+    "file_path": "data/courses/AMTD0034.json"
+  },
+  "COSC0002": {
+    "course_id": "COSC0002",
+    "course_name": "高级语言程序设计2-1",
+    "grade": "grade-1",
+    "aliases": [
+      "COSC0002",
+      "COSC0002-高级语言程序设计2-1",
+      "高级语言程序设计2-1"
+    ],
+    "has_reviews": true,
+    "teacher_names": [
+      "沈玮",
+      "李雨森"
+    ],
+    "resource_counts": {
+      "exam_paper": 1,
+      "exam_with_answers": 0,
+      "note": 0,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 2
+    },
+    "file_path": "data/courses/COSC0002.json"
+  },
+  "COSC0039": {
+    "course_id": "COSC0039",
+    "course_name": "高级语言程序设计2-2",
+    "grade": "",
+    "aliases": [
+      "高级语言程序设计2-2"
+    ],
+    "has_reviews": false,
+    "teacher_names": [],
+    "resource_counts": {
+      "exam_paper": 16,
+      "exam_with_answers": 1,
+      "note": 2,
+      "syllabus": 0,
+      "folder_collection": 0,
+      "external_reference": 0,
+      "other": 0
+    },
+    "file_path": "data/courses/COSC0039.json"
+  }
+}

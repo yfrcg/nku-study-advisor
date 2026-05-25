@@ -1,0 +1,59 @@
+{
+  "course_id": "COSC0014",
+  "course_name": "离散数学",
+  "grade": "grade-2",
+  "aliases": [
+    "COSC0014",
+    "COSC0014-离散数学",
+    "离散数学"
+  ],
+  "lookup_keys": [
+    "cosc0014",
+    "cosc0014离散数学",
+    "离散数学"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-2/COSC0014.md",
+    "source_path": "courses/grade-2/COSC0014.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n\n### 任明明\n\n#### 授课风格\n\n多数学生认为老师讲课严谨且内容清晰，尤其对基本概念的重视，让学生能够理解得更透彻。例如，有学生提到雨课堂习题的讲解非常深入，且老师答疑态度非常好，耐心且易于沟通。（[@mingxuZhang2, 2021Fall](https://github.com/mingxuZhang2)，[@natsunoshion, 2022Fall](https://github.com/natsunoshion)）\n\n对比邵老师的授课风格，部分学生认为该老师的**课程安排和讲解更加合理，整体体验较好**。（[@U0Ghost, 2022Fall](https://github.com/U0Ghost)）\n\n#### 考试相关\n\n考试难度适中，题型与模拟卷相似，适当复习可以帮助学生掌握主要题型。期末考试多为基础题，考试时老师也提供了一些指导性材料。（[@tttran67, 2021Fall](https://github.com/tttran67)）\n\n然而，**给分问题是学生较为集中的抱怨点**。部分学生在考试中取得较高完成度，但最终成绩略低于预期，有的同学认为评分标准不透明，或对小问题扣分过多。（[@mingxuZhang2, 2021Fall](https://github.com/mingxuZhang2)，[@natsunoshion, 2022Fall](https://github.com/natsunoshion)）\n\n对比邵老师，普遍认为该老师的打分较为严谨，隔壁班的同学在同样的答题水平下获得的分数略高（[@U0Ghost, 2022Fall](https://github.com/U0Ghost)）。\n\n#### 整体评价\n\n虽然给分略严，但老师的授课内容对学生后续学习有极大帮助，特别是课程中的关系代数和图论部分，对于将来的课程至关重要。（[@mingxuZhang2, 2021Fall](https://github.com/mingxuZhang2)）\n\n作为一门4学分的专业课，课程内容丰富且知识点较为分散，需要学生投入较多的精力来消化和吸收。\n\n尽管课程打分较严，整体学习体验仍然正面，特别是在理解和掌握基础概念方面，老师表现出了极高的教学水平。\n\n### 邵秀丽\n\n#### 授课风格\n\n邵老师的授课方式被部分学生认为速度较快，且更多是以念PPT的形式授课。（[@NKULYX, 2021Fall](https://github.com/NKULYX)）如果学生没有预习教材，可能会跟不上节奏。此外，教材中存在一些错误和误差，学生在期末复习时可能会遇到困难，建议结合例题和笔记进行复习。\n\n尽管**授课质量受到一些批评**，但邵老师**会在考试前提供重点范围**，帮助学生更有针对性地复习。多位同学表示，这些重点范围的内容大多会出现在考试中，形成了一定的“题库”效应。（[@NKULYX, 2021Fall](https://github.com/NKULYX)，[@Infrarelisxr, 2023Fall](https://github.com/Infrarelisxr)）\n\n#### 考试相关\n\n考试难度相对基础，尤其是比起平时作业，期末考试难度较低。（[@Infrarelisxr, 2023Fall](https://github.com/Infrarelisxr)），考核范围多集中在老师画出的重点范围内，因此考前复习这些重点有助于取得好成绩。\n\n尽管平时作业和课程内容较为复杂，期末考试的**给分情况整体比较慷慨**。部分学生反映，平时表现和期末表现都会得到较为宽松的评价，甚至有些经常缺课的同学仍能获得不错的成绩。（[@Infrarelisxr, 2023Fall](https://github.com/Infrarelisxr)，[@NKULYX, 2021Fall](https://github.com/NKULYX),）\n\n#### 整体评价\n\n课程内容抽象，部分模块较难，尤其是代数结构部分需要学生花费较多时间进行理解和记忆。然而，课程的评分机制较为宽松，尤其是期末考试的难度相对较低，老师也会提供明确的复习重点，帮助学生顺利通过。\n\n学生普遍认为这门课的学习过程虽然有难度，但最终的给分较为乐观，许多学生能够取得不错的成绩。因此，尽管学习过程中存在挑战，合理的复习和掌握重点仍然可以获得好成绩。"
+      }
+    ],
+    "reviewer_names": [
+      "任明明",
+      "邵秀丽",
+      "mingxuZhang2, 2021Fall",
+      "natsunoshion, 2022Fall",
+      "U0Ghost, 2022Fall",
+      "tttran67, 2021Fall",
+      "NKULYX, 2021Fall",
+      "Infrarelisxr, 2023Fall"
+    ],
+    "teacher_names": [
+      "任明明",
+      "邵秀丽"
+    ],
+    "review_markdown": "## 上课体验\n\n### 任明明\n\n#### 授课风格\n\n多数学生认为老师讲课严谨且内容清晰，尤其对基本概念的重视，让学生能够理解得更透彻。例如，有学生提到雨课堂习题的讲解非常深入，且老师答疑态度非常好，耐心且易于沟通。（[@mingxuZhang2, 2021Fall](https://github.com/mingxuZhang2)，[@natsunoshion, 2022Fall](https://github.com/natsunoshion)）\n\n对比邵老师的授课风格，部分学生认为该老师的**课程安排和讲解更加合理，整体体验较好**。（[@U0Ghost, 2022Fall](https://github.com/U0Ghost)）\n\n#### 考试相关\n\n考试难度适中，题型与模拟卷相似，适当复习可以帮助学生掌握主要题型。期末考试多为基础题，考试时老师也提供了一些指导性材料。（[@tttran67, 2021Fall](https://github.com/tttran67)）\n\n然而，**给分问题是学生较为集中的抱怨点**。部分学生在考试中取得较高完成度，但最终成绩略低于预期，有的同学认为评分标准不透明，或对小问题扣分过多。（[@mingxuZhang2, 2021Fall](https://github.com/mingxuZhang2)，[@natsunoshion, 2022Fall](https://github.com/natsunoshion)）\n\n对比邵老师，普遍认为该老师的打分较为严谨，隔壁班的同学在同样的答题水平下获得的分数略高（[@U0Ghost, 2022Fall](https://github.com/U0Ghost)）。\n\n#### 整体评价\n\n虽然给分略严，但老师的授课内容对学生后续学习有极大帮助，特别是课程中的关系代数和图论部分，对于将来的课程至关重要。（[@mingxuZhang2, 2021Fall](https://github.com/mingxuZhang2)）\n\n作为一门4学分的专业课，课程内容丰富且知识点较为分散，需要学生投入较多的精力来消化和吸收。\n\n尽管课程打分较严，整体学习体验仍然正面，特别是在理解和掌握基础概念方面，老师表现出了极高的教学水平。\n\n### 邵秀丽\n\n#### 授课风格\n\n邵老师的授课方式被部分学生认为速度较快，且更多是以念PPT的形式授课。（[@NKULYX, 2021Fall](https://github.com/NKULYX)）如果学生没有预习教材，可能会跟不上节奏。此外，教材中存在一些错误和误差，学生在期末复习时可能会遇到困难，建议结合例题和笔记进行复习。\n\n尽管**授课质量受到一些批评**，但邵老师**会在考试前提供重点范围**，帮助学生更有针对性地复习。多位同学表示，这些重点范围的内容大多会出现在考试中，形成了一定的“题库”效应。（[@NKULYX, 2021Fall](https://github.com/NKULYX)，[@Infrarelisxr, 2023Fall](https://github.com/Infrarelisxr)）\n\n#### 考试相关\n\n考试难度相对基础，尤其是比起平时作业，期末考试难度较低。（[@Infrarelisxr, 2023Fall](https://github.com/Infrarelisxr)），考核范围多集中在老师画出的重点范围内，因此考前复习这些重点有助于取得好成绩。\n\n尽管平时作业和课程内容较为复杂，期末考试的**给分情况整体比较慷慨**。部分学生反映，平时表现和期末表现都会得到较为宽松的评价，甚至有些经常缺课的同学仍能获得不错的成绩。（[@Infrarelisxr, 2023Fall](https://github.com/Infrarelisxr)，[@NKULYX, 2021Fall](https://github.com/NKULYX),）\n\n#### 整体评价\n\n课程内容抽象，部分模块较难，尤其是代数结构部分需要学生花费较多时间进行理解和记忆。然而，课程的评分机制较为宽松，尤其是期末考试的难度相对较低，老师也会提供明确的复习重点，帮助学生顺利通过。\n\n学生普遍认为这门课的学习过程虽然有难度，但最终的给分较为乐观，许多学生能够取得不错的成绩。因此，尽管学习过程中存在挑战，合理的复习和掌握重点仍然可以获得好成绩。"
+  }
+}

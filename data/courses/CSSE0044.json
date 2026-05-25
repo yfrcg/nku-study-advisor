@@ -1,0 +1,91 @@
+{
+  "course_id": "CSSE0044",
+  "course_name": "信息安全前沿技术",
+  "grade": "",
+  "aliases": [
+    "CSSE0044-信息安全前沿技术",
+    "信息安全前沿技术"
+  ],
+  "lookup_keys": [
+    "csse0044",
+    "csse0044信息安全前沿技术",
+    "信息安全前沿技术"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [
+      {
+        "title": "课程说明 README.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0044-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%89%8D%E6%B2%BF%E6%8A%80%E6%9C%AF/README.md",
+        "summary": "课程说明、资源目录或考试/实验说明资料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": [
+      {
+        "title": "2211044-陆皓喆-李朝晖-基于信息隐藏技术的综述报告.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0044-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%89%8D%E6%B2%BF%E6%8A%80%E6%9C%AF/2211044-%E9%99%86%E7%9A%93%E5%96%86-%E6%9D%8E%E6%9C%9D%E6%99%96-%E5%9F%BA%E4%BA%8E%E4%BF%A1%E6%81%AF%E9%9A%90%E8%97%8F%E6%8A%80%E6%9C%AF%E7%9A%84%E7%BB%BC%E8%BF%B0%E6%8A%A5%E5%91%8A.doc",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "2211044-陆皓喆-李朝晖-基于信息隐藏技术的综述报告.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0044-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%89%8D%E6%B2%BF%E6%8A%80%E6%9C%AF/2211044-%E9%99%86%E7%9A%93%E5%96%86-%E6%9D%8E%E6%9C%9D%E6%99%96-%E5%9F%BA%E4%BA%8E%E4%BF%A1%E6%81%AF%E9%9A%90%E8%97%8F%E6%8A%80%E6%9C%AF%E7%9A%84%E7%BB%BC%E8%BF%B0%E6%8A%A5%E5%91%8A.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "课堂讨论一_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0044-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%89%8D%E6%B2%BF%E6%8A%80%E6%9C%AF/%E8%AF%BE%E5%A0%82%E8%AE%A8%E8%AE%BA%E4%B8%80_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "课堂讨论三_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0044-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%89%8D%E6%B2%BF%E6%8A%80%E6%9C%AF/%E8%AF%BE%E5%A0%82%E8%AE%A8%E8%AE%BA%E4%B8%89_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "课堂讨论二_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0044-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%89%8D%E6%B2%BF%E6%8A%80%E6%9C%AF/%E8%AF%BE%E5%A0%82%E8%AE%A8%E8%AE%BA%E4%BA%8C_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "课堂讨论五_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0044-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%89%8D%E6%B2%BF%E6%8A%80%E6%9C%AF/%E8%AF%BE%E5%A0%82%E8%AE%A8%E8%AE%BA%E4%BA%94_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "课堂讨论四_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0044-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%89%8D%E6%B2%BF%E6%8A%80%E6%9C%AF/%E8%AF%BE%E5%A0%82%E8%AE%A8%E8%AE%BA%E5%9B%9B_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      }
+    ]
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 1,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 7
+  },
+  "reviews": {
+    "has_reviews": false,
+    "source_url": "",
+    "source_path": "",
+    "review_sections": [],
+    "reviewer_names": [],
+    "teacher_names": [],
+    "review_markdown": ""
+  }
+}

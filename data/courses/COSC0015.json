@@ -1,0 +1,156 @@
+{
+  "course_id": "COSC0015",
+  "course_name": "人工智能导论",
+  "grade": "grade-2",
+  "aliases": [
+    "COSC0015",
+    "COSC0015-人工智能导论",
+    "人工智能导论"
+  ],
+  "lookup_keys": [
+    "cosc0015",
+    "cosc0015人工智能导论",
+    "人工智能导论"
+  ],
+  "resource_groups": {
+    "exam_paper": [
+      {
+        "title": "2021-2022学年人工智能导论期末考试.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0015-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/2021-2022%E5%AD%A6%E5%B9%B4%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2022-2023学年人工智能导论期末考试.png",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0015-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/2022-2023%E5%AD%A6%E5%B9%B4%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.png",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2023-2024学年人工智能导论期末考试.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0015-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/2023-2024%E5%AD%A6%E5%B9%B4%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2024-2025学年人工智能导论期末考试.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0015-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/2024-2025%E5%AD%A6%E5%B9%B4%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "exam_with_answers": [],
+    "note": [
+      {
+        "title": "19级考点.jpg",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0015-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/19%E7%BA%A7%E8%80%83%E7%82%B9.jpg",
+        "summary": "仓库中的笔记、重点或复习资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "人工智能导论期末_刘修铭.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA%E6%9C%9F%E6%9C%AB_%E5%88%98%E4%BF%AE%E9%93%AD.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "人工智能导论期末复习.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "课程说明 README.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/COSC0015-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/README.md",
+        "summary": "课程说明、资源目录或考试/实验说明资料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [
+      {
+        "title": "Lab1_斑马问题",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0015-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/Lab1_%E6%96%91%E9%A9%AC%E9%97%AE%E9%A2%98",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab2_黑白棋问题",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0015-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/Lab2_%E9%BB%91%E7%99%BD%E6%A3%8B%E9%97%AE%E9%A2%98",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab3_垃圾短信识别",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0015-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/Lab3_%E5%9E%83%E5%9C%BE%E7%9F%AD%E4%BF%A1%E8%AF%86%E5%88%AB",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab4_特征人脸识别",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0015-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/Lab4_%E7%89%B9%E5%BE%81%E4%BA%BA%E8%84%B8%E8%AF%86%E5%88%AB",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab5_口罩佩戴检测",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0015-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/Lab5_%E5%8F%A3%E7%BD%A9%E4%BD%A9%E6%88%B4%E6%A3%80%E6%B5%8B",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab6_机器人自动走迷宫",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0015-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/Lab6_%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%87%AA%E5%8A%A8%E8%B5%B0%E8%BF%B7%E5%AE%AB",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "大作业_论文研读",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0015-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/%E5%A4%A7%E4%BD%9C%E4%B8%9A_%E8%AE%BA%E6%96%87%E7%A0%94%E8%AF%BB",
+        "summary": "目录内包含课程设计、专题报告或大作业相关材料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "external_reference": [],
+    "other": [
+      {
+        "title": "雨课堂练习题.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/%E9%9B%A8%E8%AF%BE%E5%A0%82%E7%BB%83%E4%B9%A0%E9%A2%98.pdf",
+        "summary": "课程相关的习题、练习题、错题或补充题目资料。",
+        "origin": "nku_course_note"
+      }
+    ]
+  },
+  "resource_counts": {
+    "exam_paper": 4,
+    "exam_with_answers": 0,
+    "note": 4,
+    "syllabus": 0,
+    "folder_collection": 7,
+    "external_reference": 0,
+    "other": 1
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-2/COSC0015.md",
+    "source_path": "courses/grade-2/COSC0015.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### 程明明\n- 考核方式：期末考试基本为基础概念考察，实验部分需要一定的自学能力。\n- 给分情况：可能不会太高，但整体不用太担心。\n- 是否签到点名：有过一次全班点名。\n- 授课风格：内容繁多，讲解偏理论。\n\n### 刘夏雷\n- 考核方式：考试占40%，实验、大作业等占60%。\n- 往年题库：选择题多为PPT原题，大题基本是课后作业原题。\n- 上课体验：实验讲解较清晰，教师和助教都很用心。\n\n### 郭春乐\n- 考核方式：考试占40%，实验、大作业等占60%。\n- 给分情况：给分较为宽松，有捞人现象。\n- 是否签到点名：课堂有过点名，实验未签到。\n- 授课风格：考试难度较大，内容较全面。\n\n### 其他学生评论\n- 课程内容较广泛，但深度不够，实验部分能起到较大作用。\n- 考试难度较低，选择题多为PPT原题，大题也有参考性。\n- 实验作业较为具体，需要一定的编程能力。\n- 考试分数构成合理，实验、大作业、出勤等占比较多。\n\n总体来说，这门课程对人工智能感兴趣的同学有一定的吸引力，但对于追求深度学习和应用的同学可能需要额外的自学和实践。考试给分相对宽松，学习压力相对较小。如果想深入研究人工智能，建议结合实际项目进行学习。"
+      }
+    ],
+    "reviewer_names": [
+      "程明明",
+      "刘夏雷",
+      "郭春乐",
+      "其他学生评论"
+    ],
+    "teacher_names": [
+      "程明明",
+      "刘夏雷",
+      "郭春乐"
+    ],
+    "review_markdown": "## 上课体验\n### 程明明\n- 考核方式：期末考试基本为基础概念考察，实验部分需要一定的自学能力。\n- 给分情况：可能不会太高，但整体不用太担心。\n- 是否签到点名：有过一次全班点名。\n- 授课风格：内容繁多，讲解偏理论。\n\n### 刘夏雷\n- 考核方式：考试占40%，实验、大作业等占60%。\n- 往年题库：选择题多为PPT原题，大题基本是课后作业原题。\n- 上课体验：实验讲解较清晰，教师和助教都很用心。\n\n### 郭春乐\n- 考核方式：考试占40%，实验、大作业等占60%。\n- 给分情况：给分较为宽松，有捞人现象。\n- 是否签到点名：课堂有过点名，实验未签到。\n- 授课风格：考试难度较大，内容较全面。\n\n### 其他学生评论\n- 课程内容较广泛，但深度不够，实验部分能起到较大作用。\n- 考试难度较低，选择题多为PPT原题，大题也有参考性。\n- 实验作业较为具体，需要一定的编程能力。\n- 考试分数构成合理，实验、大作业、出勤等占比较多。\n\n总体来说，这门课程对人工智能感兴趣的同学有一定的吸引力，但对于追求深度学习和应用的同学可能需要额外的自学和实践。考试给分相对宽松，学习压力相对较小。如果想深入研究人工智能，建议结合实际项目进行学习。"
+  }
+}

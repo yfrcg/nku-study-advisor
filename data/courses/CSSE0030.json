@@ -1,0 +1,47 @@
+{
+  "course_id": "CSSE0030",
+  "course_name": "密码协议",
+  "grade": "grade-3",
+  "aliases": [
+    "CSSE0030",
+    "CSSE0030-密码协议",
+    "密码协议"
+  ],
+  "lookup_keys": [
+    "csse0030",
+    "csse0030密码协议",
+    "密码协议"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-3/CSSE0030.md",
+    "source_path": "courses/grade-3/CSSE0030.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "# CSSE0030 密码协议\n\n本课程页面暂无内容，期待大家的共同建设\\~🔥\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+      }
+    ],
+    "reviewer_names": [],
+    "teacher_names": [],
+    "review_markdown": "# CSSE0030 密码协议\n\n本课程页面暂无内容，期待大家的共同建设\\~🔥\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+  }
+}

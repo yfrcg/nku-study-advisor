@@ -1,0 +1,139 @@
+{
+  "course_id": "CSSE0005",
+  "course_name": "嵌入式系统",
+  "grade": "grade-2",
+  "aliases": [
+    "CSSE0005",
+    "CSSE0005-嵌入式系统",
+    "嵌入式系统"
+  ],
+  "lookup_keys": [
+    "csse0005",
+    "csse0005嵌入式系统",
+    "嵌入式系统"
+  ],
+  "resource_groups": {
+    "exam_paper": [
+      {
+        "title": "2023-2024学年《嵌入式系统》期末考试.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0005-%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/2023-2024%E5%AD%A6%E5%B9%B4%E3%80%8A%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F%E3%80%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2024-2025学年《嵌入式系统》考试回忆版.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0005-%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/2024-2025%E5%AD%A6%E5%B9%B4%E3%80%8A%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F%E3%80%8B%E8%80%83%E8%AF%95%E5%9B%9E%E5%BF%86%E7%89%88.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "exam_with_answers": [],
+    "note": [
+      {
+        "title": "2022年2-6月第二学期《嵌入式系统原理》期末复习资料汇总.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/2022%E5%B9%B42-6%E6%9C%88%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E3%80%8A%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E3%80%8B%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99%E6%B1%87%E6%80%BB.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "2022年2-6月第二学期《嵌入式系统原理》期末复习资料汇总.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0005-%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/2022%E5%B9%B42-6%E6%9C%88%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E3%80%8A%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E3%80%8B%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99%E6%B1%87%E6%80%BB.pdf",
+        "summary": "仓库中的笔记、重点或复习资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2023年2-6月第二学期《嵌入式系统原理》期末复习资料汇总（fortest期末无颜色首次下发20230602））.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/2023%E5%B9%B42-6%E6%9C%88%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E3%80%8A%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E3%80%8B%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99%E6%B1%87%E6%80%BB%EF%BC%88fortest%E6%9C%9F%E6%9C%AB%E6%97%A0%E9%A2%9C%E8%89%B2%E9%A6%96%E6%AC%A1%E4%B8%8B%E5%8F%9120230602%EF%BC%89%EF%BC%89.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "2023年2-6月第二学期《嵌入式系统原理》期末复习资料汇总（fortest期末无颜色首次下发20230602））.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0005-%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/2023%E5%B9%B42-6%E6%9C%88%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E3%80%8A%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E3%80%8B%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99%E6%B1%87%E6%80%BB%EF%BC%88fortest%E6%9C%9F%E6%9C%AB%E6%97%A0%E9%A2%9C%E8%89%B2%E9%A6%96%E6%AC%A1%E4%B8%8B%E5%8F%9120230602%EF%BC%89%EF%BC%89.pdf",
+        "summary": "仓库中的笔记、重点或复习资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2024年2-6月第二学期《嵌入式系统原理》期末复习资料汇总（fortest期末无颜色下发20240607））.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/2024%E5%B9%B42-6%E6%9C%88%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E3%80%8A%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E3%80%8B%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99%E6%B1%87%E6%80%BB%EF%BC%88fortest%E6%9C%9F%E6%9C%AB%E6%97%A0%E9%A2%9C%E8%89%B2%E4%B8%8B%E5%8F%9120240607%EF%BC%89%EF%BC%89.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "2024年2-6月第二学期《嵌入式系统原理》期末复习资料汇总（fortest期末无颜色下发20240607））.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0005-%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/2024%E5%B9%B42-6%E6%9C%88%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E3%80%8A%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E3%80%8B%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99%E6%B1%87%E6%80%BB%EF%BC%88fortest%E6%9C%9F%E6%9C%AB%E6%97%A0%E9%A2%9C%E8%89%B2%E4%B8%8B%E5%8F%9120240607%EF%BC%89%EF%BC%89.pdf",
+        "summary": "仓库中的笔记、重点或复习资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "嵌门永存.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E5%B5%8C%E9%97%A8%E6%B0%B8%E5%AD%98.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "课程说明 README.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0005-%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/README.md",
+        "summary": "课程说明、资源目录或考试/实验说明资料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [
+      {
+        "title": "嵌入式期末复习",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0005-%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0",
+        "summary": "目录内包含课件、复习资料或相关附件。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "课件",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0005-%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E8%AF%BE%E4%BB%B6",
+        "summary": "目录内包含课件、复习资料或相关附件。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "课程设计",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0005-%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E8%AF%BE%E7%A8%8B%E8%AE%BE%E8%AE%A1",
+        "summary": "目录内包含课程设计、专题报告或大作业相关材料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "external_reference": [],
+    "other": [
+      {
+        "title": "嵌门永存.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0005-%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E5%B5%8C%E9%97%A8%E6%B0%B8%E5%AD%98.pdf",
+        "summary": "仓库中的补充资料。",
+        "origin": "nku_final_exam"
+      }
+    ]
+  },
+  "resource_counts": {
+    "exam_paper": 2,
+    "exam_with_answers": 0,
+    "note": 8,
+    "syllabus": 0,
+    "folder_collection": 3,
+    "external_reference": 0,
+    "other": 1
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-2/CSSE0005.md",
+    "source_path": "courses/grade-2/CSSE0005.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### 李老师\n- 给分情况：给分较为宽松，80+没有问题，但与课程内容联系有待加强。\n- 考核方式：期末考试占比较大，需要背诵大量内容，考试题量较大。\n- 是否签到点名：未提及。\n- 授课风格：上课内容较玄学，实验课任务繁重，需要自主学习和思考。"
+      }
+    ],
+    "reviewer_names": [
+      "李老师"
+    ],
+    "teacher_names": [
+      "李老师"
+    ],
+    "review_markdown": "## 上课体验\n### 李老师\n- 给分情况：给分较为宽松，80+没有问题，但与课程内容联系有待加强。\n- 考核方式：期末考试占比较大，需要背诵大量内容，考试题量较大。\n- 是否签到点名：未提及。\n- 授课风格：上课内容较玄学，实验课任务繁重，需要自主学习和思考。"
+  }
+}

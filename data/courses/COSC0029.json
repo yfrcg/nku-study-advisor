@@ -1,0 +1,51 @@
+{
+  "course_id": "COSC0029",
+  "course_name": "计算机视觉基础",
+  "grade": "grade-3",
+  "aliases": [
+    "COSC0029",
+    "COSC0029-计算机视觉基础",
+    "计算机视觉基础"
+  ],
+  "lookup_keys": [
+    "cosc0029",
+    "cosc0029计算机视觉基础",
+    "计算机视觉基础"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-3/COSC0029.md",
+    "source_path": "courses/grade-3/COSC0029.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### 程明明\n- 老师的授课水平很高，每个知识点都讲解得很透彻。\n- 课堂内容密度大，在中后期需要认真听讲。\n- 每节课都有签到，作业和随堂测试占总成绩。\n- 作业涉及经典算法的实现，需要认真对待，老师对抄袭非常反感。\n- 大作业需要提前规划和充足时间，建议将其当做一门必修课的大作业对待。"
+      }
+    ],
+    "reviewer_names": [
+      "程明明"
+    ],
+    "teacher_names": [
+      "程明明"
+    ],
+    "review_markdown": "## 上课体验\n### 程明明\n- 老师的授课水平很高，每个知识点都讲解得很透彻。\n- 课堂内容密度大，在中后期需要认真听讲。\n- 每节课都有签到，作业和随堂测试占总成绩。\n- 作业涉及经典算法的实现，需要认真对待，老师对抄袭非常反感。\n- 大作业需要提前规划和充足时间，建议将其当做一门必修课的大作业对待。"
+  }
+}

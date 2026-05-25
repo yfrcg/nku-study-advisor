@@ -1,0 +1,74 @@
+{
+  "course_id": "CSSE0057",
+  "course_name": "网络空间安全国际前沿",
+  "grade": "",
+  "aliases": [
+    "CSSE0057-网络空间安全国际前沿",
+    "网络空间安全国际前沿"
+  ],
+  "lookup_keys": [
+    "csse0057",
+    "csse0057网络空间安全国际前沿",
+    "网络空间安全国际前沿"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [
+      {
+        "title": "课程说明 README.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0057-%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%AE%89%E5%85%A8%E5%9B%BD%E9%99%85%E5%89%8D%E6%B2%BF/README.md",
+        "summary": "课程说明、资源目录或考试/实验说明资料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [
+      {
+        "title": "根目录代码与实验文件",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0057-%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%AE%89%E5%85%A8%E5%9B%BD%E9%99%85%E5%89%8D%E6%B2%BF",
+        "summary": "课程根目录包含代码、工程文件或其他实验材料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "external_reference": [],
+    "other": [
+      {
+        "title": "02 - standalone_programs_C_code_vulnerabilities.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0057-%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%AE%89%E5%85%A8%E5%9B%BD%E9%99%85%E5%89%8D%E6%B2%BF/02%20-%20standalone_programs_C_code_vulnerabilities.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "2211044-陆皓喆.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0057-%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%AE%89%E5%85%A8%E5%9B%BD%E9%99%85%E5%89%8D%E6%B2%BF/2211044-%E9%99%86%E7%9A%93%E5%96%86.docx",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "2211044-陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0057-%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%AE%89%E5%85%A8%E5%9B%BD%E9%99%85%E5%89%8D%E6%B2%BF/2211044-%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      }
+    ]
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 1,
+    "syllabus": 0,
+    "folder_collection": 1,
+    "external_reference": 0,
+    "other": 3
+  },
+  "reviews": {
+    "has_reviews": false,
+    "source_url": "",
+    "source_path": "",
+    "review_sections": [],
+    "reviewer_names": [],
+    "teacher_names": [],
+    "review_markdown": ""
+  }
+}

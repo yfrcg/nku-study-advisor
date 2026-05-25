@@ -1,0 +1,19 @@
+{
+  "schema_version": "3.0",
+  "description": "Sharded course knowledge files for token-efficient skill lookup.",
+  "read_order": [
+    "data/indexes/course_lookup.json",
+    "data/indexes/course_name_candidates.json",
+    "data/routes/intent_routes.json",
+    "data/routes/resource_type_locations.json",
+    "data/routes/review_locations.json",
+    "data/indexes/course_catalog.json",
+    "data/courses/{course_id}.json"
+  ],
+  "directories": {
+    "indexes": "data/indexes",
+    "routes": "data/routes",
+    "courses": "data/courses",
+    "sources": "data/sources"
+  }
+}

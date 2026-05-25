@@ -1,0 +1,58 @@
+{
+  "course_id": "汇编语言与逆向技术",
+  "course_name": "汇编语言与逆向技术",
+  "grade": "",
+  "aliases": [
+    "汇编语言与逆向技术"
+  ],
+  "lookup_keys": [
+    "汇编语言与逆向技术"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [
+      {
+        "title": "汇编语言与逆向技术笔记.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "知识点.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/%E7%9F%A5%E8%AF%86%E7%82%B9.docx",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": [
+      {
+        "title": "汇编小题.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80%E4%B8%8E%E9%80%86%E5%90%91%E6%8A%80%E6%9C%AF/%E6%B1%87%E7%BC%96%E5%B0%8F%E9%A2%98.docx",
+        "summary": "课程相关的习题、练习题、错题或补充题目资料。",
+        "origin": "nku_course_note"
+      }
+    ]
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 2,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 1
+  },
+  "reviews": {
+    "has_reviews": false,
+    "source_url": "",
+    "source_path": "",
+    "review_sections": [],
+    "reviewer_names": [],
+    "teacher_names": [],
+    "review_markdown": ""
+  }
+}

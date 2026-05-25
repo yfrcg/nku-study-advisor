@@ -1,0 +1,59 @@
+{
+  "course_id": "CSSE0010",
+  "course_name": "智能计算系统",
+  "grade": "grade-3",
+  "aliases": [
+    "CSSE0010",
+    "CSSE0010-智能计算系统",
+    "智能计算系统"
+  ],
+  "lookup_keys": [
+    "csse0010",
+    "csse0010智能计算系统",
+    "智能计算系统"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-3/CSSE0010.md",
+    "source_path": "courses/grade-3/CSSE0010.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### 李涛\n- NKU-Yang: \"只能说真的是非常适合混学分的课，想拿高分很难，但是只要不摆烂也不会太低。\"\n- tinsir888: \"选课时间：2022Spring，授课老师李涛，讲授内容可以简单认为智能计算系统 = 深度学习 + 计算机体系结构。\"\n\n### 谢学说\n- Emanual20: \"要是说GAN之前的都有，GAN没有是因为我也不会写。\"\n- ssss2233: \"请问有代码可以参考吗，谢谢。\"\n\n### 考核方式\n- 期末大作业：老师会给一个选题，小组为单位完成，最终要求提交代码、研究论文等。2022 Spring 的选题是“DCGAN 增强数据集以提高行人重识别的效果”。\n- 期末考试：原计划期末开卷考试，由于疫情，2022 Spring 改为期末大作业结课。\n\n### 往年题库\n- 一些与课程有关的网站：[课程官网](http://novel.ict.ac.cn/aics/)、[课程的B站官号](https://space.bilibili.com/494117284)、[寒武纪开发平台论坛](https://forum.cambricon.com/)\n\n总体评价：学生反馈课程内容较为丰富，作业和实验任务较为具体，考核方式较为灵活。虽然存在一些槽点，但学生认为好好学习还是能够学到一些东西。"
+      }
+    ],
+    "reviewer_names": [
+      "李涛",
+      "谢学说",
+      "考核方式",
+      "往年题库",
+      "NKU-Yang",
+      "tinsir888",
+      "Emanual20",
+      "ssss2233"
+    ],
+    "teacher_names": [
+      "李涛",
+      "谢学说"
+    ],
+    "review_markdown": "## 上课体验\n### 李涛\n- NKU-Yang: \"只能说真的是非常适合混学分的课，想拿高分很难，但是只要不摆烂也不会太低。\"\n- tinsir888: \"选课时间：2022Spring，授课老师李涛，讲授内容可以简单认为智能计算系统 = 深度学习 + 计算机体系结构。\"\n\n### 谢学说\n- Emanual20: \"要是说GAN之前的都有，GAN没有是因为我也不会写。\"\n- ssss2233: \"请问有代码可以参考吗，谢谢。\"\n\n### 考核方式\n- 期末大作业：老师会给一个选题，小组为单位完成，最终要求提交代码、研究论文等。2022 Spring 的选题是“DCGAN 增强数据集以提高行人重识别的效果”。\n- 期末考试：原计划期末开卷考试，由于疫情，2022 Spring 改为期末大作业结课。\n\n### 往年题库\n- 一些与课程有关的网站：[课程官网](http://novel.ict.ac.cn/aics/)、[课程的B站官号](https://space.bilibili.com/494117284)、[寒武纪开发平台论坛](https://forum.cambricon.com/)\n\n总体评价：学生反馈课程内容较为丰富，作业和实验任务较为具体，考核方式较为灵活。虽然存在一些槽点，但学生认为好好学习还是能够学到一些东西。"
+  }
+}

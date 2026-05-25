@@ -1,0 +1,309 @@
+{
+  "course_id": "AMTD0033",
+  "course_name": "高等数学(A类)I/II",
+  "grade": "grade-1",
+  "aliases": [
+    "AMTD0033",
+    "AMTD0033-高等数学(A类)I/II",
+    "高等数学(A类)I/II",
+    "高等数学（A类）I"
+  ],
+  "lookup_keys": [
+    "amtd0033",
+    "amtd0033高等数学a类iii",
+    "高等数学a类i",
+    "高等数学a类iii"
+  ],
+  "resource_groups": {
+    "exam_paper": [
+      {
+        "title": "(A卷)2016级一元函数积分（信）考试试卷.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E7%A7%AF%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%28A%E5%8D%B7%292016%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E7%A7%AF%E5%88%86%EF%BC%88%E4%BF%A1%EF%BC%89%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "(A卷)2017级一元函数积分（信）考试试卷.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E7%A7%AF%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%28A%E5%8D%B7%292017%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E7%A7%AF%E5%88%86%EF%BC%88%E4%BF%A1%EF%BC%89%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "(A卷)2018级一元函数积分（信）考试试卷.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E7%A7%AF%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%28A%E5%8D%B7%292018%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E7%A7%AF%E5%88%86%EF%BC%88%E4%BF%A1%EF%BC%89%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "(A卷)2019级一元函数积分（信）考试试卷.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E7%A7%AF%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%28A%E5%8D%B7%292019%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E7%A7%AF%E5%88%86%EF%BC%88%E4%BF%A1%EF%BC%89%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "(A卷)2020级一元函数积分（信）考试试卷.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E7%A7%AF%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%28A%E5%8D%B7%292020%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E7%A7%AF%E5%88%86%EF%BC%88%E4%BF%A1%EF%BC%89%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "(A卷)信息类2015级一元函数微分学考试试卷.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%28A%E5%8D%B7%29%E4%BF%A1%E6%81%AF%E7%B1%BB2015%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E5%BE%AE%E5%88%86%E5%AD%A6%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "(A卷)信息类2016级一元函数微分学考试试卷.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%28A%E5%8D%B7%29%E4%BF%A1%E6%81%AF%E7%B1%BB2016%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E5%BE%AE%E5%88%86%E5%AD%A6%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "(A卷)信息类2017级一元函数微分学考试试卷.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%28A%E5%8D%B7%29%E4%BF%A1%E6%81%AF%E7%B1%BB2017%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E5%BE%AE%E5%88%86%E5%AD%A6%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "(A卷)信息类2018级一元函数微分学考试试卷.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%28A%E5%8D%B7%29%E4%BF%A1%E6%81%AF%E7%B1%BB2018%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E5%BE%AE%E5%88%86%E5%AD%A6%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "(A卷)信息类2020级一元函数微分学考试试卷.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%28A%E5%8D%B7%29%E4%BF%A1%E6%81%AF%E7%B1%BB2020%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E5%BE%AE%E5%88%86%E5%AD%A6%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "14-16一元函数微分试卷.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/14-16%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E5%BE%AE%E5%88%86%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2023高数A I试卷.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/2023%E9%AB%98%E6%95%B0A%20I%E8%AF%95%E5%8D%B7.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2024高数A I 扫描试卷",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/tree/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/2024%E9%AB%98%E6%95%B0A%20I",
+        "summary": "目录内为 2024 高数 A I 的分页扫描试卷图片。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "_A卷_信息类2019级一元函数微分学考试试卷.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/_A%E5%8D%B7_%E4%BF%A1%E6%81%AF%E7%B1%BB2019%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E5%BE%AE%E5%88%86%E5%AD%A6%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "南开大学2021级高等数学（A类）I考试试卷.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A62021%E7%BA%A7%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "南开大学2021级高等数学（A类）I考试试卷.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A62021%E7%BA%A7%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "exam_with_answers": [
+      {
+        "title": "(A卷)2014级一元函数微分（信）解答.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%28A%E5%8D%B7%292014%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E5%BE%AE%E5%88%86%EF%BC%88%E4%BF%A1%EF%BC%89%E8%A7%A3%E7%AD%94.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "(A卷)2015级一元函数微分（信）解答.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%28A%E5%8D%B7%292015%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E5%BE%AE%E5%88%86%EF%BC%88%E4%BF%A1%EF%BC%89%E8%A7%A3%E7%AD%94.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "(A卷)2016级一元函数微分（信）解答.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%28A%E5%8D%B7%292016%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E5%BE%AE%E5%88%86%EF%BC%88%E4%BF%A1%EF%BC%89%E8%A7%A3%E7%AD%94.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "(A卷)2017级一元函数微分（信）解答.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%28A%E5%8D%B7%292017%E7%BA%A7%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E5%BE%AE%E5%88%86%EF%BC%88%E4%BF%A1%EF%BC%89%E8%A7%A3%E7%AD%94.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "(A卷)2022级高等数学（A类）考试试卷（附答案）.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%28A%E5%8D%B7%292022%E7%BA%A7%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7%EF%BC%88%E9%99%84%E7%AD%94%E6%A1%88%EF%BC%89.docx",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "(A卷)2022级高等数学（A类）考试试卷（附答案）.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%28A%E5%8D%B7%292022%E7%BA%A7%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7%EF%BC%88%E9%99%84%E7%AD%94%E6%A1%88%EF%BC%89.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "14～16级信息类一元函数积分解答.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E7%A7%AF%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/14%EF%BD%9E16%E7%BA%A7%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E7%A7%AF%E5%88%86%E8%A7%A3%E7%AD%94.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "15积分（信）答案（18级金融学姐提供）.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E7%A7%AF%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/15%E7%A7%AF%E5%88%86%EF%BC%88%E4%BF%A1%EF%BC%89%E7%AD%94%E6%A1%88%EF%BC%8818%E7%BA%A7%E9%87%91%E8%9E%8D%E5%AD%A6%E5%A7%90%E6%8F%90%E4%BE%9B%EF%BC%89.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "16 积分（信）答案.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E7%A7%AF%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/16%20%E7%A7%AF%E5%88%86%EF%BC%88%E4%BF%A1%EF%BC%89%E7%AD%94%E6%A1%88.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2019 一元函数微分 参考答案.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/2019%20%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E5%BE%AE%E5%88%86%20%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2025-2026 高数A(I)考试试题（A卷）附答案.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/2025-2026%20%E9%AB%98%E6%95%B0A%28I%29%E8%80%83%E8%AF%95%E8%AF%95%E9%A2%98%EF%BC%88A%E5%8D%B7%EF%BC%89%E9%99%84%E7%AD%94%E6%A1%88.docx",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "信息类一元微分学期末考试手写版答案",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/tree/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E4%BF%A1%E6%81%AF%E7%B1%BB%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7/%E6%89%8B%E5%86%99%E7%89%88%E7%AD%94%E6%A1%88",
+        "summary": "目录内为一元微分期末考试的手写版答案图片集合。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "note": [
+      {
+        "title": "高等数学上册笔记 陆皓喆.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E4%B8%8A%E5%86%8C%E7%AC%94%E8%AE%B0%20%E9%99%86%E7%9A%93%E5%96%86.docx",
+        "summary": "仓库中的笔记、重点或复习资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [
+      {
+        "title": "05b1662710194.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%85%B6%E4%BB%96%E9%99%A2%E6%A0%A1/%E6%B5%99%E5%A4%A7%20%E9%AB%98%E6%95%B0%E4%B8%8A/05b1662710194.pdf",
+        "summary": "仓库中的其他院校或外部参考资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "60b1662710046.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%85%B6%E4%BB%96%E9%99%A2%E6%A0%A1/%E6%B5%99%E5%A4%A7%20%E9%AB%98%E6%95%B0%E4%B8%8A/60b1662710046.pdf",
+        "summary": "仓库中的其他院校或外部参考资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "6161662710135.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%85%B6%E4%BB%96%E9%99%A2%E6%A0%A1/%E6%B5%99%E5%A4%A7%20%E9%AB%98%E6%95%B0%E4%B8%8A/6161662710135.pdf",
+        "summary": "仓库中的其他院校或外部参考资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "7451669016210.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%85%B6%E4%BB%96%E9%99%A2%E6%A0%A1/%E6%B5%99%E5%A4%A7%20%E9%AB%98%E6%95%B0%E4%B8%8A/7451669016210.pdf",
+        "summary": "仓库中的其他院校或外部参考资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "83c1662710122.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%85%B6%E4%BB%96%E9%99%A2%E6%A0%A1/%E6%B5%99%E5%A4%A7%20%E9%AB%98%E6%95%B0%E4%B8%8A/83c1662710122.pdf",
+        "summary": "仓库中的其他院校或外部参考资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "8691662710035.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%85%B6%E4%BB%96%E9%99%A2%E6%A0%A1/%E6%B5%99%E5%A4%A7%20%E9%AB%98%E6%95%B0%E4%B8%8A/8691662710035.pdf",
+        "summary": "仓库中的其他院校或外部参考资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "c9d1662710285.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%85%B6%E4%BB%96%E9%99%A2%E6%A0%A1/%E6%B5%99%E5%A4%A7%20%E9%AB%98%E6%95%B0%E4%B8%8A/c9d1662710285.pdf",
+        "summary": "仓库中的其他院校或外部参考资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "fbd1662710207.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%85%B6%E4%BB%96%E9%99%A2%E6%A0%A1/%E6%B5%99%E5%A4%A7%20%E9%AB%98%E6%95%B0%E4%B8%8A/fbd1662710207.pdf",
+        "summary": "仓库中的其他院校或外部参考资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "上海交通大学2022年高等数学期末测试.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%85%B6%E4%BB%96%E9%99%A2%E6%A0%A1/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A62022%E5%B9%B4%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E6%9C%9F%E6%9C%AB%E6%B5%8B%E8%AF%95.docx",
+        "summary": "仓库中的其他院校或外部参考资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "南京理工大学竞赛练习.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%85%B6%E4%BB%96%E9%99%A2%E6%A0%A1/%E5%8D%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6/%E5%8D%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%E7%AB%9E%E8%B5%9B%E7%BB%83%E4%B9%A0.pdf",
+        "summary": "仓库中的其他院校或外部参考资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "南京理工大学竞赛练习答案.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%85%B6%E4%BB%96%E9%99%A2%E6%A0%A1/%E5%8D%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6/%E5%8D%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%E7%AB%9E%E8%B5%9B%E7%BB%83%E4%B9%A0%E7%AD%94%E6%A1%88.pdf",
+        "summary": "仓库中的其他院校或外部参考资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "浙江大学微积分历年试卷.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%85%B6%E4%BB%96%E9%99%A2%E6%A0%A1/%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%AD%A6/%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%AD%A6%E5%BE%AE%E7%A7%AF%E5%88%86%E5%8E%86%E5%B9%B4%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "仓库中的其他院校或外部参考资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "浙江大学微积分历年试卷答案.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/AMTD0033-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88A%E7%B1%BB%EF%BC%89I/%E5%85%B6%E4%BB%96%E9%99%A2%E6%A0%A1/%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%AD%A6/%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%AD%A6%E5%BE%AE%E7%A7%AF%E5%88%86%E5%8E%86%E5%B9%B4%E8%AF%95%E5%8D%B7%E7%AD%94%E6%A1%88.pdf",
+        "summary": "仓库中的其他院校或外部参考资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 16,
+    "exam_with_answers": 12,
+    "note": 1,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 13,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-1/AMTD0033.md",
+    "source_path": "courses/grade-1/AMTD0033.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n\n### 祝文壮\n\n可能是讲得最好的高数老师，强烈推荐。"
+      }
+    ],
+    "reviewer_names": [
+      "祝文壮"
+    ],
+    "teacher_names": [
+      "祝文壮"
+    ],
+    "review_markdown": "## 上课体验\n\n### 祝文壮\n\n可能是讲得最好的高数老师，强烈推荐。"
+  }
+}

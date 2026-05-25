@@ -1,0 +1,50 @@
+{
+  "course_id": "COSC0034",
+  "course_name": "计算机接口技术",
+  "grade": "grade-3",
+  "aliases": [
+    "COSC0034",
+    "COSC0034-计算机接口技术",
+    "计算机接口技术"
+  ],
+  "lookup_keys": [
+    "cosc0034",
+    "cosc0034计算机接口技术",
+    "计算机接口技术"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-3/COSC0034.md",
+    "source_path": "courses/grade-3/COSC0034.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "# COSC0034 计算机接口技术\n\n[@a-fake-admin,20Fall]():\n\n作业：每周都会做实验，实验是以团队 3 人的形式开展，总共 7-8 个实验，最后按照团队交每个实验的报告即可。\n\n实验器材：一些实验器材有问题，是坏的，同时实验也有一定难度，导致后期实验结果不太容易做出来。\n\n考试：期末考试前一周会告知课程的重点部分，其中很多重点都和平时做的实验有关，好好做实验。\n\n---\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+      }
+    ],
+    "reviewer_names": [
+      "a-fake-admin,20Fall",
+      "@a-fake-admin,20Fall"
+    ],
+    "teacher_names": [],
+    "review_markdown": "# COSC0034 计算机接口技术\n\n[@a-fake-admin,20Fall]():\n\n作业：每周都会做实验，实验是以团队 3 人的形式开展，总共 7-8 个实验，最后按照团队交每个实验的报告即可。\n\n实验器材：一些实验器材有问题，是坏的，同时实验也有一定难度，导致后期实验结果不太容易做出来。\n\n考试：期末考试前一周会告知课程的重点部分，其中很多重点都和平时做的实验有关，好好做实验。\n\n---\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+  }
+}

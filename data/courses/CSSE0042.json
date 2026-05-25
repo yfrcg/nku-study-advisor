@@ -1,0 +1,140 @@
+{
+  "course_id": "CSSE0042",
+  "course_name": "区块链基础及应用",
+  "grade": "grade-3",
+  "aliases": [
+    "CSSE0042",
+    "CSSE0042-区块链基础及应用",
+    "区块链基础及应用"
+  ],
+  "lookup_keys": [
+    "csse0042",
+    "csse0042区块链基础及应用",
+    "区块链基础及应用"
+  ],
+  "resource_groups": {
+    "exam_paper": [
+      {
+        "title": "2021级区块链考试.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0042-%E5%8C%BA%E5%9D%97%E9%93%BE%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%BA%94%E7%94%A8/2021%E7%BA%A7%E5%8C%BA%E5%9D%97%E9%93%BE%E8%80%83%E8%AF%95.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2022级区块链考试.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0042-%E5%8C%BA%E5%9D%97%E9%93%BE%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%BA%94%E7%94%A8/2022%E7%BA%A7%E5%8C%BA%E5%9D%97%E9%93%BE%E8%80%83%E8%AF%95.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2023级区块链考试.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0042-%E5%8C%BA%E5%9D%97%E9%93%BE%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%BA%94%E7%94%A8/2023%E7%BA%A7%E5%8C%BA%E5%9D%97%E9%93%BE%E8%80%83%E8%AF%95.md",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "exam_with_answers": [],
+    "note": [
+      {
+        "title": "《区块链基础及应用》学习笔记.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E5%8C%BA%E5%9D%97%E9%93%BE%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%BA%94%E7%94%A8/%E3%80%8A%E5%8C%BA%E5%9D%97%E9%93%BE%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%BA%94%E7%94%A8%E3%80%8B%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "课程说明 README.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0042-%E5%8C%BA%E5%9D%97%E9%93%BE%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%BA%94%E7%94%A8/README.md",
+        "summary": "课程说明、资源目录或考试/实验说明资料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [
+      {
+        "title": "Ex0",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0042-%E5%8C%BA%E5%9D%97%E9%93%BE%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%BA%94%E7%94%A8/Ex0",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Ex1",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0042-%E5%8C%BA%E5%9D%97%E9%93%BE%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%BA%94%E7%94%A8/Ex1",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Ex2",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0042-%E5%8C%BA%E5%9D%97%E9%93%BE%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%BA%94%E7%94%A8/Ex2",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Ex3",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0042-%E5%8C%BA%E5%9D%97%E9%93%BE%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%BA%94%E7%94%A8/Ex3",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Ex4",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0042-%E5%8C%BA%E5%9D%97%E9%93%BE%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%BA%94%E7%94%A8/Ex4",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Ex5",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0042-%E5%8C%BA%E5%9D%97%E9%93%BE%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%BA%94%E7%94%A8/Ex5",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Ex6",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0042-%E5%8C%BA%E5%9D%97%E9%93%BE%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%BA%94%E7%94%A8/Ex6",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Homework1",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0042-%E5%8C%BA%E5%9D%97%E9%93%BE%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%BA%94%E7%94%A8/Homework1",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 3,
+    "exam_with_answers": 0,
+    "note": 2,
+    "syllabus": 0,
+    "folder_collection": 8,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-3/CSSE0042.md",
+    "source_path": "courses/grade-3/CSSE0042.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "# CSSE0042 区块链基础及应用 (HOT!!)\n\n[@Eclipsewu, 2023Fall](https://github.com/Eclipsewu):\n\n大题，顺序可能有误\n\n二、双重支付攻击、画图解释\n三、H(X xor Y)是否能作为谜题。23年stanford作业第一题\n四、homework第一题\n五、哪一年全年比特币总和少于1\n六、书上智能合约和标准解锁脚本填空\n七、cpu挖矿算法、asic限制挖矿算法伪代码\n八、虚荣地址、schnorr零知识证明方案\n\n---\n\n[@lxmliu2002, 2023Fall](https://github.com/lxmliu2002):\n\n整体难度还好，但是会有亿些难题\n\n1. 判断题不用多说，简单的概念。\n    * 数字人民币支付与区块链比特币是否相同\n    * 给了一个交易输出让你判定一些信息\n    * 忘记了...\n2. OP 指令与智能合约填写，都是教材中的，不难\n3. 数学证明\n4. 画图说明 double spending attack\n5. CPU 挖矿伪代码（好像是本学期学过的唯一一个伪代码？）以及第八章的一个伪代码\n6. 虚荣地址与零知识证明\n7. 还有一个书面作业原题\n\n---\n\n[PP, 2022fall](mailto:1741857712@qq.com):\n\n**上课内容和作业：** 平常上课基本上按部就班按照PPT和课本进行的，课程中会有提问，会需要在雨课堂签到，一共有两次书面作业，都是需要学习并思考后才可以写出的题。该门课程从难度上来讲并不是特别高，但是需要接触区块链的新概念，所以刚开始会比较难理解，但是是很有趣的课程。关于实验课，一共有5-6次实验，由浅入深，完成代码中todo填空即可，后两次是合作实验，难度比较高，需要仔细琢磨。\n\n**授课老师：** 苏明老师，如果上过苏明老师的课应该清楚其风格，语速比较快，然后可能会听不清，但是老师水平还是相当可的并且很负责任。\n\n**考核内容：** 期末书面考试，疫情影响推迟了\n\n**建议:** 如果对区块链感兴趣想了解的同学，建议尝试。\n\n---\n\n[@Lindsay403, 20Fall](https://github.com/Lindsay403):\n\n2020年作业出自StanfordCS251 2021年书面之前没见过\n2021年期末考试有三道题来自StanfordCS251作业，然而本咸鱼因为懒得做其中一道数学证明（github可以搜到原题解答）而在考场上面对原题大眼瞪小眼地错过了10分...（哈\n考试题有很多概念型的题目，没记住=gg\n都是泪都是泪。\n\n---\n\n[@Rainefly, 20Fall](https://github.com/Rainefly):\n\n苏明老师人很好，你完全可以不懂就问。算是个人区块链的入门课了，学完对区块链体系有了基本的了解。\n\n课程考核包括了几次脚本TODO填空，其实代码量不大，但一开始可能会看不懂。不过等明白了UTXO的原理之后，后面的脚本书写都挺简单的；还有1-2次书面作业和课程考勤点名。\n\n最后考试也不难，基本上理解了区块链原理就能做。不过确实网上资料较少，复习的时候能参考的也就只有书本了。以及苏老师对数学知识比较敏感，可能会考察一点点数学原理，但比较友好。\n\n可能小小的槽点就是苏老师对于早八的热衷了吧hhhh，我那年期末考试也是早上八点考的，生怕自己睡过。\n\n---\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+      }
+    ],
+    "reviewer_names": [
+      "Eclipsewu, 2023Fall",
+      "lxmliu2002, 2023Fall",
+      "Lindsay403, 20Fall",
+      "Rainefly, 20Fall",
+      "@Eclipsewu, 2023Fall",
+      "@lxmliu2002, 2023Fall",
+      "PP, 2022fall",
+      "@Lindsay403, 20Fall",
+      "@Rainefly, 20Fall"
+    ],
+    "teacher_names": [
+      "苏明老师"
+    ],
+    "review_markdown": "# CSSE0042 区块链基础及应用 (HOT!!)\n\n[@Eclipsewu, 2023Fall](https://github.com/Eclipsewu):\n\n大题，顺序可能有误\n\n二、双重支付攻击、画图解释\n三、H(X xor Y)是否能作为谜题。23年stanford作业第一题\n四、homework第一题\n五、哪一年全年比特币总和少于1\n六、书上智能合约和标准解锁脚本填空\n七、cpu挖矿算法、asic限制挖矿算法伪代码\n八、虚荣地址、schnorr零知识证明方案\n\n---\n\n[@lxmliu2002, 2023Fall](https://github.com/lxmliu2002):\n\n整体难度还好，但是会有亿些难题\n\n1. 判断题不用多说，简单的概念。\n    * 数字人民币支付与区块链比特币是否相同\n    * 给了一个交易输出让你判定一些信息\n    * 忘记了...\n2. OP 指令与智能合约填写，都是教材中的，不难\n3. 数学证明\n4. 画图说明 double spending attack\n5. CPU 挖矿伪代码（好像是本学期学过的唯一一个伪代码？）以及第八章的一个伪代码\n6. 虚荣地址与零知识证明\n7. 还有一个书面作业原题\n\n---\n\n[PP, 2022fall](mailto:1741857712@qq.com):\n\n**上课内容和作业：** 平常上课基本上按部就班按照PPT和课本进行的，课程中会有提问，会需要在雨课堂签到，一共有两次书面作业，都是需要学习并思考后才可以写出的题。该门课程从难度上来讲并不是特别高，但是需要接触区块链的新概念，所以刚开始会比较难理解，但是是很有趣的课程。关于实验课，一共有5-6次实验，由浅入深，完成代码中todo填空即可，后两次是合作实验，难度比较高，需要仔细琢磨。\n\n**授课老师：** 苏明老师，如果上过苏明老师的课应该清楚其风格，语速比较快，然后可能会听不清，但是老师水平还是相当可的并且很负责任。\n\n**考核内容：** 期末书面考试，疫情影响推迟了\n\n**建议:** 如果对区块链感兴趣想了解的同学，建议尝试。\n\n---\n\n[@Lindsay403, 20Fall](https://github.com/Lindsay403):\n\n2020年作业出自StanfordCS251 2021年书面之前没见过\n2021年期末考试有三道题来自StanfordCS251作业，然而本咸鱼因为懒得做其中一道数学证明（github可以搜到原题解答）而在考场上面对原题大眼瞪小眼地错过了10分...（哈\n考试题有很多概念型的题目，没记住=gg\n都是泪都是泪。\n\n---\n\n[@Rainefly, 20Fall](https://github.com/Rainefly):\n\n苏明老师人很好，你完全可以不懂就问。算是个人区块链的入门课了，学完对区块链体系有了基本的了解。\n\n课程考核包括了几次脚本TODO填空，其实代码量不大，但一开始可能会看不懂。不过等明白了UTXO的原理之后，后面的脚本书写都挺简单的；还有1-2次书面作业和课程考勤点名。\n\n最后考试也不难，基本上理解了区块链原理就能做。不过确实网上资料较少，复习的时候能参考的也就只有书本了。以及苏老师对数学知识比较敏感，可能会考察一点点数学原理，但比较友好。\n\n可能小小的槽点就是苏老师对于早八的热衷了吧hhhh，我那年期末考试也是早上八点考的，生怕自己睡过。\n\n---\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+  }
+}

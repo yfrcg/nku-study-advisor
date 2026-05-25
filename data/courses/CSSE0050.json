@@ -1,0 +1,60 @@
+{
+  "course_id": "CSSE0050",
+  "course_name": "代数与编码",
+  "grade": "grade-3",
+  "aliases": [
+    "CSSE0050",
+    "CSSE0050-代数与编码",
+    "代数与编码"
+  ],
+  "lookup_keys": [
+    "csse0050",
+    "csse0050代数与编码",
+    "代数与编码"
+  ],
+  "resource_groups": {
+    "exam_paper": [
+      {
+        "title": "2024代数与编码.pdf",
+        "source_url": "https://github.com/zawnpn/nku-sms-exams/blob/main/exams/2024/2024%E4%BB%A3%E6%95%B0%E4%B8%8E%E7%BC%96%E7%A0%81.pdf",
+        "summary": "NKU SMS Exams 收录的历年试卷或回忆卷，适合考前练习。",
+        "origin": "nku_sms_exams"
+      },
+      {
+        "title": "2024-2025学年代数与编码期末考试.pdf",
+        "source_url": "https://github.com/zawnpn/nku-sms-exams/blob/main/exams/2025/2024-2025%E5%AD%A6%E5%B9%B4%E4%BB%A3%E6%95%B0%E4%B8%8E%E7%BC%96%E7%A0%81%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
+        "summary": "NKU SMS Exams 收录的历年试卷或回忆卷，适合考前练习。",
+        "origin": "nku_sms_exams"
+      }
+    ],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 2,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-3/CSSE0050.md",
+    "source_path": "courses/grade-3/CSSE0050.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "# CSSE0050 代数与编码\n\n本课程页面暂无内容，期待大家的共同建设\\~🔥\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+      }
+    ],
+    "reviewer_names": [],
+    "teacher_names": [],
+    "review_markdown": "# CSSE0050 代数与编码\n\n本课程页面暂无内容，期待大家的共同建设\\~🔥\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+  }
+}

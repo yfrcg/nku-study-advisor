@@ -1,0 +1,52 @@
+{
+  "course_id": "COSC0021",
+  "course_name": "计算机概论",
+  "grade": "grade-1",
+  "aliases": [
+    "COSC0021",
+    "COSC0021-计算机概论",
+    "计算机概论"
+  ],
+  "lookup_keys": [
+    "cosc0021",
+    "cosc0021计算机概论",
+    "计算机概论"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-1/COSC0021.md",
+    "source_path": "courses/grade-1/COSC0021.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "# COSC0021 计算机概论\n\n[@tinsir888, 2019Fall](https://github.com/tinsir888):\n- 授课老师：李忠伟\n- 计科专业选修课，期末交一篇报告，通过制\n- 新入坑不太了解计科专业的同学可以选一下，拓展视野。\n\n---\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡"
+      }
+    ],
+    "reviewer_names": [
+      "tinsir888, 2019Fall",
+      "@tinsir888, 2019Fall"
+    ],
+    "teacher_names": [
+      "李忠伟"
+    ],
+    "review_markdown": "# COSC0021 计算机概论\n\n[@tinsir888, 2019Fall](https://github.com/tinsir888):\n- 授课老师：李忠伟\n- 计科专业选修课，期末交一篇报告，通过制\n- 新入坑不太了解计科专业的同学可以选一下，拓展视野。\n\n---\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡"
+  }
+}

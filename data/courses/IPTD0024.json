@@ -1,0 +1,83 @@
+{
+  "course_id": "IPTD0024",
+  "course_name": "思想道德与法治",
+  "grade": "",
+  "aliases": [
+    "思想道德与法治"
+  ],
+  "lookup_keys": [
+    "iptd0024",
+    "思想道德与法治"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [
+      {
+        "title": "1.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/IPTD0024-%E6%80%9D%E6%83%B3%E9%81%93%E5%BE%B7%E4%B8%8E%E6%B3%95%E6%B2%BB/%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E9%A2%98%E5%8F%8A%E8%A7%A3%E7%AD%94/1.docx",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "“思想道德与法治”期末试题.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/IPTD0024-%E6%80%9D%E6%83%B3%E9%81%93%E5%BE%B7%E4%B8%8E%E6%B3%95%E6%B2%BB/%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E9%A2%98%E5%8F%8A%E8%A7%A3%E7%AD%94/%E2%80%9C%E6%80%9D%E6%83%B3%E9%81%93%E5%BE%B7%E4%B8%8E%E6%B3%95%E6%B2%BB%E2%80%9D%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "思政期末.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/IPTD0024-%E6%80%9D%E6%83%B3%E9%81%93%E5%BE%B7%E4%B8%8E%E6%B3%95%E6%B2%BB/%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E9%A2%98%E5%8F%8A%E8%A7%A3%E7%AD%94/%E6%80%9D%E6%94%BF%E6%9C%9F%E6%9C%AB.docx",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "思政期末.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/IPTD0024-%E6%80%9D%E6%83%B3%E9%81%93%E5%BE%B7%E4%B8%8E%E6%B3%95%E6%B2%BB/%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E9%A2%98%E5%8F%8A%E8%A7%A3%E7%AD%94/%E6%80%9D%E6%94%BF%E6%9C%9F%E6%9C%AB.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "考试系统说明(德法）定稿.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/IPTD0024-%E6%80%9D%E6%83%B3%E9%81%93%E5%BE%B7%E4%B8%8E%E6%B3%95%E6%B2%BB/%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E9%A2%98%E5%8F%8A%E8%A7%A3%E7%AD%94/%E8%80%83%E8%AF%95%E7%B3%BB%E7%BB%9F%E8%AF%B4%E6%98%8E%28%E5%BE%B7%E6%B3%95%EF%BC%89%E5%AE%9A%E7%A8%BF.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "note": [
+      {
+        "title": "思修(全部，重点高亮).pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/IPTD0024-%E6%80%9D%E6%83%B3%E9%81%93%E5%BE%B7%E4%B8%8E%E6%B3%95%E6%B2%BB/%E6%80%9D%E4%BF%AE%E6%95%99%E6%9D%90%E5%8F%8A%E9%87%8D%E7%82%B9/%E6%80%9D%E4%BF%AE%28%E5%85%A8%E9%83%A8%EF%BC%8C%E9%87%8D%E7%82%B9%E9%AB%98%E4%BA%AE%29.pdf",
+        "summary": "仓库中的笔记、重点或复习资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "思法2021版学习笔记.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/IPTD0024-%E6%80%9D%E6%83%B3%E9%81%93%E5%BE%B7%E4%B8%8E%E6%B3%95%E6%B2%BB/%E6%80%9D%E4%BF%AE%E6%95%99%E6%9D%90%E5%8F%8A%E9%87%8D%E7%82%B9/%E6%80%9D%E6%B3%952021%E7%89%88%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.docx",
+        "summary": "仓库中的笔记、重点或复习资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 5,
+    "note": 2,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": false,
+    "source_url": "",
+    "source_path": "",
+    "review_sections": [],
+    "reviewer_names": [],
+    "teacher_names": [],
+    "review_markdown": ""
+  }
+}

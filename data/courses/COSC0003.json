@@ -1,0 +1,51 @@
+{
+  "course_id": "COSC0003",
+  "course_name": "线性代数",
+  "grade": "grade-1",
+  "aliases": [
+    "COSC0003",
+    "COSC0003-线性代数",
+    "线性代数"
+  ],
+  "lookup_keys": [
+    "cosc0003",
+    "cosc0003线性代数",
+    "线性代数"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-1/COSC0003.md",
+    "source_path": "courses/grade-1/COSC0003.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n\n### 任明明\n\n讲得很好，人也很好，回答几个问题就可以自修不用出勤，推荐。"
+      }
+    ],
+    "reviewer_names": [
+      "任明明"
+    ],
+    "teacher_names": [
+      "任明明"
+    ],
+    "review_markdown": "## 上课体验\n\n### 任明明\n\n讲得很好，人也很好，回答几个问题就可以自修不用出勤，推荐。"
+  }
+}

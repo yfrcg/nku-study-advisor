@@ -1,0 +1,51 @@
+{
+  "course_id": "COSC0035",
+  "course_name": "计算机图形学",
+  "grade": "grade-3",
+  "aliases": [
+    "COSC0035",
+    "COSC0035-计算机图形学",
+    "计算机图形学"
+  ],
+  "lookup_keys": [
+    "cosc0035",
+    "cosc0035计算机图形学",
+    "计算机图形学"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-3/COSC0035.md",
+    "source_path": "courses/grade-3/COSC0035.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### X（替换为你抽取的老师）\n- 授课风格：XXXX\n- 是否签到点名：XXXX\n\n### 考核方式\n- 大作业计分模式：通过完成项目获得分数，如有参考[仓库](https://gitee.com/yoko2001/nrenderer.git)的同学成功拿满100分。\n\n### 往年题库\n- 往年题库：XXXX"
+      }
+    ],
+    "reviewer_names": [
+      "X（替换为你抽取的老师）",
+      "考核方式",
+      "往年题库"
+    ],
+    "teacher_names": [],
+    "review_markdown": "## 上课体验\n### X（替换为你抽取的老师）\n- 授课风格：XXXX\n- 是否签到点名：XXXX\n\n### 考核方式\n- 大作业计分模式：通过完成项目获得分数，如有参考[仓库](https://gitee.com/yoko2001/nrenderer.git)的同学成功拿满100分。\n\n### 往年题库\n- 往年题库：XXXX"
+  }
+}

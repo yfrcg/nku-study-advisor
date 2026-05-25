@@ -1,0 +1,51 @@
+{
+  "course_id": "COSC0032",
+  "course_name": "信息检索系统原理",
+  "grade": "grade-3",
+  "aliases": [
+    "COSC0032",
+    "COSC0032-信息检索系统原理",
+    "信息检索系统原理"
+  ],
+  "lookup_keys": [
+    "cosc0032",
+    "cosc0032信息检索系统原理",
+    "信息检索系统原理"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-3/COSC0032.md",
+    "source_path": "courses/grade-3/COSC0032.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### 温延龙\n老师讲解很好，课程作业设计比较灵活，无期末考试，作业量合理。学生们对老师的评价普遍较好。"
+      }
+    ],
+    "reviewer_names": [
+      "温延龙"
+    ],
+    "teacher_names": [
+      "温延龙"
+    ],
+    "review_markdown": "## 上课体验\n### 温延龙\n老师讲解很好，课程作业设计比较灵活，无期末考试，作业量合理。学生们对老师的评价普遍较好。"
+  }
+}

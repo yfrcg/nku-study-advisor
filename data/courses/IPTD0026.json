@@ -1,0 +1,52 @@
+{
+  "course_id": "IPTD0026",
+  "course_name": "习近平新时代中国特色社会主义思想概论",
+  "grade": "",
+  "aliases": [
+    "习近平新时代中国特色社会主义思想概论"
+  ],
+  "lookup_keys": [
+    "iptd0026",
+    "习近平新时代中国特色社会主义思想概论"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": [
+      {
+        "title": "2023-2024学年习概.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/IPTD0026-%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%96%B0%E6%97%B6%E4%BB%A3%E4%B8%AD%E5%9B%BD%E7%89%B9%E8%89%B2%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E6%80%9D%E6%83%B3%E6%A6%82%E8%AE%BA/2023-2024%E5%AD%A6%E5%B9%B4%E4%B9%A0%E6%A6%82.pdf",
+        "summary": "仓库中的补充资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2024-2025学年习概.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/IPTD0026-%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%96%B0%E6%97%B6%E4%BB%A3%E4%B8%AD%E5%9B%BD%E7%89%B9%E8%89%B2%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E6%80%9D%E6%83%B3%E6%A6%82%E8%AE%BA/2024-2025%E5%AD%A6%E5%B9%B4%E4%B9%A0%E6%A6%82.pdf",
+        "summary": "仓库中的补充资料。",
+        "origin": "nku_final_exam"
+      }
+    ]
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 2
+  },
+  "reviews": {
+    "has_reviews": false,
+    "source_url": "",
+    "source_path": "",
+    "review_sections": [],
+    "reviewer_names": [],
+    "teacher_names": [],
+    "review_markdown": ""
+  }
+}

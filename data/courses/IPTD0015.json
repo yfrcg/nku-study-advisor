@@ -1,0 +1,50 @@
+{
+  "course_id": "IPTD0015",
+  "course_name": "思想道德修养与法律基础",
+  "grade": "grade-1",
+  "aliases": [
+    "IPTD0015",
+    "IPTD0015-思想道德修养与法律基础",
+    "思想道德修养与法律基础"
+  ],
+  "lookup_keys": [
+    "iptd0015",
+    "iptd0015思想道德修养与法律基础",
+    "思想道德修养与法律基础"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-1/IPTD0015.md",
+    "source_path": "courses/grade-1/IPTD0015.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "# IPTD0015 思想道德修养与法律基础\n\n[@yhyaaa, 18fall](https://github.com/yhy-2000)\n\n推荐常宴会老师！在辩论公开赛上认识常老师，老师个人风趣幽默，讲课清晰并且内容深刻，对大学生活的启蒙与规划很有用！平时分包含拍摄短视频，期末给分还不错（我记得我是 90"
+      }
+    ],
+    "reviewer_names": [
+      "yhyaaa, 18fall",
+      "@yhyaaa, 18fall"
+    ],
+    "teacher_names": [],
+    "review_markdown": "# IPTD0015 思想道德修养与法律基础\n\n[@yhyaaa, 18fall](https://github.com/yhy-2000)\n\n推荐常宴会老师！在辩论公开赛上认识常老师，老师个人风趣幽默，讲课清晰并且内容深刻，对大学生活的启蒙与规划很有用！平时分包含拍摄短视频，期末给分还不错（我记得我是 90"
+  }
+}

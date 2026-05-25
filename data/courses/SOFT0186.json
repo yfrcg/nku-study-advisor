@@ -1,0 +1,53 @@
+{
+  "course_id": "SOFT0186",
+  "course_name": "专业认知导引",
+  "grade": "grade-1",
+  "aliases": [
+    "SOFT0186",
+    "SOFT0186-专业认知导引",
+    "专业认知导引"
+  ],
+  "lookup_keys": [
+    "soft0186",
+    "soft0186专业认知导引",
+    "专业认知导引"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-1/SOFT0186.md",
+    "source_path": "courses/grade-1/SOFT0186.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### X（替换为你抽取的老师）\n- TephrocactusHC: \"多听一听有好处，不过不要沉浸在老师画的饼里，不要盲目看科研成果，记住“做芯片能赚钱也是台积电赚钱，和你没多大关系”。\"\n  \n### 考核方式\n学生们没有提及具体的考核方式，可能因为这是一门必修课，考核方式比较统一。\n\n### 往年题库\n- latesoon: \"时代的眼泪，今年已经不开课了，选课手册上的课程安排也是给我们老东西水学分用的（不会实际开课\" \n\n总体来说，这门课程作为一门必修课，对于学生们来说重点在于选择去哪个学院更重要，对具体专业的了解不算特别重要。老师们的教学风格可能会给学生们一些启发，但要理性对待。考核方式可能比较传统，学生们需要在课程中认真学习，不过具体的考核方式需要等上课后再做进一步了解。"
+      }
+    ],
+    "reviewer_names": [
+      "X（替换为你抽取的老师）",
+      "考核方式",
+      "往年题库",
+      "TephrocactusHC",
+      "latesoon"
+    ],
+    "teacher_names": [],
+    "review_markdown": "## 上课体验\n### X（替换为你抽取的老师）\n- TephrocactusHC: \"多听一听有好处，不过不要沉浸在老师画的饼里，不要盲目看科研成果，记住“做芯片能赚钱也是台积电赚钱，和你没多大关系”。\"\n  \n### 考核方式\n学生们没有提及具体的考核方式，可能因为这是一门必修课，考核方式比较统一。\n\n### 往年题库\n- latesoon: \"时代的眼泪，今年已经不开课了，选课手册上的课程安排也是给我们老东西水学分用的（不会实际开课\" \n\n总体来说，这门课程作为一门必修课，对于学生们来说重点在于选择去哪个学院更重要，对具体专业的了解不算特别重要。老师们的教学风格可能会给学生们一些启发，但要理性对待。考核方式可能比较传统，学生们需要在课程中认真学习，不过具体的考核方式需要等上课后再做进一步了解。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "course_id": "COSC0075",
+  "course_name": "计算机系统前沿",
+  "grade": "grade-3",
+  "aliases": [
+    "COSC0075",
+    "COSC0075-计算机系统前沿",
+    "计算机系统前沿"
+  ],
+  "lookup_keys": [
+    "cosc0075",
+    "cosc0075计算机系统前沿",
+    "计算机系统前沿"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-3/COSC0075.md",
+    "source_path": "courses/grade-3/COSC0075.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n\n暂无评价，欢迎同学们分享上课体验！"
+      }
+    ],
+    "reviewer_names": [],
+    "teacher_names": [],
+    "review_markdown": "## 上课体验\n\n暂无评价，欢迎同学们分享上课体验！"
+  }
+}

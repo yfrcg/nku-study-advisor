@@ -1,0 +1,312 @@
+{
+  "course_id": "COSC0013",
+  "course_name": "数据库系统",
+  "grade": "grade-2",
+  "aliases": [
+    "COSC0013",
+    "COSC0013-数据库系统",
+    "数据库系统"
+  ],
+  "lookup_keys": [
+    "cosc0013",
+    "cosc0013数据库系统",
+    "数据库系统"
+  ],
+  "resource_groups": {
+    "exam_paper": [
+      {
+        "title": "2003-2004学年数据库系统期末试题.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/2003-2004%E5%AD%A6%E5%B9%B4%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2004-2005学年数据库系统期末试题.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/2004-2005%E5%AD%A6%E5%B9%B4%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2010A.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/%E5%8F%A4%E6%97%A9%E5%8D%B7%E5%AD%90/%E4%B9%A0%E9%A2%98/2010A.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2010B.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/%E5%8F%A4%E6%97%A9%E5%8D%B7%E5%AD%90/%E4%B9%A0%E9%A2%98/2010B.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2016-2017学年数据库系统期末试题.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/2016-2017%E5%AD%A6%E5%B9%B4%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2019.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/%E5%8F%A4%E6%97%A9%E5%8D%B7%E5%AD%90/%E4%B9%A0%E9%A2%98/2019.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2019数据库上机考试_样题_题目.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/%E5%8F%A4%E6%97%A9%E5%8D%B7%E5%AD%90/%E4%B9%A0%E9%A2%98/2019%E6%95%B0%E6%8D%AE%E5%BA%93%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95_%E6%A0%B7%E9%A2%98_%E9%A2%98%E7%9B%AE.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2019样题试题.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/2019%E5%B9%B4%E6%A0%B7%E9%A2%98/2019%E6%A0%B7%E9%A2%98%E8%AF%95%E9%A2%98.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2020-2021学年数据库系统期末试题.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/2020-2021%E5%AD%A6%E5%B9%B4%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2020sql上机考试 by sakura.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/%E5%8F%A4%E6%97%A9%E5%8D%B7%E5%AD%90/%E4%B9%A0%E9%A2%98/2020sql%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95%20by%20sakura.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2021-2022学年数据库系统期末试题.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/2021-2022%E5%AD%A6%E5%B9%B4%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2021《数据库系统》上机考试_样题.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/%E5%8F%A4%E6%97%A9%E5%8D%B7%E5%AD%90/%E4%B9%A0%E9%A2%98/2021%E3%80%8A%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E3%80%8B%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95_%E6%A0%B7%E9%A2%98.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2021年样题.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/2021%E5%B9%B4%E6%A0%B7%E9%A2%98/2021%E5%B9%B4%E6%A0%B7%E9%A2%98.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2024年数据库上机线下考试说明.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/2024%E5%B9%B4%E6%95%B0%E6%8D%AE%E5%BA%93%E4%B8%8A%E6%9C%BA%E7%BA%BF%E4%B8%8B%E8%80%83%E8%AF%95%E8%AF%B4%E6%98%8E.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2024年春季《数据库系统》上机考试题.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/2024%E5%B9%B4%E6%98%A5%E5%AD%A3%E3%80%8A%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E3%80%8B%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95%E9%A2%98.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2024数据库SQL上机考试样题_题目.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/2024%E5%B9%B4%E6%A0%B7%E9%A2%98/2024%E6%95%B0%E6%8D%AE%E5%BA%93SQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95%E6%A0%B7%E9%A2%98_%E9%A2%98%E7%9B%AE.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "SQL语句.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/MySQL%E5%A4%8D%E4%B9%A0/SQL%E8%AF%AD%E5%8F%A5.md",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "SQL语句.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/MySQL%E5%A4%8D%E4%B9%A0/SQL%E8%AF%AD%E5%8F%A5.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "exer_20200526.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/%E5%8F%A4%E6%97%A9%E5%8D%B7%E5%AD%90/%E4%B9%A0%E9%A2%98/exer_20200526.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "exer_20200527.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/%E5%8F%A4%E6%97%A9%E5%8D%B7%E5%AD%90/%E4%B9%A0%E9%A2%98/exer_20200527.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "数据库系统原理上机考题（A）_2010.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/%E5%8F%A4%E6%97%A9%E5%8D%B7%E5%AD%90/%E4%B9%A0%E9%A2%98/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8A%E6%9C%BA%E8%80%83%E9%A2%98%EF%BC%88A%EF%BC%89_2010.doc",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "数据库系统原理上机考题（B）_2010.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/%E5%8F%A4%E6%97%A9%E5%8D%B7%E5%AD%90/%E4%B9%A0%E9%A2%98/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8A%E6%9C%BA%E8%80%83%E9%A2%98%EF%BC%88B%EF%BC%89_2010.doc",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "exam_with_answers": [
+      {
+        "title": "2019年样题答案.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/2019%E5%B9%B4%E6%A0%B7%E9%A2%98/2019%E5%B9%B4%E6%A0%B7%E9%A2%98%E7%AD%94%E6%A1%88.docx",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2019数据库上机考试_样题_答案.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/%E5%8F%A4%E6%97%A9%E5%8D%B7%E5%AD%90/%E4%B9%A0%E9%A2%98/2019%E6%95%B0%E6%8D%AE%E5%BA%93%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95_%E6%A0%B7%E9%A2%98_%E7%AD%94%E6%A1%88.docx",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2020-2021学年数据库系统期末试题_答案.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/2020-2021%E5%AD%A6%E5%B9%B4%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98_%E7%AD%94%E6%A1%88.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2021-2022学年数据库系统期末试题_个人答案.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/2021-2022%E5%AD%A6%E5%B9%B4%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98_%E4%B8%AA%E4%BA%BA%E7%AD%94%E6%A1%88.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2021《数据库系统》上机考试_样题_答案.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/%E5%8F%A4%E6%97%A9%E5%8D%B7%E5%AD%90/%E4%B9%A0%E9%A2%98/2021%E3%80%8A%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E3%80%8B%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95_%E6%A0%B7%E9%A2%98_%E7%AD%94%E6%A1%88.docx",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2021年样题答案.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/2021%E5%B9%B4%E6%A0%B7%E9%A2%98/2021%E5%B9%B4%E6%A0%B7%E9%A2%98%E7%AD%94%E6%A1%88.docx",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2024数据库SQL上机考试样题_题目+答案.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/2024%E5%B9%B4%E6%A0%B7%E9%A2%98/2024%E6%95%B0%E6%8D%AE%E5%BA%93SQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95%E6%A0%B7%E9%A2%98_%E9%A2%98%E7%9B%AE%2B%E7%AD%94%E6%A1%88.docx",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "note": [
+      {
+        "title": "数据库MySQL笔记.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/MySQL%E5%A4%8D%E4%B9%A0/%E6%95%B0%E6%8D%AE%E5%BA%93MySQL%E7%AC%94%E8%AE%B0.md",
+        "summary": "仓库中的笔记、重点或复习资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "数据库MySQL笔记.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E6%95%B0%E6%8D%AE%E5%BA%93MySQL%E7%AC%94%E8%AE%B0.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "数据库MySQL笔记.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/MySQL%E4%B8%8A%E6%9C%BA%E8%80%83%E8%AF%95/MySQL%E5%A4%8D%E4%B9%A0/%E6%95%B0%E6%8D%AE%E5%BA%93MySQL%E7%AC%94%E8%AE%B0.pdf",
+        "summary": "仓库中的笔记、重点或复习资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "数据库复习要点_巫宇轩.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E6%95%B0%E6%8D%AE%E5%BA%93%E5%A4%8D%E4%B9%A0%E8%A6%81%E7%82%B9_%E5%B7%AB%E5%AE%87%E8%BD%A9.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "数据库期末复习.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "期末复习_刘宇轩.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0_%E5%88%98%E5%AE%87%E8%BD%A9.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "课程说明 README.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/README.md",
+        "summary": "课程说明、资源目录或考试/实验说明资料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [
+      {
+        "title": "Honor_of_Kings_Database_System",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/Honor_of_Kings_Database_System",
+        "summary": "目录内包含课程相关代码、报告或补充资料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "根目录代码与实验文件",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F",
+        "summary": "课程根目录包含代码、工程文件或其他实验材料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "external_reference": [],
+    "other": [
+      {
+        "title": "数据库大作业_2211044_陆皓喆.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E6%95%B0%E6%8D%AE%E5%BA%93%E5%A4%A7%E4%BD%9C%E4%B8%9A_2211044_%E9%99%86%E7%9A%93%E5%96%86.doc",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "数据库大作业_2211044_陆皓喆.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/COSC0013-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E6%95%B0%E6%8D%AE%E5%BA%93%E5%A4%A7%E4%BD%9C%E4%B8%9A_2211044_%E9%99%86%E7%9A%93%E5%96%86.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "课堂答题.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E8%AF%BE%E5%A0%82%E7%AD%94%E9%A2%98.pdf",
+        "summary": "课程相关的习题、练习题、错题或补充题目资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "雨课堂课后题.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E9%9B%A8%E8%AF%BE%E5%A0%82%E8%AF%BE%E5%90%8E%E9%A2%98.pdf",
+        "summary": "课程相关的习题、练习题、错题或补充题目资料。",
+        "origin": "nku_course_note"
+      }
+    ]
+  },
+  "resource_counts": {
+    "exam_paper": 22,
+    "exam_with_answers": 7,
+    "note": 7,
+    "syllabus": 0,
+    "folder_collection": 2,
+    "external_reference": 0,
+    "other": 4
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-2/COSC0013.md",
+    "source_path": "courses/grade-2/COSC0013.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### 袁晓洁老师\n- **授课风格**：强调理论基础，注重实践应用\n- **考核方式**：期末考试占比较大，题目来自课堂练习和往年题库\n- **给分情况**：成绩优秀率较高，学生普遍反映较为公平\n\n### 宋春瑶老师\n- **授课风格**：注重理论与实践结合，课程有系统性\n- **考核方式**：大作业设计，期末考试涵盖课堂内容\n- **课程难度**：理论较为深入，需要理解和掌握的内容较多\n\n### 温延龙老师\n- **授课风格**：讲解清晰，能够引导学生深入理解\n- **考核方式**：注重实践操作，考察学生的综合能力\n- **课程难度**：注重实际应用，对编程能力要求较高"
+      }
+    ],
+    "reviewer_names": [
+      "袁晓洁老师",
+      "宋春瑶老师",
+      "温延龙老师"
+    ],
+    "teacher_names": [
+      "袁晓洁老师",
+      "宋春瑶老师",
+      "温延龙老师"
+    ],
+    "review_markdown": "## 上课体验\n### 袁晓洁老师\n- **授课风格**：强调理论基础，注重实践应用\n- **考核方式**：期末考试占比较大，题目来自课堂练习和往年题库\n- **给分情况**：成绩优秀率较高，学生普遍反映较为公平\n\n### 宋春瑶老师\n- **授课风格**：注重理论与实践结合，课程有系统性\n- **考核方式**：大作业设计，期末考试涵盖课堂内容\n- **课程难度**：理论较为深入，需要理解和掌握的内容较多\n\n### 温延龙老师\n- **授课风格**：讲解清晰，能够引导学生深入理解\n- **考核方式**：注重实践操作，考察学生的综合能力\n- **课程难度**：注重实际应用，对编程能力要求较高"
+  }
+}

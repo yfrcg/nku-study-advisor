@@ -1,0 +1,156 @@
+{
+  "course_id": "COSC0039",
+  "course_name": "高级语言程序设计2-2",
+  "grade": "",
+  "aliases": [
+    "高级语言程序设计2-2"
+  ],
+  "lookup_keys": [
+    "cosc0039",
+    "高级语言程序设计22"
+  ],
+  "resource_groups": {
+    "exam_paper": [
+      {
+        "title": "2014a卷.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/c%2B%2B%E4%B8%8A%E6%9C%BA/%E4%B8%8A%E6%9C%BA/2014a%E5%8D%B7.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2015计算机考题.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/c%2B%2B%E4%B8%8A%E6%9C%BA/%E4%B8%8A%E6%9C%BA/2015%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%80%83%E9%A2%98.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2022C++试卷高清版，密码20220829.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A6c%2B%2B%E7%9C%9F%E9%A2%98/2022C%2B%2B%E8%AF%95%E5%8D%B7%E9%AB%98%E6%B8%85%E7%89%88%EF%BC%8C%E5%AF%86%E7%A0%8120220829.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2022上机.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/c%2B%2B%E4%B8%8A%E6%9C%BA/2022%E4%B8%8A%E6%9C%BA.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2022大类c++期末.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A6c%2B%2B%E7%9C%9F%E9%A2%98/2022%E5%A4%A7%E7%B1%BBc%2B%2B%E6%9C%9F%E6%9C%AB.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2022年软件特色班C++期末.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A6c%2B%2B%E7%9C%9F%E9%A2%98/2022%E5%B9%B4%E8%BD%AF%E4%BB%B6%E7%89%B9%E8%89%B2%E7%8F%ADC%2B%2B%E6%9C%9F%E6%9C%AB.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2023.txt",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/c%2B%2B%E4%B8%8A%E6%9C%BA/2023.txt",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "A1.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/c%2B%2B%E4%B8%8A%E6%9C%BA/%E4%B8%8A%E6%9C%BA/A1.doc",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "A2.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/c%2B%2B%E4%B8%8A%E6%9C%BA/%E4%B8%8A%E6%9C%BA/A2.doc",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "A3.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/c%2B%2B%E4%B8%8A%E6%9C%BA/%E4%B8%8A%E6%9C%BA/A3.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "B1.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/c%2B%2B%E4%B8%8A%E6%9C%BA/%E4%B8%8A%E6%9C%BA/B1.doc",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "B2.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/c%2B%2B%E4%B8%8A%E6%9C%BA/%E4%B8%8A%E6%9C%BA/B2.doc",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "B3.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/c%2B%2B%E4%B8%8A%E6%9C%BA/%E4%B8%8A%E6%9C%BA/B3.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "template.txt",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/c%2B%2B%E4%B8%8A%E6%9C%BA/template.txt",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "模拟试卷.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/c%2B%2B%E4%B8%8A%E6%9C%BA/%E4%B8%8A%E6%9C%BA/%E6%A8%A1%E6%8B%9F%E8%AF%95%E5%8D%B7.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "链表.txt",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/c%2B%2B%E4%B8%8A%E6%9C%BA/%E9%93%BE%E8%A1%A8.txt",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "exam_with_answers": [
+      {
+        "title": "2022年c++期末考试答案（gpt版，不准）.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A6c%2B%2B%E7%9C%9F%E9%A2%98/2022%E5%B9%B4c%2B%2B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E7%AD%94%E6%A1%88%EF%BC%88gpt%E7%89%88%EF%BC%8C%E4%B8%8D%E5%87%86%EF%BC%89.docx",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "note": [
+      {
+        "title": "2023C++笔试考点.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/2023C%2B%2B%E7%AC%94%E8%AF%95%E8%80%83%E7%82%B9.pdf",
+        "summary": "仓库中的笔记、重点或复习资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "高级语言程序设计C++期末划重点.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/COSC0039-%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12-2/%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1C%2B%2B%E6%9C%9F%E6%9C%AB%E5%88%92%E9%87%8D%E7%82%B9.pdf",
+        "summary": "仓库中的笔记、重点或复习资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 16,
+    "exam_with_answers": 1,
+    "note": 2,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": false,
+    "source_url": "",
+    "source_path": "",
+    "review_sections": [],
+    "reviewer_names": [],
+    "teacher_names": [],
+    "review_markdown": ""
+  }
+}

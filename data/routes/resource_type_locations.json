@@ -1,0 +1,37 @@
+{
+  "exam_paper": {
+    "label": "试卷",
+    "path_template": "resource_groups.exam_paper",
+    "default_summary": "历年试卷，适合考前刷题和熟悉题型。"
+  },
+  "exam_with_answers": {
+    "label": "带答案试卷",
+    "path_template": "resource_groups.exam_with_answers",
+    "default_summary": "带答案的试卷资料，适合做完后对照订正。"
+  },
+  "note": {
+    "label": "笔记",
+    "path_template": "resource_groups.note",
+    "default_summary": "笔记类资料，适合梳理知识点和查漏补缺。"
+  },
+  "syllabus": {
+    "label": "课程大纲",
+    "path_template": "resource_groups.syllabus",
+    "default_summary": "课程大纲类资料，适合了解课程范围和重点。"
+  },
+  "folder_collection": {
+    "label": "资料集合",
+    "path_template": "resource_groups.folder_collection",
+    "default_summary": "资料集合目录，适合进一步展开查找相关资源。"
+  },
+  "external_reference": {
+    "label": "外部参考",
+    "path_template": "resource_groups.external_reference",
+    "default_summary": "外部参考资料，可作为补充练习或对照学习使用。"
+  },
+  "other": {
+    "label": "其他资料",
+    "path_template": "resource_groups.other",
+    "default_summary": "课程相关补充资料，可作为额外参考。"
+  }
+}

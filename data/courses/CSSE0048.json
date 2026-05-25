@@ -1,0 +1,77 @@
+{
+  "course_id": "CSSE0048",
+  "course_name": "信息论",
+  "grade": "grade-2",
+  "aliases": [
+    "CSSE0048",
+    "CSSE0048-信息论",
+    "信息论"
+  ],
+  "lookup_keys": [
+    "csse0048",
+    "csse0048信息论",
+    "信息论"
+  ],
+  "resource_groups": {
+    "exam_paper": [
+      {
+        "title": "2020-2021第一学期《信息论》期末考试.pdf",
+        "source_url": "https://github.com/zawnpn/nku-sms-exams/blob/main/exams/2013-2022/information-theory/2020-2021%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E3%80%8A%E4%BF%A1%E6%81%AF%E8%AE%BA%E3%80%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
+        "summary": "NKU SMS Exams 收录的历年试卷或回忆卷，适合考前练习。",
+        "origin": "nku_sms_exams"
+      },
+      {
+        "title": "2023-2024学年信息论期末测试.pdf",
+        "source_url": "https://github.com/zawnpn/nku-sms-exams/blob/main/exams/2024/2023-2024%E5%AD%A6%E5%B9%B4%E4%BF%A1%E6%81%AF%E8%AE%BA%E6%9C%9F%E6%9C%AB%E6%B5%8B%E8%AF%95.pdf",
+        "summary": "NKU SMS Exams 收录的历年试卷或回忆卷，适合考前练习。",
+        "origin": "nku_sms_exams"
+      },
+      {
+        "title": "2023-2024学年信息论期末测试（中文）.pdf",
+        "source_url": "https://github.com/zawnpn/nku-sms-exams/blob/main/exams/2024/2023-2024%E5%AD%A6%E5%B9%B4%E4%BF%A1%E6%81%AF%E8%AE%BA%E6%9C%9F%E6%9C%AB%E6%B5%8B%E8%AF%95%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89.pdf",
+        "summary": "NKU SMS Exams 收录的历年试卷或回忆卷，适合考前练习。",
+        "origin": "nku_sms_exams"
+      },
+      {
+        "title": "2024-2025大类信息论期末测试卷.pdf",
+        "source_url": "https://github.com/zawnpn/nku-sms-exams/blob/main/exams/2025/2024-2025%E5%A4%A7%E7%B1%BB%E4%BF%A1%E6%81%AF%E8%AE%BA%E6%9C%9F%E6%9C%AB%E6%B5%8B%E8%AF%95%E5%8D%B7.pdf",
+        "summary": "NKU SMS Exams 收录的历年试卷或回忆卷，适合考前练习。",
+        "origin": "nku_sms_exams"
+      }
+    ],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 4,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-2/CSSE0048.md",
+    "source_path": "courses/grade-2/CSSE0048.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "# CSSE0048 信息论\n\n[@nsndhx, 2022Spring](https://github.com/nsndhx):\n\n- 任课教师：宁博\n\n老师上课很好，会进行板书，不光讲清楚了知识点，还会带着复习以前学过的数学知识（当看到大部分都很呆滞的情况下），会进行拓展。建议提前复习一下线性代数和高数，之前大部分高校把这个研究方向（研究生专业）放在了数学学院下面orz。\n\n作业全是纸面作业，比较难，需要花一定的时间，题数不多，但写不出来，而且我们当时候老师觉得课时不够没有讲解，也没给答案。考试考得很基础，不难，基本就是老师板书的一些简单证明，书上给的一些重要知识点、公式的推导证明，一些计算。覆盖面相对广一些，但都是基础题。所以要认真复习书上的内容，学过的全看一遍！\n\n老师不为难人，有什么问题跟老师商量就好，给分还可以吧。"
+      }
+    ],
+    "reviewer_names": [
+      "nsndhx, 2022Spring",
+      "@nsndhx, 2022Spring"
+    ],
+    "teacher_names": [
+      "宁博"
+    ],
+    "review_markdown": "# CSSE0048 信息论\n\n[@nsndhx, 2022Spring](https://github.com/nsndhx):\n\n- 任课教师：宁博\n\n老师上课很好，会进行板书，不光讲清楚了知识点，还会带着复习以前学过的数学知识（当看到大部分都很呆滞的情况下），会进行拓展。建议提前复习一下线性代数和高数，之前大部分高校把这个研究方向（研究生专业）放在了数学学院下面orz。\n\n作业全是纸面作业，比较难，需要花一定的时间，题数不多，但写不出来，而且我们当时候老师觉得课时不够没有讲解，也没给答案。考试考得很基础，不难，基本就是老师板书的一些简单证明，书上给的一些重要知识点、公式的推导证明，一些计算。覆盖面相对广一些，但都是基础题。所以要认真复习书上的内容，学过的全看一遍！\n\n老师不为难人，有什么问题跟老师商量就好，给分还可以吧。"
+  }
+}

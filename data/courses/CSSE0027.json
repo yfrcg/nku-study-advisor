@@ -1,0 +1,208 @@
+{
+  "course_id": "CSSE0027",
+  "course_name": "软件安全",
+  "grade": "grade-2",
+  "aliases": [
+    "CSSE0027",
+    "CSSE0027-软件安全",
+    "软件安全"
+  ],
+  "lookup_keys": [
+    "csse0027",
+    "csse0027软件安全",
+    "软件安全"
+  ],
+  "resource_groups": {
+    "exam_paper": [
+      {
+        "title": "2021-2022学年软件安全期末考试.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/2021-2022%E5%AD%A6%E5%B9%B4%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2022-2023学年软件安全期末考试.png",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/2022-2023%E5%AD%A6%E5%B9%B4%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.png",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "2023-2024学年软件安全期末考试.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/2023-2024%E5%AD%A6%E5%B9%B4%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "期末考试--模拟题.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95--%E6%A8%A1%E6%8B%9F%E9%A2%98.docx",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "exam_with_answers": [
+      {
+        "title": "期末考试--模拟题-答案.docx",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95--%E6%A8%A1%E6%8B%9F%E9%A2%98-%E7%AD%94%E6%A1%88.docx",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "note": [
+      {
+        "title": "笔记_刘修铭.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/%E7%AC%94%E8%AE%B0_%E5%88%98%E4%BF%AE%E9%93%AD.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "笔记_刘宇轩.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/%E7%AC%94%E8%AE%B0_%E5%88%98%E5%AE%87%E8%BD%A9.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      },
+      {
+        "title": "课程说明 README.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/README.md",
+        "summary": "课程说明、资源目录或考试/实验说明资料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "软件安全期末复习.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Course_Note/blob/main/%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0.pdf",
+        "summary": "课程笔记、复习提纲或知识点整理资料。",
+        "origin": "nku_course_note"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [
+      {
+        "title": "Lab1",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/Lab1",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab10",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/Lab10",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab11",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/Lab11",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab12",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/Lab12",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab13",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/Lab13",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab2",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/Lab2",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab3",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/Lab3",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab4",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/Lab4",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab5",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/Lab5",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab6",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/Lab6",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab7",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/Lab7",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab8",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/Lab8",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "Lab9",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/Lab9",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "论文阅读",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB",
+        "summary": "目录内包含课程设计、专题报告或大作业相关材料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "external_reference": [],
+    "other": [
+      {
+        "title": "软安2022密码2022.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/CSSE0027-%E8%BD%AF%E4%BB%B6%E5%AE%89%E5%85%A8/%E8%BD%AF%E5%AE%892022%E5%AF%86%E7%A0%812022.pdf",
+        "summary": "仓库中的补充资料。",
+        "origin": "nku_final_exam"
+      }
+    ]
+  },
+  "resource_counts": {
+    "exam_paper": 4,
+    "exam_with_answers": 1,
+    "note": 4,
+    "syllabus": 0,
+    "folder_collection": 14,
+    "external_reference": 0,
+    "other": 1
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-2/CSSE0027.md",
+    "source_path": "courses/grade-2/CSSE0027.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "# CSSE0027 软件安全\n\n22Spring前原名\"漏洞利用与渗透测试基础\"，为信安的必修课。20级以后为计科必修。\n\n## 课程大纲\n\n>平时成绩占总评成绩45%，包括：\n>\n>1. 课堂表现：通过雨课堂工具实时答题考核，占总评成绩10%，支撑课程目标1和2。\n>2. 点名签到：通过雨课堂工具进行点名签到，占总评成绩的5%，支撑课程目标4。\n>3. 实验报告：通过对实验课堂展示汇报、实验报告评分等方式完成考核，占总评成绩25%，支撑课程目标3。\n>4. 政作业：通过对论文解读汇报、思政作业评分等方式完成考核，占总评成绩5%，支撑课程目标4。\n>\n>期末考试采用闭卷考试的考核形式（100分），占总评成绩55%，包括：\n>\n>1. 选择题（30分），支撑课程目标1、2和4。\n>2. 判断题（20分），支撑课程目标1和2。\n>3. 简单题（34分），支撑课程目标1和2。\n>4. 综合题（16分），支撑课程目标1和2。\n>\n\n---\n\n[@WindATree,24Spring](123)\n\n不知道为什么，icu这门课的评价都没有了诶，我是寒假发现的，那就现在留个最新的评论供学弟学妹参考吧。\n\n授课教师：刘哲理（我知道他今年不教了，换成了张老师，范老师，李老师）。最终得分：91\n\n这门课有非常丰富的在线资源，课程没听懂有视频，实验不会做有带做视频，如果不考试的话我还是挺喜欢这门课的，可以加深很多底层架构以及新技术的理解，但是考试就...\n\n首先刘老师讲课很好，人也和蔼，自身实力也非常强。张老师我没记错的话，好像给分一般，范老师之前是带课的，去年产假没有参与，因此我不清楚。李老师听学长说是学术大牛，全世界首个博士期间以第一作者身份发表全信安四大会的人，想做科研的同学可以试着联系老师，讲课水平我不知道。\n\n这门课想拿更高的分，我给两个建议（我的分数不高，大佬请不要打击我）：\n\n首先实验一定要自己做！必须自己理解后独立做出来！实验报告反正我们22级的没看，应该随机数给分，接近满分了。实验部分会严重占比期末试卷，期末卷子大概50%以上的内容都来自实验！如果你不想期末机械的背诵代码，请务必理解好实验原理，期末再做个小总结，实验是很重要的。\n\n然后期末卷子有20个判断，10还是15个选择，剩下好多大题，我的意见是背。把刘老师的那本书拿来，看两三遍，每个东西都要背（肯定有侧重点，比如实验部分每个都要会，基本的概念功能要懂，陆神的仓库是有22年卷子的，一定要做），当初早八考这个，我和舍友凌晨两点半睡的，早上六点起来的，勉勉强强拿了91...你们现在还年轻，肯定能熬（大三就熬不动了），我不太记得卷子考啥了，但是最后一题是EOP是肯定的，因为22年卷子考了我以为不考的...然后符号执行也是大题，别的真记不住了（原本的评论是有大佬说了的，可惜评论真的不见了）\n\n论文部分，你都大二下了，应该早就发现了，助教其实压根没看论文，就等着你给他讲呢.....我们是给研究生答辩的，我可以确定他一定没读过论文，问的全都不是论文里的问题，好在队友给力，这部分我们应该拿满了。另外我的队友还发现了论文一作在油管的答辩PPT和视频，给我们省了很多力气，建议大家也去找找。\n\n总的来说这门课我是挺喜欢的，但是考试压力很大，该给的建议已经给出了，希望学弟学妹都能考出好成绩！\n\n---\n\n[@Anonymous, 22Spring](123)：\n\n上课内容和作业：上课基本上比较按部就班地按照课本和PPT讲，中间有测试题。实验课也是基本每次都有，作业上基本无书面作业，实验作业和实验报告有12次左右。大作业有一个小组读论文讨论，最后答辩。论文老师会给，认真完成即可，每个人都别水，因为最后答辩可能会问所有人。\n\n授课老师：张老师，老师人很好，但是上课稍微有点无聊，注意力容易分散的宝子得小心了，实验课会有要求，会签1/2次到，平常实验作业还给发资料。\n\n考核内容：期末书面考试，今年疫情影响推迟了。\n\n建议：建议买一下他要求的红皮书，实验和理论知识上面很全，编的很好。第二就是充分利用刘哲理老师录得视频，有知识点讲解和实验操作讲解，跟着那个做实验更好理解。\n\n---\n\n[@smallHappyPerson, 21Spring](https://github.com/smallHappyPerson)\n\n好东西！\n\n哲理老师不仅课上得好而且课程资料极其丰富。不仅有本人亲自录制的慕课还有本人亲自录制的实验指导视频！完全不用担心一筹莫展，手把手教你入门漏洞！"
+      }
+    ],
+    "reviewer_names": [
+      "WindATree,24Spring",
+      "Anonymous, 22Spring",
+      "smallHappyPerson, 21Spring",
+      "@WindATree,24Spring",
+      "@Anonymous, 22Spring",
+      "@smallHappyPerson, 21Spring"
+    ],
+    "teacher_names": [
+      "刘哲理",
+      "张老师",
+      "范老师",
+      "李老师"
+    ],
+    "review_markdown": "# CSSE0027 软件安全\n\n22Spring前原名\"漏洞利用与渗透测试基础\"，为信安的必修课。20级以后为计科必修。\n\n## 课程大纲\n\n>平时成绩占总评成绩45%，包括：\n>\n>1. 课堂表现：通过雨课堂工具实时答题考核，占总评成绩10%，支撑课程目标1和2。\n>2. 点名签到：通过雨课堂工具进行点名签到，占总评成绩的5%，支撑课程目标4。\n>3. 实验报告：通过对实验课堂展示汇报、实验报告评分等方式完成考核，占总评成绩25%，支撑课程目标3。\n>4. 政作业：通过对论文解读汇报、思政作业评分等方式完成考核，占总评成绩5%，支撑课程目标4。\n>\n>期末考试采用闭卷考试的考核形式（100分），占总评成绩55%，包括：\n>\n>1. 选择题（30分），支撑课程目标1、2和4。\n>2. 判断题（20分），支撑课程目标1和2。\n>3. 简单题（34分），支撑课程目标1和2。\n>4. 综合题（16分），支撑课程目标1和2。\n>\n\n---\n\n[@WindATree,24Spring](123)\n\n不知道为什么，icu这门课的评价都没有了诶，我是寒假发现的，那就现在留个最新的评论供学弟学妹参考吧。\n\n授课教师：刘哲理（我知道他今年不教了，换成了张老师，范老师，李老师）。最终得分：91\n\n这门课有非常丰富的在线资源，课程没听懂有视频，实验不会做有带做视频，如果不考试的话我还是挺喜欢这门课的，可以加深很多底层架构以及新技术的理解，但是考试就...\n\n首先刘老师讲课很好，人也和蔼，自身实力也非常强。张老师我没记错的话，好像给分一般，范老师之前是带课的，去年产假没有参与，因此我不清楚。李老师听学长说是学术大牛，全世界首个博士期间以第一作者身份发表全信安四大会的人，想做科研的同学可以试着联系老师，讲课水平我不知道。\n\n这门课想拿更高的分，我给两个建议（我的分数不高，大佬请不要打击我）：\n\n首先实验一定要自己做！必须自己理解后独立做出来！实验报告反正我们22级的没看，应该随机数给分，接近满分了。实验部分会严重占比期末试卷，期末卷子大概50%以上的内容都来自实验！如果你不想期末机械的背诵代码，请务必理解好实验原理，期末再做个小总结，实验是很重要的。\n\n然后期末卷子有20个判断，10还是15个选择，剩下好多大题，我的意见是背。把刘老师的那本书拿来，看两三遍，每个东西都要背（肯定有侧重点，比如实验部分每个都要会，基本的概念功能要懂，陆神的仓库是有22年卷子的，一定要做），当初早八考这个，我和舍友凌晨两点半睡的，早上六点起来的，勉勉强强拿了91...你们现在还年轻，肯定能熬（大三就熬不动了），我不太记得卷子考啥了，但是最后一题是EOP是肯定的，因为22年卷子考了我以为不考的...然后符号执行也是大题，别的真记不住了（原本的评论是有大佬说了的，可惜评论真的不见了）\n\n论文部分，你都大二下了，应该早就发现了，助教其实压根没看论文，就等着你给他讲呢.....我们是给研究生答辩的，我可以确定他一定没读过论文，问的全都不是论文里的问题，好在队友给力，这部分我们应该拿满了。另外我的队友还发现了论文一作在油管的答辩PPT和视频，给我们省了很多力气，建议大家也去找找。\n\n总的来说这门课我是挺喜欢的，但是考试压力很大，该给的建议已经给出了，希望学弟学妹都能考出好成绩！\n\n---\n\n[@Anonymous, 22Spring](123)：\n\n上课内容和作业：上课基本上比较按部就班地按照课本和PPT讲，中间有测试题。实验课也是基本每次都有，作业上基本无书面作业，实验作业和实验报告有12次左右。大作业有一个小组读论文讨论，最后答辩。论文老师会给，认真完成即可，每个人都别水，因为最后答辩可能会问所有人。\n\n授课老师：张老师，老师人很好，但是上课稍微有点无聊，注意力容易分散的宝子得小心了，实验课会有要求，会签1/2次到，平常实验作业还给发资料。\n\n考核内容：期末书面考试，今年疫情影响推迟了。\n\n建议：建议买一下他要求的红皮书，实验和理论知识上面很全，编的很好。第二就是充分利用刘哲理老师录得视频，有知识点讲解和实验操作讲解，跟着那个做实验更好理解。\n\n---\n\n[@smallHappyPerson, 21Spring](https://github.com/smallHappyPerson)\n\n好东西！\n\n哲理老师不仅课上得好而且课程资料极其丰富。不仅有本人亲自录制的慕课还有本人亲自录制的实验指导视频！完全不用担心一筹莫展，手把手教你入门漏洞！"
+  }
+}

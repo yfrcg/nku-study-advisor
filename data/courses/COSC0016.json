@@ -1,0 +1,51 @@
+{
+  "course_id": "COSC0016",
+  "course_name": "算法导论",
+  "grade": "grade-2",
+  "aliases": [
+    "COSC0016",
+    "COSC0016-算法导论",
+    "算法导论"
+  ],
+  "lookup_keys": [
+    "cosc0016",
+    "cosc0016算法导论",
+    "算法导论"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-2/COSC0016.md",
+    "source_path": "courses/grade-2/COSC0016.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### 苏老师\n- 理论课的讲授得到了很高的评价，授课风格较为严谨，注重算法正确性的证明。\n- 实验课的习题量不足，建议同学们额外练习，以提升算法和编程能力。"
+      }
+    ],
+    "reviewer_names": [
+      "苏老师"
+    ],
+    "teacher_names": [
+      "苏老师"
+    ],
+    "review_markdown": "## 上课体验\n### 苏老师\n- 理论课的讲授得到了很高的评价，授课风格较为严谨，注重算法正确性的证明。\n- 实验课的习题量不足，建议同学们额外练习，以提升算法和编程能力。"
+  }
+}

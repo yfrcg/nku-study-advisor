@@ -1,0 +1,51 @@
+{
+  "course_id": "IPTD0017",
+  "course_name": "马克思主义基本原理概论",
+  "grade": "grade-1",
+  "aliases": [
+    "IPTD0017",
+    "IPTD0017-马克思主义基本原理概论",
+    "马克思主义基本原理概论"
+  ],
+  "lookup_keys": [
+    "iptd0017",
+    "iptd0017马克思主义基本原理概论",
+    "马克思主义基本原理概论"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-1/IPTD0017.md",
+    "source_path": "courses/grade-1/IPTD0017.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n- **刘明明老师**：@yhy-2000 的评论指出，刘明明老师的课程点名频率较低，但一旦缺席会有扣分的情况。期末给分属于中等水平。\n- **王生升老师**：@ShirrLi 和 @water-00 都推荐王生升老师的政治经济学部分的讲授，认为老师不拘泥于PPT，引导学生深入理解问题，教学风格独特。建议平时认真学习，考前不要抱佛脚。\n- **石镇平老师**：@TephrocactusHC 对石镇平老师的马原课程并不推荐，指出老师点名频繁，提问较多，考试给分较低，建议学生注意避雷。\n\n### 刘明明老师"
+      }
+    ],
+    "reviewer_names": [
+      "刘明明老师"
+    ],
+    "teacher_names": [
+      "刘明明老师"
+    ],
+    "review_markdown": "## 上课体验\n- **刘明明老师**：@yhy-2000 的评论指出，刘明明老师的课程点名频率较低，但一旦缺席会有扣分的情况。期末给分属于中等水平。\n- **王生升老师**：@ShirrLi 和 @water-00 都推荐王生升老师的政治经济学部分的讲授，认为老师不拘泥于PPT，引导学生深入理解问题，教学风格独特。建议平时认真学习，考前不要抱佛脚。\n- **石镇平老师**：@TephrocactusHC 对石镇平老师的马原课程并不推荐，指出老师点名频繁，提问较多，考试给分较低，建议学生注意避雷。\n\n### 刘明明老师"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "course_overview": {
+    "description": "用户问某门课整体情况，包括课程评价和已有资料全览。",
+    "keywords": [
+      "资料",
+      "资源",
+      "全览",
+      "整体",
+      "总体",
+      "概况",
+      "怎么样"
+    ],
+    "read_paths": [
+      "resource_groups",
+      "reviews"
+    ],
+    "fallback_read_paths": []
+  },
+  "course_reviews": {
+    "description": "用户问课程评价、上课体验、给分、难度、推荐程度。",
+    "keywords": [
+      "评价",
+      "评课",
+      "老师",
+      "上课体验",
+      "给分",
+      "难度",
+      "推荐"
+    ],
+    "read_paths": [
+      "reviews"
+    ],
+    "fallback_read_paths": []
+  },
+  "teacher_feedback": {
+    "description": "用户问某门课老师、教师风格、授课体验。",
+    "keywords": [
+      "老师",
+      "教师",
+      "授课",
+      "风格",
+      "体验"
+    ],
+    "read_paths": [
+      "reviews"
+    ],
+    "fallback_read_paths": []
+  },
+  "exam_practice": {
+    "description": "用户问适合考前刷题、试卷、真题、练习资料。",
+    "keywords": [
+      "刷题",
+      "试卷",
+      "真题",
+      "练习",
+      "模拟题",
+      "题目"
+    ],
+    "read_paths": [
+      "resource_groups.exam_paper",
+      "resource_groups.exam_with_answers"
+    ],
+    "fallback_read_paths": [
+      "resource_groups.folder_collection",
+      "resource_groups.external_reference"
+    ]
+  },
+  "answer_key": {
+    "description": "用户问有没有带答案资料、答案版试卷。",
+    "keywords": [
+      "答案",
+      "带答案",
+      "有答案",
+      "参考答案"
+    ],
+    "read_paths": [
+      "resource_groups.exam_with_answers"
+    ],
+    "fallback_read_paths": []
+  },
+  "notes": {
+    "description": "用户问有没有笔记、讲义、复习提纲。",
+    "keywords": [
+      "笔记",
+      "讲义",
+      "提纲",
+      "复习资料"
+    ],
+    "read_paths": [
+      "resource_groups.note"
+    ],
+    "fallback_read_paths": []
+  },
+  "syllabus": {
+    "description": "用户问有没有课程大纲、教学大纲。",
+    "keywords": [
+      "大纲",
+      "教学大纲",
+      "syllabus"
+    ],
+    "read_paths": [
+      "resource_groups.syllabus"
+    ],
+    "fallback_read_paths": []
+  },
+  "assignment_materials": {
+    "description": "用户问实验、作业、课程设计、大作业和配套资料。",
+    "keywords": [
+      "作业",
+      "实验",
+      "lab",
+      "报告",
+      "课程设计",
+      "大作业"
+    ],
+    "read_paths": [
+      "resource_groups.folder_collection",
+      "resource_groups.other"
+    ],
+    "fallback_read_paths": [
+      "resource_groups.note"
+    ]
+  },
+  "supplementary": {
+    "description": "用户问资料包、网盘、外部参考、补充材料。",
+    "keywords": [
+      "资料包",
+      "网盘",
+      "参考",
+      "补充",
+      "外部"
+    ],
+    "read_paths": [
+      "resource_groups.folder_collection",
+      "resource_groups.external_reference",
+      "resource_groups.other"
+    ],
+    "fallback_read_paths": []
+  }
+}

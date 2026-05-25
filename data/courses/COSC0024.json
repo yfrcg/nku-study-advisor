@@ -1,0 +1,56 @@
+{
+  "course_id": "COSC0024",
+  "course_name": "互联网数据库开发",
+  "grade": "grade-3",
+  "aliases": [
+    "COSC0024",
+    "COSC0024-互联网数据库开发",
+    "互联网数据库开发"
+  ],
+  "lookup_keys": [
+    "cosc0024",
+    "cosc0024互联网数据库开发",
+    "互联网数据库开发"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-3/COSC0024.md",
+    "source_path": "courses/grade-3/COSC0024.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "# COSC0024 互联网数据库开发\n\n[@WangshuXC](https://github.com/WangshuXC):\n\n大部分人是在大三上的这门课，也不知道为啥在icu上被分到了大二。如果你实习实训选的是中软选这门课能很好地把所学技术衔接过来。\n\n很多小组都是单纯用yii2框架来做一个前后端不分离的Web，如果用vue/react之类的前端框架加yii2来做一个前后端分离的会更加简单（记得把yii2框架的cors锁关了才能前后端交互）。\n\n整个项目要做的就是前端、后端、数据库、爬虫，如果有一个同学每个部分都做的话会轻松很多.\n\n---\n\n[@TephrocactusHC, 2022Fall](https://github.com/TephrocactusHC)\n\n授课老师：乜鹏\n课程内容：网站开发，使用php语言的yii2框架。不太现代，框架有点难用？老师推荐j2ee，但是我不会啊。\n只有一学分，而且只上九周，2022FALL是在下半学期，因为寒假后提交作业，时间还算宽裕。平时作业三次（很简单），但是不能摆烂，平时作业判的还挺严格的，摆烂真的会被扣分。期末3-4人小组作业，网站开发。需要一个佬带着小组做，不然有点困难。\n需要小组答辩，但是只是讲解功能，不需要讲代码。最后给分比较友善。\n总评：4.5/5.0吧。\n\n---\n\n[@tinsir888, 2021Fall](https://github.com/tinsir888)：\n\n- 授课老师：乜鹏\n- 课程网站：[链接](http://courseware.nkdbis.cn/)\n- 课程内容：可以认为是网站开发相关，可以开拓视野，很不错\n- 只有一学分，而且只上九周。平时作业三次（很简单），期末小组作业（从给出的题目中选一个开发网站）\n\n---\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+      }
+    ],
+    "reviewer_names": [
+      "WangshuXC",
+      "TephrocactusHC, 2022Fall",
+      "tinsir888, 2021Fall",
+      "@WangshuXC",
+      "@TephrocactusHC, 2022Fall",
+      "@tinsir888, 2021Fall"
+    ],
+    "teacher_names": [
+      "乜鹏"
+    ],
+    "review_markdown": "# COSC0024 互联网数据库开发\n\n[@WangshuXC](https://github.com/WangshuXC):\n\n大部分人是在大三上的这门课，也不知道为啥在icu上被分到了大二。如果你实习实训选的是中软选这门课能很好地把所学技术衔接过来。\n\n很多小组都是单纯用yii2框架来做一个前后端不分离的Web，如果用vue/react之类的前端框架加yii2来做一个前后端分离的会更加简单（记得把yii2框架的cors锁关了才能前后端交互）。\n\n整个项目要做的就是前端、后端、数据库、爬虫，如果有一个同学每个部分都做的话会轻松很多.\n\n---\n\n[@TephrocactusHC, 2022Fall](https://github.com/TephrocactusHC)\n\n授课老师：乜鹏\n课程内容：网站开发，使用php语言的yii2框架。不太现代，框架有点难用？老师推荐j2ee，但是我不会啊。\n只有一学分，而且只上九周，2022FALL是在下半学期，因为寒假后提交作业，时间还算宽裕。平时作业三次（很简单），但是不能摆烂，平时作业判的还挺严格的，摆烂真的会被扣分。期末3-4人小组作业，网站开发。需要一个佬带着小组做，不然有点困难。\n需要小组答辩，但是只是讲解功能，不需要讲代码。最后给分比较友善。\n总评：4.5/5.0吧。\n\n---\n\n[@tinsir888, 2021Fall](https://github.com/tinsir888)：\n\n- 授课老师：乜鹏\n- 课程网站：[链接](http://courseware.nkdbis.cn/)\n- 课程内容：可以认为是网站开发相关，可以开拓视野，很不错\n- 只有一学分，而且只上九周。平时作业三次（很简单），期末小组作业（从给出的题目中选一个开发网站）\n\n---\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+  }
+}

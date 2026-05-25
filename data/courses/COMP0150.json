@@ -1,0 +1,50 @@
+{
+  "course_id": "COMP0150",
+  "course_name": "Verilog程序设计",
+  "grade": "grade-2",
+  "aliases": [
+    "COMP0150",
+    "COMP0150-Verilog程序设计",
+    "Verilog程序设计"
+  ],
+  "lookup_keys": [
+    "comp0150",
+    "comp0150verilog程序设计",
+    "verilog程序设计"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-2/COMP0150.md",
+    "source_path": "courses/grade-2/COMP0150.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "# COMP0150 Verilog程序设计\n\n[@pzhpyt](https://github.com/pzhpyt):\n\n老师人很好，每节课会做一个实验，一周之内提交实验报告，最后期末作业也是实验报告。\n\n---\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+      }
+    ],
+    "reviewer_names": [
+      "pzhpyt",
+      "@pzhpyt"
+    ],
+    "teacher_names": [],
+    "review_markdown": "# COMP0150 Verilog程序设计\n\n[@pzhpyt](https://github.com/pzhpyt):\n\n老师人很好，每节课会做一个实验，一周之内提交实验报告，最后期末作业也是实验报告。\n\n---\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+  }
+}

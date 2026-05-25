@@ -1,0 +1,159 @@
+{
+  "course_id": "ELEC0204",
+  "course_name": "电路基础",
+  "grade": "grade-1",
+  "aliases": [
+    "ELEC0204",
+    "ELEC0204-电路基础",
+    "电路基础"
+  ],
+  "lookup_keys": [
+    "elec0204",
+    "elec0204电路基础",
+    "电路基础"
+  ],
+  "resource_groups": {
+    "exam_paper": [
+      {
+        "title": "试题样卷1.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E8%AF%95%E9%A2%98%E6%A0%B7%E5%8D%B71.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "试题样卷2.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E8%AF%95%E9%A2%98%E6%A0%B7%E5%8D%B72.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "试题样卷3.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E8%AF%95%E9%A2%98%E6%A0%B7%E5%8D%B73.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "试题样卷4.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E8%AF%95%E9%A2%98%E6%A0%B7%E5%8D%B74.pdf",
+        "summary": "仓库中的试卷或考题资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "exam_with_answers": [
+      {
+        "title": "2022A样卷无答案.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/2022A%E6%A0%B7%E5%8D%B7%E6%97%A0%E7%AD%94%E6%A1%88.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "电路2017（有答案）.doc",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E7%94%B5%E8%B7%AF2017%EF%BC%88%E6%9C%89%E7%AD%94%E6%A1%88%EF%BC%89.doc",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "电路2017（有答案）.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E7%94%B5%E8%B7%AF2017%EF%BC%88%E6%9C%89%E7%AD%94%E6%A1%88%EF%BC%89.pdf",
+        "summary": "仓库中的带答案试卷或解答资料。",
+        "origin": "nku_final_exam"
+      }
+    ],
+    "note": [
+      {
+        "title": "课程说明 README.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/README.md",
+        "summary": "课程说明、资源目录或考试/实验说明资料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": [
+      {
+        "title": "复习PPT.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E5%A4%8D%E4%B9%A0PPT.pdf",
+        "summary": "仓库中的补充资料。",
+        "origin": "nku_final_exam"
+      },
+      {
+        "title": "实验一.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E5%AE%9E%E9%AA%8C%E4%B8%80.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "实验七.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E5%AE%9E%E9%AA%8C%E4%B8%83.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "实验三.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E5%AE%9E%E9%AA%8C%E4%B8%89.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "实验二.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E5%AE%9E%E9%AA%8C%E4%BA%8C.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "实验五.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E5%AE%9E%E9%AA%8C%E4%BA%94.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "实验六.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E5%AE%9E%E9%AA%8C%E5%85%AD.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "实验四.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E5%AE%9E%E9%AA%8C%E5%9B%9B.pdf",
+        "summary": "课程实验报告、作业、题目整理或补充材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "电路2017.pdf",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Final_Exam/blob/main/ELEC0204-%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E7%94%B5%E8%B7%AF2017.pdf",
+        "summary": "仓库中的补充资料。",
+        "origin": "nku_final_exam"
+      }
+    ]
+  },
+  "resource_counts": {
+    "exam_paper": 4,
+    "exam_with_answers": 3,
+    "note": 1,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 9
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-1/ELEC0204.md",
+    "source_path": "courses/grade-1/ELEC0204.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### 尚老师\n- @TephrocactusHC: 尚老师不错，讲课挺清楚的。不点名，平时作业只要在期末之前交齐，平时分就给满。只要期末别太离谱就会捞人。电路有实验，别迟到别不去就行，基本分数拉满。期末考试题量比较大，多做题，考前突击只能保及格。\n\n### 杜月老师\n- @ShirrLi: 不是很推荐杜老师的电路课。上课进度很快，比别的老师快了一两个大章节；上课时从不会有黑板板书，每节课都是对着电脑和ppt讲完整整三节课（或许是老师个人风格吧）；上课偶尔通过做题目的方式点名。作业倒是不多，都是课后题也都有答案可以参考。老师快进度和0板书的特点就让当时的我们很抓狂。不过老师人很好的，温温柔柔的，课后有问题问她也特别耐心。建议如果上课听不懂就针对不懂的点去b站找找视频，考前多刷题。"
+      }
+    ],
+    "reviewer_names": [
+      "尚老师",
+      "杜月老师"
+    ],
+    "teacher_names": [
+      "尚老师",
+      "杜月老师"
+    ],
+    "review_markdown": "## 上课体验\n### 尚老师\n- @TephrocactusHC: 尚老师不错，讲课挺清楚的。不点名，平时作业只要在期末之前交齐，平时分就给满。只要期末别太离谱就会捞人。电路有实验，别迟到别不去就行，基本分数拉满。期末考试题量比较大，多做题，考前突击只能保及格。\n\n### 杜月老师\n- @ShirrLi: 不是很推荐杜老师的电路课。上课进度很快，比别的老师快了一两个大章节；上课时从不会有黑板板书，每节课都是对着电脑和ppt讲完整整三节课（或许是老师个人风格吧）；上课偶尔通过做题目的方式点名。作业倒是不多，都是课后题也都有答案可以参考。老师快进度和0板书的特点就让当时的我们很抓狂。不过老师人很好的，温温柔柔的，课后有问题问她也特别耐心。建议如果上课听不懂就针对不懂的点去b站找找视频，考前多刷题。"
+  }
+}

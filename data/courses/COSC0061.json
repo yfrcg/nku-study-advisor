@@ -1,0 +1,55 @@
+{
+  "course_id": "COSC0061",
+  "course_name": "语音信息处理技术",
+  "grade": "grade-3",
+  "aliases": [
+    "COSC0061",
+    "COSC0061-语音信息处理技术",
+    "语音信息处理技术"
+  ],
+  "lookup_keys": [
+    "cosc0061",
+    "cosc0061语音信息处理技术",
+    "语音信息处理技术"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-3/COSC0061.md",
+    "source_path": "courses/grade-3/COSC0061.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "## 2024春\n\n## 课程内容\n\n绪论、语音数字信号处理、隐马尔科夫模型、EM算法、高斯 混合模型、语言模型、循环神经网络、条件生成模型、注意力机制、语音识别技术、语音合成技术和语音技术研究前沿以及语音技术的实际应用等\n\n## 主讲教师\n\n秦勇老师\n\n## 评分标准\n\n- 平时小作业50% + 期末大作业50%\n  - 平时小作业50分相当于白送，直接拿满\n  - 期末完成文献综述和论文复现，再适当尝试一些创新方法（不以结果进行评判，实现结果没有提升也是一种积极的尝试）\n  - 苯人只完成了中等难度的复现，略微尝试了2处创新但效果一般，最后给了97\n\n## 作业任务情况\n\n### Lab1\n\n1. 学习python环境搭建，numpy、matplotlib的使用\n2. 提取Fbank特征并可视化，有能力的同学可以继续学习spectrogram、MFCC、PLP\n\n### Lab2\n\n1. 学习并掌握Python、Numpy、Matplotlib\n2. 理解DTW算法原理，参考博客[初识DTW算法](https://blog.csdn.net/chenxy_bwave/article/details/121052541)\n3. 完成3个TODO：\n   - TODO1：学习并理解DTW算法，写入递推公式并补全代码；\n   - TODO2：导入wav文件，计算mfcc，用mfcc计算样例yes1和no2、yes3和yes1之间的dtw距离；\n   - TODO3：将yes1和yes3两个音频帧与帧之间的对应关系用图表的形式画出来。\n\n[代码参考连接](https://github.com/chenyang399/dtw)\n\n### Lab3\n\n1. 根据提供的语料库和参考代码，构建FFNN语言模型，提交运行结果截图。\n2. 使用tensorboard可视化模型在训练集和验证集上的loss曲线,以每个epoch为单位。\n3. 使用训练好的语言模型,计算以下两句话的困惑度:“Jane went to the store”和\"store to Jane went the\"\n4. 改进模型(可选)\n5. 拓展：\n   - 自行了解RNNLM、GPT、BERT等其他语言模型\n6. 雨课堂2道选择题\n\n### 期末大作业（占50%）\n\n完成一次完整的科研实践（老师提供可选领域以及相应的github链接，从中选择）\n\n1. Survey 文献综述 10%\n\n2. Proposal 课题建议 10%\n\n3. Implementation 课题实现代码（复现+创新） 20%\n\n4. Presentation 成果讲解视频 10%"
+      }
+    ],
+    "reviewer_names": [
+      "代码参考连接",
+      "Lab1",
+      "Lab2",
+      "Lab3",
+      "期末大作业（占50%）"
+    ],
+    "teacher_names": [
+      "秦勇老师"
+    ],
+    "review_markdown": "## 2024春\n\n## 课程内容\n\n绪论、语音数字信号处理、隐马尔科夫模型、EM算法、高斯 混合模型、语言模型、循环神经网络、条件生成模型、注意力机制、语音识别技术、语音合成技术和语音技术研究前沿以及语音技术的实际应用等\n\n## 主讲教师\n\n秦勇老师\n\n## 评分标准\n\n- 平时小作业50% + 期末大作业50%\n  - 平时小作业50分相当于白送，直接拿满\n  - 期末完成文献综述和论文复现，再适当尝试一些创新方法（不以结果进行评判，实现结果没有提升也是一种积极的尝试）\n  - 苯人只完成了中等难度的复现，略微尝试了2处创新但效果一般，最后给了97\n\n## 作业任务情况\n\n### Lab1\n\n1. 学习python环境搭建，numpy、matplotlib的使用\n2. 提取Fbank特征并可视化，有能力的同学可以继续学习spectrogram、MFCC、PLP\n\n### Lab2\n\n1. 学习并掌握Python、Numpy、Matplotlib\n2. 理解DTW算法原理，参考博客[初识DTW算法](https://blog.csdn.net/chenxy_bwave/article/details/121052541)\n3. 完成3个TODO：\n   - TODO1：学习并理解DTW算法，写入递推公式并补全代码；\n   - TODO2：导入wav文件，计算mfcc，用mfcc计算样例yes1和no2、yes3和yes1之间的dtw距离；\n   - TODO3：将yes1和yes3两个音频帧与帧之间的对应关系用图表的形式画出来。\n\n[代码参考连接](https://github.com/chenyang399/dtw)\n\n### Lab3\n\n1. 根据提供的语料库和参考代码，构建FFNN语言模型，提交运行结果截图。\n2. 使用tensorboard可视化模型在训练集和验证集上的loss曲线,以每个epoch为单位。\n3. 使用训练好的语言模型,计算以下两句话的困惑度:“Jane went to the store”和\"store to Jane went the\"\n4. 改进模型(可选)\n5. 拓展：\n   - 自行了解RNNLM、GPT、BERT等其他语言模型\n6. 雨课堂2道选择题\n\n### 期末大作业（占50%）\n\n完成一次完整的科研实践（老师提供可选领域以及相应的github链接，从中选择）\n\n1. Survey 文献综述 10%\n\n2. Proposal 课题建议 10%\n\n3. Implementation 课题实现代码（复现+创新） 20%\n\n4. Presentation 成果讲解视频 10%"
+  }
+}

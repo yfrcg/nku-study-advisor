@@ -1,0 +1,49 @@
+{
+  "course_id": "CSSE0017",
+  "course_name": "数字图像处理",
+  "grade": "grade-3",
+  "aliases": [
+    "CSSE0017",
+    "CSSE0017-数字图像处理",
+    "数字图像处理"
+  ],
+  "lookup_keys": [
+    "csse0017",
+    "csse0017数字图像处理",
+    "数字图像处理"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-3/CSSE0017.md",
+    "source_path": "courses/grade-3/CSSE0017.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### X（替换为你抽取的老师）\n#### 考核方式\n根据@a-fake-admin的评论，这门课程给分偏低，相比于其他课程（如机器学习、大数据计算），给分可能会偏低。考核方式主要是阅读论文并自主复现，难度较大。\n\n#### 往年题库\n暂无具体提及往年题库相关信息。"
+      }
+    ],
+    "reviewer_names": [
+      "X（替换为你抽取的老师）"
+    ],
+    "teacher_names": [],
+    "review_markdown": "## 上课体验\n### X（替换为你抽取的老师）\n#### 考核方式\n根据@a-fake-admin的评论，这门课程给分偏低，相比于其他课程（如机器学习、大数据计算），给分可能会偏低。考核方式主要是阅读论文并自主复现，难度较大。\n\n#### 往年题库\n暂无具体提及往年题库相关信息。"
+  }
+}

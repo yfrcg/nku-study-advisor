@@ -1,0 +1,12 @@
+{
+  "reviews": {
+    "label": "课程评价",
+    "path_template": "reviews",
+    "default_summary": "课程评价、授课体验、给分和老师反馈。"
+  },
+  "teacher_names": {
+    "label": "教师名单",
+    "path_template": "reviews.teacher_names",
+    "default_summary": "从课程评价中抽取到的教师名称。"
+  }
+}

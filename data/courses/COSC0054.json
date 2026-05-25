@@ -1,0 +1,89 @@
+{
+  "course_id": "COSC0054",
+  "course_name": "深度学习及应用",
+  "grade": "grade-3",
+  "aliases": [
+    "COSC0054",
+    "COSC0054-深度学习及应用",
+    "深度学习及应用"
+  ],
+  "lookup_keys": [
+    "cosc0054",
+    "cosc0054深度学习及应用",
+    "深度学习及应用"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [
+      {
+        "title": "课程说明 README.md",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/blob/main/COSC0054-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%8F%8A%E5%BA%94%E7%94%A8/README.md",
+        "summary": "课程说明、资源目录或考试/实验说明资料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "syllabus": [],
+    "folder_collection": [
+      {
+        "title": "Big_HomeWork",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0054-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%8F%8A%E5%BA%94%E7%94%A8/Big_HomeWork",
+        "summary": "目录内包含实验代码、实验报告、作业或配套材料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "CNN",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0054-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%8F%8A%E5%BA%94%E7%94%A8/CNN",
+        "summary": "目录内包含课程相关代码、报告或补充资料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "GAN",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0054-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%8F%8A%E5%BA%94%E7%94%A8/GAN",
+        "summary": "目录内包含课程相关代码、报告或补充资料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "MLP",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0054-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%8F%8A%E5%BA%94%E7%94%A8/MLP",
+        "summary": "目录内包含课程相关代码、报告或补充资料。",
+        "origin": "nku_lab_report"
+      },
+      {
+        "title": "RNN",
+        "source_url": "https://github.com/Luhaozhhhhe/NKU_Lab_Report/tree/main/COSC0054-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%8F%8A%E5%BA%94%E7%94%A8/RNN",
+        "summary": "目录内包含课程相关代码、报告或补充资料。",
+        "origin": "nku_lab_report"
+      }
+    ],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 1,
+    "syllabus": 0,
+    "folder_collection": 5,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-3/COSC0054.md",
+    "source_path": "courses/grade-3/COSC0054.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### 侯淇彬\n- **考核方式：** 本门课程的考核方式为60%平时成绩和40%期末大作业，而非期末考试。\n- **给分情况：** 学生们普遍反映给分情况较好，平时作业和大作业有一定的创新性和实践性。\n- **是否签到点名：** 暂无相关信息反馈。\n- **授课风格：** 学生们对侯淇彬老师的授课风格评价较高，认为老师年轻、友好且认真负责。"
+      }
+    ],
+    "reviewer_names": [
+      "侯淇彬"
+    ],
+    "teacher_names": [
+      "侯淇彬"
+    ],
+    "review_markdown": "## 上课体验\n### 侯淇彬\n- **考核方式：** 本门课程的考核方式为60%平时成绩和40%期末大作业，而非期末考试。\n- **给分情况：** 学生们普遍反映给分情况较好，平时作业和大作业有一定的创新性和实践性。\n- **是否签到点名：** 暂无相关信息反馈。\n- **授课风格：** 学生们对侯淇彬老师的授课风格评价较高，认为老师年轻、友好且认真负责。"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "course_id": "LAWS0120",
+  "course_name": "法学概论",
+  "grade": "grade-2",
+  "aliases": [
+    "LAWS0120",
+    "LAWS0120-法学概论",
+    "法学概论"
+  ],
+  "lookup_keys": [
+    "laws0120",
+    "laws0120法学概论",
+    "法学概论"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-2/LAWS0120.md",
+    "source_path": "courses/grade-2/LAWS0120.md",
+    "review_sections": [
+      {
+        "heading": "",
+        "content": "[@lazy-forever, 2023Fall](https://github.com/lazy-forever):\n\n人文基础与四史类的课程，从21级的学生开始上课，课程是通过制，从开始到最后**从未签过到**，课程在上半学期开课，结课要求为**2000字以内**的学习心得，期末考试之后才截止提交，想要通过的话还是比较水的，推荐大家选择\n\nPS：建议大二大一有空的话，就把这节课选了，反正总是要上的\n\n---\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+      }
+    ],
+    "reviewer_names": [
+      "lazy-forever, 2023Fall",
+      "@lazy-forever, 2023Fall"
+    ],
+    "teacher_names": [],
+    "review_markdown": "[@lazy-forever, 2023Fall](https://github.com/lazy-forever):\n\n人文基础与四史类的课程，从21级的学生开始上课，课程是通过制，从开始到最后**从未签过到**，课程在上半学期开课，结课要求为**2000字以内**的学习心得，期末考试之后才截止提交，想要通过的话还是比较水的，推荐大家选择\n\nPS：建议大二大一有空的话，就把这节课选了，反正总是要上的\n\n---\n\n如果你愿意提供任何信息与观点，请在下方评论区留言，网站维护者会在第一时间看到，且会酌情将其添加为本课程页面的内容⚡️"
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "schema_version": "2.0",
+  "data_flow": {
+    "manual_input": "flat JSON records",
+    "agent_layer": "knowledge_index + indexes",
+    "final_layout": "courses_by_id grouped by course and resource type"
+  },
+  "knowledge_index": {
+    "agent_workflow": [
+      {
+        "step": 1,
+        "name": "resolve_course",
+        "read": "indexes.course_lookup",
+        "note": "Normalize the user-mentioned course name, then map it to course_id."
+      },
+      {
+        "step": 2,
+        "name": "resolve_intent",
+        "read": "knowledge_index.intent_routes",
+        "note": "Select the knowledge route by question type before reading course data."
+      },
+      {
+        "step": 3,
+        "name": "read_target_groups",
+        "read": "knowledge_index.resource_type_locations",
+        "note": "Read only the resource_groups paths matched by the selected route."
+      },
+      {
+        "step": 4,
+        "name": "compose_answer",
+        "read": "courses_by_id.{course_id}.resource_groups.<resource_type>",
+        "note": "List matched items with title, type, link, and summary."
+      }
+    ],
+    "course_lookup_path": "indexes.course_lookup",
+    "course_data_path_template": "courses_by_id.{course_id}",
+    "resource_type_locations": {
+      "exam_paper": {
+        "label": "试卷",
+        "path_template": "courses_by_id.{course_id}.resource_groups.exam_paper",
+        "default_summary": "历年试卷，适合考前刷题和熟悉题型。"
+      },
+      "exam_with_answers": {
+        "label": "带答案试卷",
+        "path_template": "courses_by_id.{course_id}.resource_groups.exam_with_answers",
+        "default_summary": "带答案的试卷资料，适合做完后对照订正。"
+      },
+      "note": {
+        "label": "笔记",
+        "path_template": "courses_by_id.{course_id}.resource_groups.note",
+        "default_summary": "笔记类资料，适合梳理知识点和查漏补缺。"
+      },
+      "syllabus": {
+        "label": "课程大纲",
+        "path_template": "courses_by_id.{course_id}.resource_groups.syllabus",
+        "default_summary": "课程大纲类资料，适合了解课程范围和重点。"
+      },
+      "folder_collection": {
+        "label": "资料集合",
+        "path_template": "courses_by_id.{course_id}.resource_groups.folder_collection",
+        "default_summary": "资料集合目录，适合进一步展开查找相关资源。"
+      },
+      "external_reference": {
+        "label": "外部参考",
+        "path_template": "courses_by_id.{course_id}.resource_groups.external_reference",
+        "default_summary": "外部参考资料，可作为补充练习或对照学习使用。"
+      },
+      "other": {
+        "label": "其他资料",
+        "path_template": "courses_by_id.{course_id}.resource_groups.other",
+        "default_summary": "课程相关补充资料，可作为额外参考。"
+      }
+    },
+    "intent_routes": {
+      "course_overview": {
+        "description": "用户问某门课有什么资料、有哪些资源、资料全览。",
+        "keywords": [
+          "资料",
+          "资源",
+          "有哪些",
+          "有什么",
+          "全览"
+        ],
+        "primary_resource_types": [
+          "exam_paper",
+          "exam_with_answers",
+          "note",
+          "syllabus",
+          "folder_collection",
+          "external_reference",
+          "other"
+        ],
+        "fallback_resource_types": [],
+        "read_paths": [
+          "courses_by_id.{course_id}.resource_groups.exam_paper",
+          "courses_by_id.{course_id}.resource_groups.exam_with_answers",
+          "courses_by_id.{course_id}.resource_groups.note",
+          "courses_by_id.{course_id}.resource_groups.syllabus",
+          "courses_by_id.{course_id}.resource_groups.folder_collection",
+          "courses_by_id.{course_id}.resource_groups.external_reference",
+          "courses_by_id.{course_id}.resource_groups.other"
+        ],
+        "fallback_read_paths": []
+      },
+      "exam_practice": {
+        "description": "用户问适合考前刷题、试卷、真题、练习资料。",
+        "keywords": [
+          "刷题",
+          "试卷",
+          "真题",
+          "练习",
+          "模拟题",
+          "题目"
+        ],
+        "primary_resource_types": [
+          "exam_paper",
+          "exam_with_answers"
+        ],
+        "fallback_resource_types": [
+          "folder_collection",
+          "external_reference"
+        ],
+        "read_paths": [
+          "courses_by_id.{course_id}.resource_groups.exam_paper",
+          "courses_by_id.{course_id}.resource_groups.exam_with_answers"
+        ],
+        "fallback_read_paths": [
+          "courses_by_id.{course_id}.resource_groups.folder_collection",
+          "courses_by_id.{course_id}.resource_groups.external_reference"
+        ]
+      },
+      "answer_key": {
+        "description": "用户问有没有带答案资料、答案版试卷。",
+        "keywords": [
+          "答案",
+          "带答案",
+          "有答案",
+          "参考答案"
+        ],
+        "primary_resource_types": [
+          "exam_with_answers"
+        ],
+        "fallback_resource_types": [],
+        "read_paths": [
+          "courses_by_id.{course_id}.resource_groups.exam_with_answers"
+        ],
+        "fallback_read_paths": []
+      },
+      "notes": {
+        "description": "用户问有没有笔记、讲义、复习提纲。",
+        "keywords": [
+          "笔记",
+          "讲义",
+          "提纲",
+          "复习资料"
+        ],
+        "primary_resource_types": [
+          "note"
+        ],
+        "fallback_resource_types": [],
+        "read_paths": [
+          "courses_by_id.{course_id}.resource_groups.note"
+        ],
+        "fallback_read_paths": []
+      },
+      "syllabus": {
+        "description": "用户问有没有课程大纲、教学大纲。",
+        "keywords": [
+          "大纲",
+          "教学大纲",
+          "syllabus"
+        ],
+        "primary_resource_types": [
+          "syllabus"
+        ],
+        "fallback_resource_types": [],
+        "read_paths": [
+          "courses_by_id.{course_id}.resource_groups.syllabus"
+        ],
+        "fallback_read_paths": []
+      },
+      "supplementary": {
+        "description": "用户问资料包、网盘、外部参考、补充材料。",
+        "keywords": [
+          "资料包",
+          "网盘",
+          "参考",
+          "补充",
+          "外部"
+        ],
+        "primary_resource_types": [
+          "folder_collection",
+          "external_reference",
+          "other"
+        ],
+        "fallback_resource_types": [],
+        "read_paths": [
+          "courses_by_id.{course_id}.resource_groups.folder_collection",
+          "courses_by_id.{course_id}.resource_groups.external_reference",
+          "courses_by_id.{course_id}.resource_groups.other"
+        ],
+        "fallback_read_paths": []
+      }
+    }
+  },
+  "indexes": {
+    "course_lookup": {
+      "ds": "数据结构",
+      "大学物理b": "大学物理b类",
+      "大学物理b类": "大学物理b类",
+      "大物b": "大学物理b类",
+      "数据结构": "数据结构",
+      "数据结构课": "数据结构",
+      "高数a1": "高等数学a类i",
+      "高数一a类": "高等数学a类i",
+      "高等数学a类i": "高等数学a类i"
+    },
+    "resource_type_to_courses": {
+      "exam_paper": [
+        "数据结构",
+        "高等数学a类i"
+      ],
+      "exam_with_answers": [
+        "数据结构",
+        "高等数学a类i"
+      ],
+      "note": [
+        "数据结构",
+        "高等数学a类i"
+      ],
+      "syllabus": [
+        "高等数学a类i"
+      ],
+      "folder_collection": [
+        "数据结构",
+        "高等数学a类i"
+      ],
+      "external_reference": [
+        "大学物理b类"
+      ],
+      "other": [
+        "大学物理b类"
+      ]
+    }
+  },
+  "course_order": [
+    "大学物理b类",
+    "数据结构",
+    "高等数学a类i"
+  ],
+  "courses_by_id": {
+    "大学物理b类": {
+      "course_id": "大学物理b类",
+      "course_name": "大学物理（B类）",
+      "aliases": [
+        "大学物理B",
+        "大物B"
+      ],
+      "lookup_keys": [
+        "大学物理b",
+        "大学物理b类",
+        "大物b"
+      ],
+      "resource_groups": {
+        "exam_paper": [],
+        "exam_with_answers": [],
+        "note": [],
+        "syllabus": [],
+        "folder_collection": [],
+        "external_reference": [
+          {
+            "title": "SAMPLE - 大学物理B 模拟练习链接.html",
+            "source_url": "https://example.com/nku-study-advisor-sample/physics-b/reference-practice.html",
+            "summary": "外部参考资料，可作为补充练习或对照学习使用。"
+          }
+        ],
+        "other": [
+          {
+            "title": "SAMPLE - 大学物理B 实验说明摘录.txt",
+            "source_url": "https://example.com/nku-study-advisor-sample/physics-b/other-lab-note.txt",
+            "summary": "课程相关补充资料，可作为额外参考。"
+          }
+        ]
+      },
+      "resource_counts": {
+        "exam_paper": 0,
+        "exam_with_answers": 0,
+        "note": 0,
+        "syllabus": 0,
+        "folder_collection": 0,
+        "external_reference": 1,
+        "other": 1
+      }
+    },
+    "数据结构": {
+      "course_id": "数据结构",
+      "course_name": "数据结构",
+      "aliases": [
+        "DS",
+        "数据结构课"
+      ],
+      "lookup_keys": [
+        "ds",
+        "数据结构",
+        "数据结构课"
+      ],
+      "resource_groups": {
+        "exam_paper": [
+          {
+            "title": "SAMPLE - 数据结构 2021 试卷.pdf",
+            "source_url": "https://example.com/nku-study-advisor-sample/data-structure/exam-2021.pdf",
+            "summary": "历年试卷，适合考前刷题和熟悉题型。"
+          }
+        ],
+        "exam_with_answers": [
+          {
+            "title": "SAMPLE - 数据结构 典型题与答案.pdf",
+            "source_url": "https://example.com/nku-study-advisor-sample/data-structure/exam-answer-set.pdf",
+            "summary": "Synthetic sample problem set with answers for demo only."
+          }
+        ],
+        "note": [
+          {
+            "title": "SAMPLE - 数据结构 知识点笔记.md",
+            "source_url": "https://example.com/nku-study-advisor-sample/data-structure/note-topics.md",
+            "summary": "笔记类资料，适合梳理知识点和查漏补缺。"
+          }
+        ],
+        "syllabus": [],
+        "folder_collection": [
+          {
+            "title": "SAMPLE - 数据结构 课程资料集合.url",
+            "source_url": "https://example.com/nku-study-advisor-sample/data-structure/folder-links.url",
+            "summary": "资料集合目录，适合进一步展开查找相关资源。"
+          }
+        ],
+        "external_reference": [],
+        "other": []
+      },
+      "resource_counts": {
+        "exam_paper": 1,
+        "exam_with_answers": 1,
+        "note": 1,
+        "syllabus": 0,
+        "folder_collection": 1,
+        "external_reference": 0,
+        "other": 0
+      }
+    },
+    "高等数学a类i": {
+      "course_id": "高等数学a类i",
+      "course_name": "高等数学（A类）I",
+      "aliases": [
+        "高数A1",
+        "高数一A类"
+      ],
+      "lookup_keys": [
+        "高数a1",
+        "高数一a类",
+        "高等数学a类i"
+      ],
+      "resource_groups": {
+        "exam_paper": [
+          {
+            "title": "SAMPLE - 高数A I 2023 试卷.docx",
+            "source_url": "https://example.com/nku-study-advisor-sample/math-a1/exam-2023.docx",
+            "summary": "历年试卷，适合考前刷题和熟悉题型。"
+          }
+        ],
+        "exam_with_answers": [
+          {
+            "title": "SAMPLE - 高数A I 2022 含答案试卷.pdf",
+            "source_url": "https://example.com/nku-study-advisor-sample/math-a1/exam-2022-answers.pdf",
+            "summary": "带答案的试卷资料，适合做完后对照订正。"
+          }
+        ],
+        "note": [
+          {
+            "title": "SAMPLE - 高数A I 复习笔记.md",
+            "source_url": "https://example.com/nku-study-advisor-sample/math-a1/note-review.md",
+            "summary": "Synthetic sample note for demo only."
+          }
+        ],
+        "syllabus": [
+          {
+            "title": "SAMPLE - 高数A I 课程大纲.pdf",
+            "source_url": "https://example.com/nku-study-advisor-sample/math-a1/syllabus.pdf",
+            "summary": "课程大纲类资料，适合了解课程范围和重点。"
+          }
+        ],
+        "folder_collection": [
+          {
+            "title": "SAMPLE - 高数A I 资料目录.zip",
+            "source_url": "https://example.com/nku-study-advisor-sample/math-a1/folder-index.zip",
+            "summary": "资料集合目录，适合进一步展开查找相关资源。"
+          }
+        ],
+        "external_reference": [],
+        "other": []
+      },
+      "resource_counts": {
+        "exam_paper": 1,
+        "exam_with_answers": 1,
+        "note": 1,
+        "syllabus": 1,
+        "folder_collection": 1,
+        "external_reference": 0,
+        "other": 0
+      }
+    }
+  }
+}

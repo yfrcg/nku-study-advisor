@@ -1,0 +1,53 @@
+{
+  "course_id": "COSC0025",
+  "course_name": "并行程序设计",
+  "grade": "grade-2",
+  "aliases": [
+    "COSC0025",
+    "COSC0025-并行程序设计",
+    "并行程序设计"
+  ],
+  "lookup_keys": [
+    "cosc0025",
+    "cosc0025并行程序设计",
+    "并行程序设计"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-2/COSC0025.md",
+    "source_path": "courses/grade-2/COSC0025.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### 王刚老师\n- ashun989: \"王刚老师上课讲的非常细致，如果想在知识上有收获，可以认真看课前预习的PPT。\"\n- 1973315112: \"授课老师王刚老师给分不错，但课程内容晦涩难以理解，作业量巨大，性价比很低，不推荐非计科同学选修。\""
+      }
+    ],
+    "reviewer_names": [
+      "王刚老师",
+      "ashun989",
+      "1973315112"
+    ],
+    "teacher_names": [
+      "王刚老师"
+    ],
+    "review_markdown": "## 上课体验\n### 王刚老师\n- ashun989: \"王刚老师上课讲的非常细致，如果想在知识上有收获，可以认真看课前预习的PPT。\"\n- 1973315112: \"授课老师王刚老师给分不错，但课程内容晦涩难以理解，作业量巨大，性价比很低，不推荐非计科同学选修。\""
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "course_id": "MITD0003",
+  "course_name": "军事理论",
+  "grade": "grade-1",
+  "aliases": [
+    "MITD0003",
+    "MITD0003-军事理论",
+    "军事理论"
+  ],
+  "lookup_keys": [
+    "mitd0003",
+    "mitd0003军事理论",
+    "军事理论"
+  ],
+  "resource_groups": {
+    "exam_paper": [],
+    "exam_with_answers": [],
+    "note": [],
+    "syllabus": [],
+    "folder_collection": [],
+    "external_reference": [],
+    "other": []
+  },
+  "resource_counts": {
+    "exam_paper": 0,
+    "exam_with_answers": 0,
+    "note": 0,
+    "syllabus": 0,
+    "folder_collection": 0,
+    "external_reference": 0,
+    "other": 0
+  },
+  "reviews": {
+    "has_reviews": true,
+    "source_url": "https://github.com/NKUCS-ICU/NKUCS.ICU/blob/main/courses/grade-1/MITD0003.md",
+    "source_path": "courses/grade-1/MITD0003.md",
+    "review_sections": [
+      {
+        "heading": "上课体验",
+        "content": "## 上课体验\n### X（替换为你抽取的老师）\n老师X的授课风格深入浅出，能够生动地讲解复杂的理论知识，让学生易于理解。"
+      }
+    ],
+    "reviewer_names": [
+      "X（替换为你抽取的老师）"
+    ],
+    "teacher_names": [],
+    "review_markdown": "## 上课体验\n### X（替换为你抽取的老师）\n老师X的授课风格深入浅出，能够生动地讲解复杂的理论知识，让学生易于理解。"
+  }
+}
